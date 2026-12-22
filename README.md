@@ -7,7 +7,8 @@ Objetivo final: **jogar**. Um playground simples, estilo mesa de cozinha — sem
 ## Estado (21/12/2026)
 
 - Fase de criação de artes concluída: **303 keepers** no projeto "MTG" do Flow (ver `docs/relatorio-noite-21-12.md`).
-- **Piloto de terrenos básicos v0.1 pronto**: 1 panorama colorido fatiado em 5 terrenos (Planície, Ilha, Pântano, Montanha, Floresta), com frame borderless, símbolo de mana em vitral e `{T}: Adicione {X}.`
+- **Piloto de terrenos básicos pronto e aprovado (v0.3 "fantasma")**: 1 panorama colorido fatiado em 5 terrenos (Planície, Ilha, Pântano, Montanha, Floresta), frame borderless e `{T}: Adicione {X}.`
+- **Direção de arte dos básicos fechada pelo Michel**: nada de medalhão opaco sobre a arte — o símbolo de mana entra como **silhueta-fantasma** (branco transparente + sombra suave), só a presença dele sobre a pintura. Inspo estudada: básicos de vitral da DMU (Scryfall) — dela ficaram as faixas tingidas como referência, mas a arte do panorama manda.
 - Símbolos de mana agora são **vetoriais**: extraídos do `assets/mana/Mana.svg` (folha completa, fork em gist do Griphom) por `renderizador/extrai_simbolos_svg.py`.
 
 ## Como rodar o piloto na sua máquina
@@ -17,7 +18,8 @@ pip install pillow cairosvg
 # 1) (opcional) regenerar as silhuetas dos símbolos a partir do SVG
 python renderizador/extrai_simbolos_svg.py
 # 2) renderizar os 5 terrenos a partir de um panorama 4:1
-python renderizador/render_terrenos.py <caminho-do-panorama.jpg> panorama-1-colorido
+python renderizador/render_fantasma.py <caminho-do-panorama.jpg> panorama-1-fantasma  # direção aprovada
+# (render_terrenos.py = v0.1 medalhão em vitral; render_vitral.py = experimento DMU, arquivado)
 ```
 
 Saída em `piloto-terrenos/panorama-1-colorido/`: 5 PNGs 750×1050 + `folha-contato.jpg`.
