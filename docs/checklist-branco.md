@@ -12,7 +12,7 @@
 - [x] `AU-W-008` — Estalajadeira Dione (I, {1}{W})
 - [ ] `AU-W-009` — Cidadão da Vila rocha Verde (C, {W})
 - [x] `AU-W-010` — Acólito da Luz (C, {W})
-- [ ] `AU-W-011` — Noviça da Luz (C, {W})
+- [x] `AU-W-011` — Noviça da Luz (C, {W})
 - [ ] `AU-W-012` — Elyria, Noviça da Luz (I, {W}{W})
 - [ ] `AU-W-013` — Theon, Acólito da Luz (I, {1}{W})
 - [ ] `AU-W-014` — Velmar Lotherin (R, {2}{W})
