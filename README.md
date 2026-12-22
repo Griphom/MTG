@@ -9,6 +9,8 @@ Objetivo final: **jogar**. Um playground simples, estilo mesa de cozinha — sem
 - Fase de criação de artes concluída: **303 keepers** no projeto "MTG" do Flow (ver `docs/relatorio-noite-21-12.md`).
 - **Piloto de terrenos básicos pronto e aprovado (v0.3 "fantasma")**: 1 panorama colorido fatiado em 5 terrenos (Planície, Ilha, Pântano, Montanha, Floresta), frame borderless e `{T}: Adicione {X}.`
 - **Direção de arte dos básicos fechada pelo Michel**: nada de medalhão opaco sobre a arte — o símbolo de mana entra como **silhueta-fantasma** (branco transparente + sombra suave), só a presença dele sobre a pintura. Inspo estudada: básicos de vitral da DMU (Scryfall) — dela ficaram as faixas tingidas como referência, mas a arte do panorama manda.
+- **Tipografia fechada**: nome da carta na fonte medieval enviada pelo Michel (`assets/fontes/Magicmedieval-pRV1.ttf`; ela não tem acentos nem ç — o renderizador decompõe cada letra e desenha o sinal à mão). Corpo da carta em sans limpa (Liberation Sans, métrica Arial: regular/negrito/itálico, sem frescura).
+- **Texto de regras com símbolos de verdade**: nada de `{T}` escrito — a linha de regra usa os discos do `Mana.svg` (virar + mana colorida) inline. Rodapé de toda carta: `Artista: Falco` + marca GRIPHOM.
 - Símbolos de mana agora são **vetoriais**: extraídos do `assets/mana/Mana.svg` (folha completa, fork em gist do Griphom) por `renderizador/extrai_simbolos_svg.py`.
 
 ## Como rodar o piloto na sua máquina

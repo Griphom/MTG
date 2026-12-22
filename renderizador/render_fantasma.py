@@ -13,8 +13,10 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 BASE = Path(__file__).resolve().parent.parent
 CARD_W, CARD_H = 750, 1050
-SERIF_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
-SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"
+FONTE_NOME = str(BASE / "assets/fontes/Magicmedieval-pRV1.ttf")  # fonte medieval do Michel, só p/ nome
+SANS = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"       # corpo limpo (Arial-like)
+SANS_BOLD = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
+ARTISTA = "Falco"  # ilustração dos panoramas (Flow, por Falco)
 LANDS = [("Planície","W"),("Ilha","U"),("Pântano","B"),("Montanha","R"),("Floresta","G")]
 
 def gradient_veil(w, h, top_alpha=185, flip=False):
@@ -23,6 +25,40 @@ def gradient_veil(w, h, top_alpha=185, flip=False):
         a = int(top_alpha * (1 - y/max(1,h-1)) ** 1.6)
         for x in range(w): px[x,y] = (8,6,4,a)
     return veil if not flip else veil.transpose(Image.FLIP_TOP_BOTTOM)
+
+
+import unicodedata, math
+def draw_nome_medieval(d, xy, texto, fonte, fill, tamanho=56):
+    """Desenha o nome na fonte medieval, que NÃO tem acentos nem ç:
+    decompõe cada letra (NFD) e desenha o sinal à mão, como vetor."""
+    x, y = xy
+    sw = max(2, tamanho // 16)
+    for ch in texto:
+        decomp = unicodedata.normalize("NFD", ch)
+        base = decomp[0]; marcas = decomp[1:]
+        adv = d.textlength(base, font=fonte) if base != " " else d.textlength(" ", font=fonte)
+        if base != " ":
+            bbox = d.textbbox((0, 0), base, font=fonte)
+            d.text((x, y), base, font=fonte, fill=fill, stroke_width=2, stroke_fill=(0,0,0,180))
+            cx = x + adv / 2; topo = y + bbox[1]
+            for m in marcas:
+                nome_m = unicodedata.name(m, "")
+                if "ACUTE" in nome_m:
+                    d.line([cx - tamanho*0.10, topo - tamanho*0.06, cx + tamanho*0.12, topo - tamanho*0.24], fill=fill, width=sw)
+                elif "GRAVE" in nome_m:
+                    d.line([cx + tamanho*0.10, topo - tamanho*0.06, cx - tamanho*0.12, topo - tamanho*0.24], fill=fill, width=sw)
+                elif "CIRCUMFLEX" in nome_m:
+                    d.line([cx - tamanho*0.16, topo - tamanho*0.10, cx, topo - tamanho*0.26], fill=fill, width=sw)
+                    d.line([cx, topo - tamanho*0.26, cx + tamanho*0.16, topo - tamanho*0.10], fill=fill, width=sw)
+                elif "TILDE" in nome_m:
+                    pts = [(cx - tamanho*0.18 + i * tamanho*0.045, topo - tamanho*0.16 + math.sin(i * 1.6) * tamanho*0.045) for i in range(9)]
+                    d.line(pts, fill=fill, width=sw)
+                elif "CEDILLA" in nome_m:
+                    by = y + bbox[3]
+                    d.line([cx, by - tamanho*0.02, cx, by + tamanho*0.10], fill=fill, width=sw)
+                    d.line([cx, by + tamanho*0.10, cx - tamanho*0.10, by + tamanho*0.16], fill=fill, width=sw)
+        x += adv
+    return x
 
 def silhouette(sym_path, rgb, alpha):
     sym = Image.open(sym_path).convert("RGBA")
@@ -56,12 +92,30 @@ def render(panorama_path, slug, alpha=64):
         card.alpha_composite(gradient_veil(CARD_W,190), (0,0))
         card.alpha_composite(gradient_veil(CARD_W,300, top_alpha=200, flip=True), (0, CARD_H-300))
         d = ImageDraw.Draw(card)
-        f_nome = ImageFont.truetype(SERIF_BOLD, 54); f_tipo = ImageFont.truetype(SERIF, 36); f_regra = ImageFont.truetype(SERIF, 34)
-        d.text((42,34), nome, font=f_nome, fill=(255,252,240,255), stroke_width=2, stroke_fill=(0,0,0,180))
-        regra = f"{{T}}: Adicione {{{mana}}}."
-        tw = d.textlength(regra, font=f_regra); d.text(((CARD_W-tw)/2, CARD_H-138), regra, font=f_regra, fill=(255,252,240,255), stroke_width=1, stroke_fill=(0,0,0,160))
+        f_nome = ImageFont.truetype(FONTE_NOME, 56)
+        f_tipo = ImageFont.truetype(SANS_BOLD, 35); f_regra = ImageFont.truetype(SANS, 35)
+        f_rodape = ImageFont.truetype(SANS, 23)
+        draw_nome_medieval(d, (42,30), nome, f_nome, (255,252,240,255), 56)
+        # regra com símbolos de verdade: [T]: Adicione [mana].  (ícones inline, sem "{T}" escrito)
+        discos = BASE / "assets/mana/discos"
+        def disco(chave, s=36):
+            im = Image.open(discos / f"{chave}.png").convert("RGBA").resize((s, s), Image.LANCZOS)
+            return im
+        seg_txt = ": Adicione "
+        w_txt = d.textlength(seg_txt, font=f_regra); w_fim = d.textlength(".", font=f_regra)
+        total = 36 + w_txt + 36 + w_fim
+        x = (CARD_W - total) / 2; y_regra = CARD_H - 152
+        card.alpha_composite(disco("T"), (int(x), y_regra)); x += 36
+        d.text((x, y_regra + 1), seg_txt, font=f_regra, fill=(255,252,240,255), stroke_width=1, stroke_fill=(0,0,0,160)); x += w_txt
+        card.alpha_composite(disco(mana), (int(x), y_regra)); x += 36
+        d.text((x, y_regra + 1), ".", font=f_regra, fill=(255,252,240,255), stroke_width=1, stroke_fill=(0,0,0,160))
+        d = ImageDraw.Draw(card)
         tipo = f"Terreno Básico — {nome}"
-        tw = d.textlength(tipo, font=f_tipo); d.text(((CARD_W-tw)/2, CARD_H-82), tipo, font=f_tipo, fill=(235,230,215,255), stroke_width=1, stroke_fill=(0,0,0,160))
+        tw = d.textlength(tipo, font=f_tipo); d.text(((CARD_W-tw)/2, CARD_H-102), tipo, font=f_tipo, fill=(235,230,215,255), stroke_width=1, stroke_fill=(0,0,0,160))
+        # rodapé: artista à esquerda, marca à direita
+        d.text((42, CARD_H-52), f"Artista: {ARTISTA}", font=f_rodape, fill=(255,252,240,215), stroke_width=1, stroke_fill=(0,0,0,150))
+        marca = "Aura e Umbra • GRIPHOM"
+        tw = d.textlength(marca, font=f_rodape); d.text((CARD_W-42-tw, CARD_H-52), marca, font=f_rodape, fill=(255,252,240,170), stroke_width=1, stroke_fill=(0,0,0,150))
         mask = Image.new("L",(CARD_W,CARD_H),0); ImageDraw.Draw(mask).rounded_rectangle([0,0,CARD_W-1,CARD_H-1], radius=36, fill=255)
         final = Image.new("RGBA",(CARD_W,CARD_H),(0,0,0,0)); final.paste(card,(0,0),mask)
         ImageDraw.Draw(final).rounded_rectangle([3,3,CARD_W-4,CARD_H-4], radius=34, outline=(12,10,8,255), width=6)
