@@ -207,7 +207,7 @@
       "poder": 1,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "“A luz permanece, mesmo quando ninguém olha.” — Provérbio de Mércia",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-007.jpg",
@@ -269,7 +269,7 @@
       "poder": 1,
       "resistencia": 1,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "“A luz permanece, mesmo quando ninguém olha.” — Provérbio de Mércia",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-009.jpg",
