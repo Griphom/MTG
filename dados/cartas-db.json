@@ -668,11 +668,11 @@
       "custo": "{1}{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "Desvire uma criatura que você controla, Investigue.",
+      "texto": "Desvire uma criatura que você controla.\nInvestigue.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "“Nunca deixe para amanhã a explicação que pode ficar para depois de amanhã.” — Alaric e Elyria sobre Cedric Falcamar",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-022.jpg",

@@ -295,7 +295,7 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids):
         alt = t_eff + 9
         largura_max = (x1 - x0) - 36
         linhas_kw = quebrar(d, [kw], f, largura_max, ds) if kw else []
-        linhas_tx = quebrar(d, [texto], f, largura_max, ds) if texto else []
+        linhas_tx = quebrar(d, texto.split("\n"), f, largura_max, ds) if texto else []
         linhas_fl = quebrar(d, [flavor], f_fl, largura_max, ds) if flavor else []
         def altura(linhas, a):
             return sum(a if l is not None else 12 for l in linhas)
