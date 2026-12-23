@@ -513,7 +513,7 @@
       "custo": "{1}{W}",
       "tipo": "Artefato Lendário - Equipamento",
       "palavras_chave": "Indestrutível",
-      "texto": "A criatura equipada ganha +0/+3 e vigilância. {W}{W}{W}: Exile Bengala de Velmar, procure por um card de artefato em seu grimorio, coloque em sua mão, depois embaralhe. Equipar {2}",
+      "texto": "A criatura equipada ganha +0/+3 e Vigilância. {W}{W}{W}: Exile Bengala de Velmar. Procure um card de artefato em seu grimório, coloque-o em sua mão e embaralhe. Equipar {2}",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
