@@ -308,5 +308,13 @@
     "para": "Quando Sargento Alfredo entrar arregimente Aliado 1. (Para arregimentar Aliado 1, coloque um marcador +1/+1 em um Exército que você controla. Se você não controla um, crie uma ficha de criatura branca 0/0 do tipo Exército Aliado primeiro.)",
     "manual": true,
     "origem": "Michel: \"é isso mesmo, só corrigir\" — restaurado o \"(\" perdido e o P de Para"
+  },
+  {
+    "id": "AU-W-007",
+    "campo": "flavor",
+    "de": "“A luz permanece, mesmo quando ninguém olha.” — Provérbio de Mércia",
+    "para": "“O sonho de alguns pode ser o pesadelo de outros.” — Amon Lotherin",
+    "manual": true,
+    "origem": "Michel escolheu a frase do Amon pro Soldado, 23/12"
   }
 ]
