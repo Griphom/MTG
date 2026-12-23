@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 722 120">
+  <defs>
+    <linearGradient id="ouro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0d47a"/>
+      <stop offset="55%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9c7c24"/>
+    </linearGradient>
+  </defs>
+  <path d="M20,112 L20,40 Q60,12 110,26 Q160,40 205,22 Q255,4 300,18 Q335,30 361,16 Q387,30 422,18 Q467,4 517,22 Q562,40 612,26 Q662,12 702,40 L702,112 Z"
+        fill="url(#ouro)" stroke="#6e5518" stroke-width="3"/>
+  <rect x="20" y="102" width="682" height="10" fill="#6e5518" opacity="0.22"/>
+  <polygon points="336,26 336,4 350,15 361,1 372,15 386,4 386,26" fill="url(#ouro)" stroke="#6e5518" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="28" cy="100" r="7" fill="url(#ouro)" stroke="#6e5518" stroke-width="2.5"/>
+  <circle cx="694" cy="100" r="7" fill="url(#ouro)" stroke="#6e5518" stroke-width="2.5"/>
+  <polygon points="120,16 124,22 120,28 116,22" fill="#6e5518" opacity="0.55"/>
+  <polygon points="602,16 606,22 602,28 598,22" fill="#6e5518" opacity="0.55"/>
+  <polygon points="228,10 232,16 228,22 224,16" fill="#6e5518" opacity="0.55"/>
+  <polygon points="494,10 498,16 494,22 490,16" fill="#6e5518" opacity="0.55"/>
+</svg>
