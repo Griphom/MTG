@@ -316,5 +316,13 @@
     "para": "“O sonho de alguns pode ser o pesadelo de outros.” — Amon Lotherin",
     "manual": true,
     "origem": "Michel escolheu a frase do Amon pro Soldado, 23/12"
+  },
+  {
+    "id": "AU-W-008",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Apenas uma moeda por noite, comida quente e cama arrumada?” — Cedric, o caçador",
+    "manual": true,
+    "origem": "flavour ditado pelo Michel na revisão, 23/12"
   }
 ]
