@@ -504,5 +504,13 @@
     "para": "“Nunca deixe para amanhã a explicação que pode ficar para depois de amanhã.” — Alaric e Elyria sobre Cedric Falcamar",
     "manual": true,
     "origem": "flavour ditado pelo Michel na revisão, 23/12"
+  },
+  {
+    "id": "AU-W-023",
+    "campo": "texto",
+    "de": "Destrua todas as criaturas, todos os artefatos, todos os encantamentos.Depois cada jogador coloca 3 fichas de cidadão 1/1 em jogo.",
+    "para": "Destrua todas as criaturas, todos os artefatos, todos os encantamentos. Depois cada jogador coloca 3 fichas de cidadão 1/1 em jogo.",
+    "manual": true,
+    "origem": "Michel autorizou corrigir (espaço após ponto), 23/12"
   }
 ]
