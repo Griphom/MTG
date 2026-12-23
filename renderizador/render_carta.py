@@ -33,8 +33,9 @@ VETOR = BASE / "assets/mana/vetor"
 
 CORES = {"W": (240, 236, 205), "U": (30, 110, 175), "B": (70, 58, 66),
          "R": (205, 45, 40), "G": (20, 115, 70)}
-RARIDADE_COR = {"C": (25, 25, 25), "I": (150, 165, 178),
+RARIDADE_COR = {"C": (246, 246, 240), "I": (150, 165, 178),
                 "R": (201, 162, 39), "M": (226, 88, 34)}
+REVISAR_TEXTO = []  # ids cuja fonte encostou no piso (revisar redação depois)
 OURO = (212, 175, 55)
 
 def disco(chave, s):
@@ -107,6 +108,7 @@ def barra(card, y0, y1, ids, alpha=242, lendaria=False, x0=14, x1=CARD_W-14):
     d = ImageDraw.Draw(card)
     d.rounded_rectangle([x0, y0, x1, y1], radius=16, outline=mistura(ids, 0.95) + (255,), width=3)
     if lendaria:
+        import math as _m
         d.rounded_rectangle([x0+5, y0+5, x1-5, y1-5], radius=12, outline=OURO + (255,), width=2)
         cy = (y0 + y1) // 2
         for cx in (x0 + 20, x1 - 20):
@@ -117,6 +119,25 @@ def barra(card, y0, y1, ids, alpha=242, lendaria=False, x0=14, x1=CARD_W-14):
         d.polygon([(cx-26, ty+14), (cx-26, ty-8), (cx-13, ty+4), (cx, ty-14),
                    (cx+13, ty+4), (cx+26, ty-8), (cx+26, ty+14)], fill=OURO + (255,),
                   outline=(90, 70, 10, 255))
+        for px_ in (cx-26, cx, cx+26):
+            d.ellipse([px_-3, ty-13, px_+3, ty-7], fill=OURO + (255,))
+        # arabescos: onda dourada do centro pros cantos + volutas nas pontas
+        for lado in (-1, 1):
+            pts = []
+            for i in range(41):
+                t = i / 40
+                x = cx + lado * (34 + t * (x1 - x0 - 130) / 2)
+                y = y0 + 9 + _m.sin(t * _m.pi * 3) * 3.2 * (1 - t * 0.5)
+                pts.append((x, y))
+            d.line(pts, fill=OURO + (230,), width=3)
+            ex = cx + lado * (34 + (x1 - x0 - 130) / 2)
+            d.arc([ex - 13, y0 + 1, ex + 13, y0 + 27], start=90 if lado < 0 else 270,
+                  end=450 if lado < 0 else 630, fill=OURO + (255,), width=3)
+            d.ellipse([ex-3, y0+11, ex+3, y0+17], fill=OURO + (255,))
+        # losangos menores ao longo do topo
+        for frac in (0.22, 0.36, 0.64, 0.78):
+            px_ = x0 + (x1 - x0) * frac; r = 4
+            d.polygon([(px_, y0+9-r), (px_+r, y0+9), (px_, y0+9+r), (px_-r, y0+9)], fill=OURO + (220,))
 
 def tokenizar(texto):
     partes = re.split(r"(\{[^}]*\})", texto or "")
@@ -165,15 +186,16 @@ def desenha_linhas(card, d, linhas, f, x0, y, largura_espaco, alt_linha, ds):
     return y
 
 def caixa_texto(card, carta, x0, y0, x1, y1, ids):
-    # véu com 25% de transparência (pedido do Michel, 23/12: alpha ~191)
+    # véu com degradê horizontal (mesma tinta das barras) e 45% de
+    # transparência (pedido do Michel, 23/12: alpha ~140)
     veil = Image.new("RGBA", (x1-x0, y1-y0), (0, 0, 0, 0))
     px = veil.load()
-    base = tinta(ids)[2]
-    for yy in range(y1-y0):
-        t = yy / max(1, (y1-y0)-1)
-        a = int((183 + 16 * t))
-        for xx in range(x1-x0):
-            px[xx, yy] = base + (a,)
+    c_ini, c_fim, _ = tinta(ids)
+    for xx in range(x1-x0):
+        t = xx / max(1, (x1-x0)-1)
+        cor = tuple(int(c_ini[k] + (c_fim[k] - c_ini[k]) * t) for k in range(3))
+        for yy in range(y1-y0):
+            px[xx, yy] = cor + (int(132 + 16 * (yy / max(1, (y1-y0)-1))),)
     m = Image.new("L", veil.size, 0)
     ImageDraw.Draw(m).rounded_rectangle([0, 0, veil.size[0]-1, veil.size[1]-1], radius=14, fill=255)
     card.paste(veil, (x0, y0), m)
@@ -185,7 +207,8 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids):
     flavor = (carta.get("flavor") or "").strip()
     n_areas = sum(1 for a in (kw, texto, flavor) if a)
 
-    for tam in (31, 29, 27, 25, 23):
+    coube = False
+    for tam in range(31, 15, -1):
         t_eff = tam - 1 if n_areas == 3 else tam   # 3 áreas: fonte -1pt
         f = ImageFont.truetype(SANS, t_eff)
         f_fl = ImageFont.truetype(SANS_ITALIC, t_eff - 2)
@@ -203,7 +226,11 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids):
         if flavor and (kw or texto):
             total += 12
         if total <= (y1 - y0) - 26:
+            coube = True
             break
+    if not coube:
+        REVISAR_TEXTO.append(carta["id"])
+        print(f"REVISAR_TEXTO {carta['id']} (fonte no piso de 16)")
     # áreas dinâmicas: habilidades no topo, flavour ancorado embaixo, efeitos no meio
     y = y0 + 13
     if linhas_kw:
@@ -212,20 +239,42 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids):
             y += 12
     if linhas_tx:
         desenha_linhas(card, d, linhas_tx, f, x0 + 18, y, d.textlength(" ", font=f), alt, ds)
-    if linhas_fl:
+    if linhas_fl and not linhas_kw and not linhas_tx:
+        # vanilla: flavour sozinho, itálico e CENTRALIZADO na caixa
+        h_fl = sum((alt - 2) if l is not None else 12 for l in linhas_fl)
+        y_fl = y0 + ((y1 - y0) - h_fl) / 2
+        esp = d.textlength(" ", font=f_fl)
+        for item in linhas_fl:
+            if item is None:
+                y_fl += 12; continue
+            lw = sum(w for _, _, w in item) + esp * (len(item) - 1)
+            x = x0 + ((x1 - x0) - lw) / 2
+            for tipo, val, w in item:
+                if tipo == "sym":
+                    card.alpha_composite(disco(val, ds), (int(x), int(y_fl + (alt - 2 - ds) / 2 - 3)))
+                    x += ds + esp
+                else:
+                    d.text((x, y_fl), val, font=f_fl, fill=(250, 248, 240, 255),
+                           stroke_width=1, stroke_fill=(0, 0, 0, 120))
+                    x += w + esp
+            y_fl += alt - 2
+    elif linhas_fl:
         h_fl = sum((alt - 2) if l is not None else 12 for l in linhas_fl)
         y_fl = y1 - 13 - h_fl
         desenha_linhas(card, d, linhas_fl, f_fl, x0 + 18, y_fl, d.textlength(" ", font=f_fl), alt - 2, ds)
 
 def faixa_rodape(card):
-    """Preto só no rodapé: curva suave, some nos cantos (profundidade)."""
-    band = Image.new("RGBA", (CARD_W, CARD_H), (0, 0, 0, 0))
+    """Preto só no rodapé: curva suave (roundness menor) que some nos
+    cantos; desenhada em 2x e reduzida pra borda sair sem serrilhado."""
+    S = 2
+    band = Image.new("RGBA", (CARD_W*S, CARD_H*S), (0, 0, 0, 0))
     px = band.load()
-    for x in range(CARD_W):
-        t = (2 * x / CARD_W) - 1
-        topo = int(958 + 34 * (t ** 2))
-        for y in range(topo, CARD_H):
+    for x in range(CARD_W*S):
+        t = (2 * x / (CARD_W*S)) - 1
+        topo = int((958 + 22 * (t ** 2)) * S)
+        for y in range(topo, CARD_H*S):
             px[x, y] = (5, 5, 5, 238)
+    band = band.resize((CARD_W, CARD_H), Image.LANCZOS)
     card.alpha_composite(band)
 
 def render(carta, arte_path, saida, foco_y=None):
@@ -242,8 +291,9 @@ def render(carta, arte_path, saida, foco_y=None):
     card.paste(art.crop((cx, cy, cx+iw, cy+ih)), (0, 0))
     tipo_raw = carta.get("tipo") or ""
     lendaria = "Lendár" in tipo_raw
-    # barra de nome (mais larga que a caixa) + custo — 20% de transparência (alpha 204)
-    barra(card, 30, 96, ids, alpha=204, lendaria=lendaria)
+    # barra de nome (mais larga que a caixa) + custo — barras sempre 5% menos
+    # transparentes que a caixa (caixa 45% -> barras 40%, alpha 153)
+    barra(card, 30, 96, ids, alpha=153, lendaria=lendaria)
     d = ImageDraw.Draw(card)
     custo = re.findall(r"\{([^}]*)\}", carta.get("custo") or "")
     ds = 42
@@ -259,8 +309,8 @@ def render(carta, arte_path, saida, foco_y=None):
     x_nome = 56 if lendaria else 36   # lendária: foge do losango do ornamento
     d.text((x_nome, 63 - (bbox[3]-bbox[1])/2 - bbox[1]), carta["nome"], font=f_nome,
            fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 190))
-    # barra de tipo + símbolo do set por raridade — 20% de transparência
-    barra(card, 636, 700, ids, alpha=204)
+    # barra de tipo + símbolo do set por raridade — 40% de transparência
+    barra(card, 636, 700, ids, alpha=153)
     d = ImageDraw.Draw(card)
     f_tipo = ImageFont.truetype(SANS_BOLD, 31)
     tipo_txt = (f"Criatura — {tipo_raw}" if carta.get("poder") is not None and "Criatura" not in tipo_raw else tipo_raw)
