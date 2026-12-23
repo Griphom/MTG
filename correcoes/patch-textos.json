@@ -521,5 +521,13 @@
     "para": "Desvire uma criatura. Ela ganha +1/+2 até o final do turno.",
     "manual": true,
     "origem": "Michel autorizou corrigir (ponto e +1/+2), 23/12"
+  },
+  {
+    "id": "AU-W-026",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Todos servirão, em vida ou em morte? Não sob minha vigilância!” — General Cedric Falcamar",
+    "manual": true,
+    "origem": "flavour ditado pelo Michel na revisão, 23/12"
   }
 ]
