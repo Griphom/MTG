@@ -340,5 +340,13 @@
     "para": "“Nossas dádivas não podem ficar escondidas!” — Elyria Falcamar",
     "manual": true,
     "origem": "flavour ditado pelo Michel na revisão, 23/12"
+  },
+  {
+    "id": "AU-W-012",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Benção ou fardo? Se a Luz me ordenar, aceitarei!” — Elyria, Noviça da Luz",
+    "manual": true,
+    "origem": "flavour ditado pelo Michel na revisão, 23/12"
   }
 ]
