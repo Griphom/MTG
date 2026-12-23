@@ -513,5 +513,13 @@
     "para": "Todas as criaturas que você controla ganham Salvaguarda 1 e +0/+1 enquanto Proteção da Luz estiver em jogo e você controlar dois ou mais artefatos. No início de sua manutenção, ganhe um ponto de vida.",
     "manual": true,
     "origem": "Michel: só ajustar o texto (espaço duplo), 23/12"
+  },
+  {
+    "id": "AU-W-025",
+    "campo": "texto",
+    "de": "Desvire uma criatura, ela ganha +1 /+2 até o final do turno.",
+    "para": "Desvire uma criatura. Ela ganha +1/+2 até o final do turno.",
+    "manual": true,
+    "origem": "Michel autorizou corrigir (ponto e +1/+2), 23/12"
   }
 ]
