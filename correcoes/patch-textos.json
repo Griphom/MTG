@@ -353,7 +353,7 @@
   {
     "id": "AU-W-013",
     "campo": "texto",
-    "de": "{T}: Obtenha indícios 1:  Coloque um marcador +1/+1 em outra criatura que você controla, você pode desvirar aquela criatura.",
+    "de": "{T}: Obtenha indícios 1: Coloque um marcador +1/+1 em outra criatura que você controla, você pode desvirar aquela criatura.",
     "para": "{T}: Obtenha indícios 1. (Coloque um marcador +1/+1 em outra criatura que você controla. Você pode desvirar aquela criatura.)",
     "manual": true,
     "origem": "Michel: os dois-pontos extras viram parênteses de explicação, 23/12"
@@ -365,5 +365,197 @@
     "para": "“Velmar me confiou o futuro da Ordem! Protegerei Elyria com minha vida, ela é o Avatar da Luz!” — Theon, Acólito da Luz",
     "manual": true,
     "origem": "flavour ditado pelo Michel na revisão, 23/12"
+  },
+  {
+    "id": "AU-W-014",
+    "campo": "palavras_chave",
+    "de": "Defensor, Vinculo com a Vida, Salvaguarda descarte um card.",
+    "para": "Defensor, Vínculo com a Vida, Salvaguarda descarte um card",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-W-016",
+    "campo": "palavras_chave",
+    "de": "Indestrutível, Refúgio 10 (Quando entrar, olhe 10 cards do topo do seu grimório. Exile um dos cards que você olhou voltado para baixo e coloque o resto dos cards no fundo do seu grimório em uma ordem aleatória.",
+    "para": "Indestrutível, Refúgio 10 (Quando entrar, olhe 10 cards do topo do seu grimório. Exile um dos cards que você olhou voltado para baixo e coloque o resto dos cards no fundo do seu grimório em uma ordem aleatória",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-W-043",
+    "campo": "palavras_chave",
+    "de": "Lampejo, Voar, Vigilância, Impeto, Indestrutível, Vinculo com a Vida",
+    "para": "Lampejo, Voar, Vigilância, Ímpeto, Indestrutível, Vínculo com a Vida",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-U-002",
+    "campo": "palavras_chave",
+    "de": "Ímpeto, Salvaguarda descarte um card.",
+    "para": "Ímpeto, Salvaguarda descarte um card",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-U-003",
+    "campo": "palavras_chave",
+    "de": "Ímpeto, Indestrutível, Salvaguarda descarte 3 cards.",
+    "para": "Ímpeto, Indestrutível, Salvaguarda descarte 3 cards",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-U-016",
+    "campo": "palavras_chave",
+    "de": "Salvaguarda {2} ",
+    "para": "Salvaguarda {2}",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-U-021",
+    "campo": "palavras_chave",
+    "de": "Voar, Vinculo com a Vida",
+    "para": "Voar, Vínculo com a Vida",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-U-038",
+    "campo": "palavras_chave",
+    "de": "Sacrifique X Pedras de Mana.",
+    "para": "Sacrifique X Pedras de Mana",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-B-009",
+    "campo": "palavras_chave",
+    "de": "Indestrutível ",
+    "para": "Indestrutível",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-B-010",
+    "campo": "palavras_chave",
+    "de": "Indestrutível ",
+    "para": "Indestrutível",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-B-011",
+    "campo": "texto",
+    "de": "A criatura equipada tem Vinculo com a Vida e {W} {T} : Ganhe X pontos de vida onde X é igual a resistência da criatura equipada. {U}, {T}: Desvire uma criatura. {B} {T} Sacrifique uma criatura: O jogador alvo sacrifica uma criatura. { R}, {T} Perca X pontos de vida: Cause X pontos de dano na criatura ou jogador alvo, onde X é o Poder da criatura equipada. {G}, {T}: Adicione {X} a sua reserva de mana, onde X é igual ao custo convertido de mana da criatura equipada.",
+    "para": "A criatura equipada tem Vínculo com a Vida e {W} {T} : Ganhe X pontos de vida onde X é igual a resistência da criatura equipada. {U}, {T}: Desvire uma criatura. {B} {T} Sacrifique uma criatura: O jogador alvo sacrifica uma criatura. { R}, {T} Perca X pontos de vida: Cause X pontos de dano na criatura ou jogador alvo, onde X é o Poder da criatura equipada. {G}, {T}: Adicione {X} a sua reserva de mana, onde X é igual ao custo convertido de mana da criatura equipada.",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-R-028",
+    "campo": "palavras_chave",
+    "de": "Impeto",
+    "para": "Ímpeto",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-G-021",
+    "campo": "palavras_chave",
+    "de": "Lampejo, Voar, Vinculo com a Vida, Atropelar",
+    "para": "Lampejo, Voar, Vínculo com a Vida, Atropelar",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-G-031",
+    "campo": "palavras_chave",
+    "de": "Voar, Impeto, Atropelar",
+    "para": "Voar, Ímpeto, Atropelar",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-L-001",
+    "campo": "palavras_chave",
+    "de": "Porto das Runas entra em jogo virado.",
+    "para": "Porto das Runas entra em jogo virado",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-L-002",
+    "campo": "palavras_chave",
+    "de": "Castelo da Luz entra em jogo virado.",
+    "para": "Castelo da Luz entra em jogo virado",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-L-003",
+    "campo": "palavras_chave",
+    "de": "Monastério da Luz entra em jogo virado.",
+    "para": "Monastério da Luz entra em jogo virado",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-L-004",
+    "campo": "palavras_chave",
+    "de": "Capital entra em jogo virado.",
+    "para": "Capital entra em jogo virado",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-L-005",
+    "campo": "palavras_chave",
+    "de": "Porto das Runas entra em jogo virado.",
+    "para": "Porto das Runas entra em jogo virado",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-L-006",
+    "campo": "palavras_chave",
+    "de": "Ilha Boreal entra em jogo virado.",
+    "para": "Ilha Boreal entra em jogo virado",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-L-007",
+    "campo": "palavras_chave",
+    "de": "Acampamento Nômade entra em jogo virado.",
+    "para": "Acampamento Nômade entra em jogo virado",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-L-008",
+    "campo": "palavras_chave",
+    "de": "Poço Branco entra em jogo virado.",
+    "para": "Poço Branco entra em jogo virado",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-L-009",
+    "campo": "palavras_chave",
+    "de": "Rio Escuro entra em jogo virado.",
+    "para": "Rio Escuro entra em jogo virado",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-L-010",
+    "campo": "palavras_chave",
+    "de": "Entreposto Sul entra em jogo virado.",
+    "para": "Entreposto Sul entra em jogo virado",
+    "manual": true,
+    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
   }
 ]
