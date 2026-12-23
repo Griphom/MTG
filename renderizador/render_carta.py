@@ -122,14 +122,17 @@ def desenha_ornamento(card, ids):
     LW, LH = CARD_W * SS, 170 * SS
     ca, cb = cor_clara(ids)
     escuro = (110, 85, 24) if len(ids) >= 3 else tuple(int(v * 0.5) for v in mistura(ids, 0.95))
-    X0, X1, YT, YB = 14 * SS, 736 * SS, 14 * SS, 96 * SS   # bottom alinhado ao da barra (96)
+    X0, X1, YT, YB = 14 * SS, 736 * SS, 14 * SS, 96 * SS   # a placa SUBSTITUI a barra: mesmo rodapé (96)
     # silhueta: placa de topo ondulado + coroa, numa máscara
     mask = Image.new("L", (LW, LH), 0)
     mp = mask.load()
     for x in range(X0, X1):
         t = (x - X0) / max(1, (X1 - X0 - 1))
         onda = int((3 + 3 * _m.sin(t * _m.pi * 5)) * SS)
-        for y in range(YT + onda, YB):
+        # arremate das pontas: o topo desce em curva nos cantos (nada de recorte saliente)
+        dist_end = min(x - X0, X1 - 1 - x) / SS
+        lift = int(((16 - dist_end) ** 2) / 16 * 0.9 * SS) if dist_end < 16 else 0
+        for y in range(YT + onda + lift, YB):
             mp[x, y] = 255
     dm = ImageDraw.Draw(mask)
     cx = (X0 + X1) // 2
@@ -148,7 +151,7 @@ def desenha_ornamento(card, ids):
         t = (x - X0) / max(1, (X1 - X0 - 1))
         cor = tuple(int(ca[k] + (cb[k] - ca[k]) * t) for k in range(3))
         for y in range(0, YB):
-            px[x, y] = cor + (205,)
+            px[x, y] = cor + (153,)   # alpha das barras (40% opaco): a arte respira igual
     lay.putalpha(ImageChops.multiply(lay.split()[3], mask))
     base = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
     base.alpha_composite(preto)
@@ -353,8 +356,10 @@ def render(carta, arte_path, saida, foco_y=None):
     if lendaria:
         desenha_ornamento(card, ids)
     # barra de nome (mais larga que a caixa) + custo — barras sempre 5% menos
-    # transparentes que a caixa (caixa 45% -> barras 40%, alpha 153)
-    barra(card, 30, 96, ids, alpha=153, lendaria=lendaria)
+    # transparentes que a caixa (caixa 45% -> barras 40%, alpha 153).
+    # Lendária: NÃO há barra — a placa do ornamento a substitui (nome/custo vão sobre ela).
+    if not lendaria:
+        barra(card, 30, 96, ids, alpha=153, lendaria=lendaria)
     d = ImageDraw.Draw(card)
     custo = re.findall(r"\{([^}]*)\}", carta.get("custo") or "")
     ds = 42
