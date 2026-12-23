@@ -117,39 +117,54 @@ def desenha_ornamento(card, ids):
     3+ dourada), com transparência pra arte aparecer através.
     Desenhado em 2x e reduzido (anti-serrilhado)."""
     import math as _m
+    from PIL import ImageFilter, ImageChops
     SS = 2
-    LW, LH = CARD_W * SS, 150 * SS
-    lay = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
-    px = lay.load()
+    LW, LH = CARD_W * SS, 170 * SS
     ca, cb = cor_clara(ids)
     escuro = (110, 85, 24) if len(ids) >= 3 else tuple(int(v * 0.5) for v in mistura(ids, 0.95))
-    X0, X1, YT, YB = 14 * SS, 736 * SS, 18 * SS, 90 * SS   # YB: bottom alinhado ao da barra (96 = 6 + 90)
+    X0, X1, YT, YB = 14 * SS, 736 * SS, 14 * SS, 96 * SS   # bottom alinhado ao da barra (96)
+    # silhueta: placa de topo ondulado + coroa, numa máscara
+    mask = Image.new("L", (LW, LH), 0)
+    mp = mask.load()
+    for x in range(X0, X1):
+        t = (x - X0) / max(1, (X1 - X0 - 1))
+        onda = int((3 + 3 * _m.sin(t * _m.pi * 5)) * SS)
+        for y in range(YT + onda, YB):
+            mp[x, y] = 255
+    dm = ImageDraw.Draw(mask)
+    cx = (X0 + X1) // 2
+    dm.polygon([(cx - 26 * SS, YT + 6 * SS), (cx - 26 * SS, YT - 10 * SS), (cx - 13 * SS, YT + 1 * SS),
+                (cx, YT - 13 * SS), (cx + 13 * SS, YT + 1 * SS), (cx + 26 * SS, YT - 10 * SS),
+                (cx + 26 * SS, YT + 6 * SS)], fill=255)
+    dm.rounded_rectangle([X0, YB - 18 * SS, X1, YB], radius=16 * SS, fill=255)
+    # drop shadow: silhueta deslocada, borrada e escurecida
+    sombra_mask = ImageChops.offset(mask, 4 * SS, 5 * SS).filter(ImageFilter.GaussianBlur(3 * SS))
+    preto = Image.new("RGBA", (LW, LH), (0, 0, 0, 255))
+    preto.putalpha(sombra_mask.point(lambda v: int(v * 0.55)))
+    # placa com degradê da identidade, recortada pela silhueta
+    lay = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+    px = lay.load()
     for x in range(X0, X1):
         t = (x - X0) / max(1, (X1 - X0 - 1))
         cor = tuple(int(ca[k] + (cb[k] - ca[k]) * t) for k in range(3))
-        onda = int((4 + 4 * _m.sin(t * _m.pi * 5)) * SS)   # topo ondulado
-        for y in range(YT + onda, YB):
+        for y in range(0, YB):
             px[x, y] = cor + (205,)
-    # cantos inferiores arredondados
-    for x in range(X0, X1):
-        for y in range(YB - 14 * SS, YB):
-            dx = min(x - X0, X1 - x) / SS; dy = (YB - y) / SS
-            if dx < 14 and dy < 14 and (14 - dx) ** 2 + (14 - dy) ** 2 > 14 ** 2:
-                px[x, y] = (0, 0, 0, 0)
-    d = ImageDraw.Draw(lay)
+    lay.putalpha(ImageChops.multiply(lay.split()[3], mask))
+    base = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+    base.alpha_composite(preto)
+    base.alpha_composite(lay)
+    d = ImageDraw.Draw(base)
     # borda externa (tamanho da barra) e interna (levemente menor, dentro da moldura)
     d.rounded_rectangle([X0, YT + 4 * SS, X1, YB], radius=16 * SS, outline=escuro + (255,), width=2 * SS)
     d.rounded_rectangle([X0 + 6 * SS, YT + 10 * SS, X1 - 6 * SS, YB - 6 * SS],
                         radius=12 * SS, outline=escuro + (235,), width=2 * SS)
-    cx = (X0 + X1) // 2; ty = YT + 6 * SS
     meio = tuple(int((ca[k] + cb[k]) / 2) for k in range(3))
-    d.polygon([(cx - 26 * SS, ty + 2 * SS), (cx - 26 * SS, ty - 14 * SS), (cx - 13 * SS, ty - 3 * SS),
-               (cx, ty - 18 * SS), (cx + 13 * SS, ty - 3 * SS), (cx + 26 * SS, ty - 14 * SS),
+    ty = YT + 6 * SS
+    d.polygon([(cx - 26 * SS, ty + 2 * SS), (cx - 26 * SS, ty - 16 * SS), (cx - 13 * SS, ty - 5 * SS),
+               (cx, ty - 19 * SS), (cx + 13 * SS, ty - 5 * SS), (cx + 26 * SS, ty - 16 * SS),
                (cx + 26 * SS, ty + 2 * SS)], fill=meio + (230,), outline=escuro + (255,))
-    for fx in (X0 + 14 * SS, X1 - 14 * SS):
-        d.ellipse([fx - 6 * SS, YB - 15 * SS, fx + 6 * SS, YB - 3 * SS], fill=meio + (230,), outline=escuro + (255,))
-    lay = lay.resize((CARD_W, 150), Image.LANCZOS)
-    card.alpha_composite(lay, (0, 6))
+    base = base.resize((CARD_W, 170), Image.LANCZOS)
+    card.alpha_composite(base, (0, 0))
 
 def barra(card, y0, y1, ids, alpha=242, lendaria=False, x0=14, x1=CARD_W-14):
     w, h = x1 - x0, y1 - y0
