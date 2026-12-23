@@ -300,7 +300,7 @@
       "poder": 1,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "“A luz mais forte é sempre forjada na escuridão mais profunda!” — Gael Nurvir",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-010.jpg",
@@ -331,7 +331,7 @@
       "poder": 1,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "“Nossas dádivas não podem ficar escondidas!” — Elyria Falcamar",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-011.jpg",
