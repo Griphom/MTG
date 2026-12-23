@@ -66,18 +66,36 @@ def identidade(carta):
         for ch in s.upper():
             if ch in CORES and ch not in ids:
                 ids.append(ch)
-    return ids or ["W"]
+    return ids
 
 def mistura(ids, escurecer=1.0):
+    if not ids:
+        return tuple(int(v * escurecer) for v in (150, 135, 115))
     cs = [CORES[i] for i in ids]
     m = tuple(sum(c[k] for c in cs) / len(cs) for k in range(3))
     return tuple(int(v * escurecer) for v in m)
+
+def tinta(ids):
+    """Regra do Michel (23/12): 2 cores = degradê entre elas; 3+ cores =
+    dourado; 0 cores/incolor = cinza-marrom claro; 1 cor = tom dela."""
+    if len(ids) >= 3:
+        return (150, 122, 42), (112, 90, 26), (120, 98, 34)
+    if len(ids) == 2:
+        a = tuple(int(v * 0.48) for v in CORES[ids[0]])
+        b = tuple(int(v * 0.48) for v in CORES[ids[1]])
+        base = tuple(int((a[k] + b[k]) / 2) for k in range(3))
+        return a, b, base
+    if len(ids) == 1:
+        c = CORES[ids[0]]
+        return (tuple(int(v * 0.44) for v in c), tuple(int(v * 0.32) for v in c),
+                tuple(int(v * 0.30) for v in c))
+    return (122, 110, 94), (96, 86, 72), (104, 94, 80)
 
 def barra(card, y0, y1, ids, alpha=242, lendaria=False, x0=14, x1=CARD_W-14):
     w, h = x1 - x0, y1 - y0
     grad = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     px = grad.load()
-    c_ini = mistura(ids, 0.42); c_fim = mistura(list(reversed(ids)), 0.30)
+    c_ini, c_fim, _ = tinta(ids)
     for x in range(w):
         t = x / max(1, w - 1)
         cor = tuple(int(c_ini[k] + (c_fim[k] - c_ini[k]) * t) for k in range(3))
@@ -150,7 +168,7 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids):
     # véu com 25% de transparência (pedido do Michel, 23/12: alpha ~191)
     veil = Image.new("RGBA", (x1-x0, y1-y0), (0, 0, 0, 0))
     px = veil.load()
-    base = mistura(ids, 0.30)
+    base = tinta(ids)[2]
     for yy in range(y1-y0):
         t = yy / max(1, (y1-y0)-1)
         a = int((183 + 16 * t))
