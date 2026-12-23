@@ -96,6 +96,61 @@ def tinta(ids):
                 tuple(int(v * 0.30) for v in c))
     return (122, 110, 94), (96, 86, 72), (104, 94, 80)
 
+def cor_clara(ids, fator=1.0):
+    """Tom claro da identidade (ornamento lendário): 3+ cores = dourado;
+    2 cores = as duas claras; 1 cor = ela clara; 0 = marrom claro."""
+    def clareia(c, f=1.55):
+        return tuple(min(255, int(v * f + 28)) for v in c)
+    if len(ids) >= 3:
+        return clareia((212, 175, 55), 1.15), clareia((212, 175, 55), 0.95)
+    if len(ids) == 2:
+        return clareia(CORES[ids[0]]), clareia(CORES[ids[1]])
+    if len(ids) == 1:
+        c = clareia(CORES[ids[0]])
+        return c, tuple(int(v * 0.88) for v in c)
+    return (206, 196, 180), (178, 168, 150)
+
+def desenha_ornamento(card, ids):
+    """Ornamento lendário ATRÁS da barra de nome (pedido do Michel, 23/12):
+    placa do tamanho das barras, com coroa e ondas no topo e sainha embaixo,
+    nas cores da identidade da carta (mono-W branca, Boros degradê W/R,
+    3+ dourada), com transparência pra arte aparecer através.
+    Desenhado em 2x e reduzido (anti-serrilhado)."""
+    import math as _m
+    SS = 2
+    LW, LH = CARD_W * SS, 150 * SS
+    lay = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+    px = lay.load()
+    ca, cb = cor_clara(ids)
+    escuro = (110, 85, 24) if len(ids) >= 3 else tuple(int(v * 0.5) for v in mistura(ids, 0.95))
+    X0, X1, YT, YB = 14 * SS, 736 * SS, 18 * SS, 110 * SS
+    for x in range(X0, X1):
+        t = (x - X0) / max(1, (X1 - X0 - 1))
+        cor = tuple(int(ca[k] + (cb[k] - ca[k]) * t) for k in range(3))
+        onda = int((4 + 4 * _m.sin(t * _m.pi * 5)) * SS)   # topo ondulado
+        for y in range(YT + onda, YB):
+            px[x, y] = cor + (205,)
+    # cantos inferiores arredondados
+    for x in range(X0, X1):
+        for y in range(YB - 14 * SS, YB):
+            dx = min(x - X0, X1 - x) / SS; dy = (YB - y) / SS
+            if dx < 14 and dy < 14 and (14 - dx) ** 2 + (14 - dy) ** 2 > 14 ** 2:
+                px[x, y] = (0, 0, 0, 0)
+    d = ImageDraw.Draw(lay)
+    # borda externa (tamanho da barra) e interna (levemente menor, dentro da moldura)
+    d.rounded_rectangle([X0, YT + 4 * SS, X1, YB], radius=16 * SS, outline=escuro + (255,), width=2 * SS)
+    d.rounded_rectangle([X0 + 6 * SS, YT + 10 * SS, X1 - 6 * SS, YB - 6 * SS],
+                        radius=12 * SS, outline=escuro + (235,), width=2 * SS)
+    cx = (X0 + X1) // 2; ty = YT + 6 * SS
+    meio = tuple(int((ca[k] + cb[k]) / 2) for k in range(3))
+    d.polygon([(cx - 26 * SS, ty + 2 * SS), (cx - 26 * SS, ty - 14 * SS), (cx - 13 * SS, ty - 3 * SS),
+               (cx, ty - 18 * SS), (cx + 13 * SS, ty - 3 * SS), (cx + 26 * SS, ty - 14 * SS),
+               (cx + 26 * SS, ty + 2 * SS)], fill=meio + (230,), outline=escuro + (255,))
+    for fx in (X0 + 14 * SS, X1 - 14 * SS):
+        d.ellipse([fx - 6 * SS, YB - 15 * SS, fx + 6 * SS, YB - 3 * SS], fill=meio + (230,), outline=escuro + (255,))
+    lay = lay.resize((CARD_W, 150), Image.LANCZOS)
+    card.alpha_composite(lay, (0, 8))
+
 def barra(card, y0, y1, ids, alpha=242, lendaria=False, x0=14, x1=CARD_W-14):
     w, h = x1 - x0, y1 - y0
     grad = Image.new("RGBA", (w, h), (0, 0, 0, 0))
@@ -116,13 +171,15 @@ def barra(card, y0, y1, ids, alpha=242, lendaria=False, x0=14, x1=CARD_W-14):
     d = ImageDraw.Draw(card)
     d.rounded_rectangle([x0, y0, x1, y1], radius=16, outline=mistura(ids, 0.95) + (255,), width=3)
     if lendaria:
-        # moldura dupla dourada + losangos laterais; o topo ornamental é o
-        # SVG assets/ornamentos/lendario-topo, aplicado ATRÁS da barra.
-        d.rounded_rectangle([x0+5, y0+5, x1-5, y1-5], radius=12, outline=OURO + (255,), width=2)
+        # moldura dupla + losangos laterais na cor clara da identidade
+        # (o ornamento maior vai atrás da barra, via desenha_ornamento).
+        ca, cb = cor_clara(ids)
+        meio = tuple(int((ca[k] + cb[k]) / 2) for k in range(3))
+        d.rounded_rectangle([x0+5, y0+5, x1-5, y1-5], radius=12, outline=meio + (255,), width=2)
         cy = (y0 + y1) // 2
         for cx in (x0 + 20, x1 - 20):
             r = 7
-            d.polygon([(cx, cy-r), (cx+r, cy), (cx, cy+r), (cx-r, cy)], fill=OURO + (255,))
+            d.polygon([(cx, cy-r), (cx+r, cy), (cx, cy+r), (cx-r, cy)], fill=meio + (255,))
 
 def tokenizar(texto):
     partes = re.split(r"(\{[^}]*\})", texto or "")
@@ -279,10 +336,7 @@ def render(carta, arte_path, saida, foco_y=None):
     tipo_raw = carta.get("tipo") or ""
     lendaria = "Lendár" in tipo_raw
     if lendaria:
-        orn = BASE / "assets/ornamentos/lendario-topo.png"
-        if orn.exists():
-            im = Image.open(orn).convert("RGBA").resize((722, 120), Image.LANCZOS)
-            card.alpha_composite(im, (14, 0))
+        desenha_ornamento(card, ids)
     # barra de nome (mais larga que a caixa) + custo — barras sempre 5% menos
     # transparentes que a caixa (caixa 45% -> barras 40%, alpha 153)
     barra(card, 30, 96, ids, alpha=153, lendaria=lendaria)
