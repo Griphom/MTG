@@ -455,5 +455,13 @@
     "para": "A criatura equipada ganha +0/+3 e Vigilância. {W}{W}{W}: Exile Bengala de Velmar. Procure um card de artefato em seu grimório, coloque-o em sua mão e embaralhe. Equipar {2}",
     "manual": true,
     "origem": "sugestão de Falco aprovada pelo Michel (\"ficou ótimo\"), 23/12"
+  },
+  {
+    "id": "AU-W-018",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Algumas inscrições precisam de uma leitura dinâmica para serem memorizadas.” — Zoroar, o último dos Magi",
+    "manual": true,
+    "origem": "flavour ditado pelo Michel na revisão, 23/12"
   }
 ]
