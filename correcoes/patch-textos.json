@@ -529,5 +529,21 @@
     "para": "“Todos servirão, em vida ou em morte? Não sob minha vigilância!” — General Cedric Falcamar",
     "manual": true,
     "origem": "flavour ditado pelo Michel na revisão, 23/12"
+  },
+  {
+    "id": "AU-W-027",
+    "campo": "texto",
+    "de": "Destroi o artefato ou encantamento alvo",
+    "para": "Destrói o artefato ou encantamento alvo.",
+    "manual": true,
+    "origem": "Michel autorizou corrigir (acento e ponto final), 23/12"
+  },
+  {
+    "id": "AU-W-027",
+    "campo": "flavor",
+    "de": null,
+    "para": "“O Caduceu não é bom ou ruim, ele armazena a energia canalizada nele, somente isso.” — Giliat",
+    "manual": true,
+    "origem": "flavour ditado pelo Michel na revisão, 23/12"
   }
 ]
