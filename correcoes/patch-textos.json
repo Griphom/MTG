@@ -21,13 +21,6 @@
     "manual": true
   },
   {
-    "id": "AU-W-013",
-    "campo": "texto",
-    "de": "{T}: Obtenha indícios 1:  Coloque um marcador +1/+1 em outra criatura que você controla, você pode desvirar aquela criatura.",
-    "para": "{T}: Obtenha indícios 1: Coloque um marcador +1/+1 em outra criatura que você controla, você pode desvirar aquela criatura.",
-    "manual": false
-  },
-  {
     "id": "AU-W-015",
     "campo": "texto",
     "de": "{T}:  Sacrifique uma comida, Crie uma ficha de tesouro. Enquanto Irmã Cecília estiver virada, você pode olhar o card do topo de seu grimório. Você pode castar magicas de criatura do topo de seu grimório uma vez por turno.",
@@ -356,5 +349,21 @@
     "para": "{W}, {T}: Coloque um marcador -1/-1 em Elyria, Noviça da Luz. Coloque um marcador +2/+2 em outra criatura que você controla.",
     "manual": true,
     "origem": "Michel autorizou corrigir o ponto perdido, 23/12 (inclui os dois-pontos após {T}, mesmo padrão das outras cartas)"
+  },
+  {
+    "id": "AU-W-013",
+    "campo": "texto",
+    "de": "{T}: Obtenha indícios 1:  Coloque um marcador +1/+1 em outra criatura que você controla, você pode desvirar aquela criatura.",
+    "para": "{T}: Obtenha indícios 1. (Coloque um marcador +1/+1 em outra criatura que você controla. Você pode desvirar aquela criatura.)",
+    "manual": true,
+    "origem": "Michel: os dois-pontos extras viram parênteses de explicação, 23/12"
+  },
+  {
+    "id": "AU-W-013",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Velmar me confiou o futuro da Ordem! Protegerei Elyria com minha vida, ela é o Avatar da Luz!” — Theon, Acólito da Luz",
+    "manual": true,
+    "origem": "flavour ditado pelo Michel na revisão, 23/12"
   }
 ]
