@@ -28,13 +28,6 @@
     "manual": false
   },
   {
-    "id": "AU-W-017",
-    "campo": "texto",
-    "de": "A criatura equipada ganha +0/+3 e vigilância. {W}{W}{W}:  Exile Bengala de Velmar, procure por um card de artefato em seu grimorio, coloque em sua mão, depois embaralhe. Equipar {2}",
-    "para": "A criatura equipada ganha +0/+3 e vigilância. {W}{W}{W}: Exile Bengala de Velmar, procure por um card de artefato em seu grimorio, coloque em sua mão, depois embaralhe. Equipar {2}",
-    "manual": false
-  },
-  {
     "id": "AU-W-018",
     "campo": "custo",
     "de": "{1}{w}",
@@ -454,5 +447,13 @@
     "para": "No início da sua fase de manutenção, ganhe 1 ponto de vida. Quando sua vida for igual ou menor do que 5 pontos de vida, você pode jogar a carta exilada sem pagar seu custo de mana.",
     "manual": true,
     "origem": "Michel confirmou: gatilho único pra 5 ou menos; só o typo ínício corrigido, 23/12"
+  },
+  {
+    "id": "AU-W-017",
+    "campo": "texto",
+    "de": "A criatura equipada ganha +0/+3 e vigilância. {W}{W}{W}:  Exile Bengala de Velmar, procure por um card de artefato em seu grimorio, coloque em sua mão, depois embaralhe. Equipar {2}",
+    "para": "A criatura equipada ganha +0/+3 e Vigilância. {W}{W}{W}: Exile Bengala de Velmar. Procure um card de artefato em seu grimório, coloque-o em sua mão e embaralhe. Equipar {2}",
+    "manual": true,
+    "origem": "sugestão de Falco aprovada pelo Michel (\"ficou ótimo\"), 23/12"
   }
 ]
