@@ -108,40 +108,21 @@ def barra(card, y0, y1, ids, alpha=242, lendaria=False, x0=14, x1=CARD_W-14):
             px[x, y] = cor + (alpha,)
     m = Image.new("L", (w, h), 0)
     ImageDraw.Draw(m).rounded_rectangle([0, 0, w-1, h-1], radius=16, fill=255)
-    card.paste(grad, (x0, y0), m)
+    # paste com máscara IGNORA o alpha da origem (bug clássico do PIL):
+    # compor o alpha no próprio gradiente e usar alpha_composite.
+    from PIL import ImageChops
+    grad.putalpha(ImageChops.multiply(grad.split()[3], m))
+    card.alpha_composite(grad, (x0, y0))
     d = ImageDraw.Draw(card)
     d.rounded_rectangle([x0, y0, x1, y1], radius=16, outline=mistura(ids, 0.95) + (255,), width=3)
     if lendaria:
-        import math as _m
+        # moldura dupla dourada + losangos laterais; o topo ornamental é o
+        # SVG assets/ornamentos/lendario-topo, aplicado ATRÁS da barra.
         d.rounded_rectangle([x0+5, y0+5, x1-5, y1-5], radius=12, outline=OURO + (255,), width=2)
         cy = (y0 + y1) // 2
         for cx in (x0 + 20, x1 - 20):
             r = 7
             d.polygon([(cx, cy-r), (cx+r, cy), (cx, cy+r), (cx-r, cy)], fill=OURO + (255,))
-        # coroa no topo, centro da barra
-        cx = CARD_W // 2; ty = y0 - 4
-        d.polygon([(cx-26, ty+14), (cx-26, ty-8), (cx-13, ty+4), (cx, ty-14),
-                   (cx+13, ty+4), (cx+26, ty-8), (cx+26, ty+14)], fill=OURO + (255,),
-                  outline=(90, 70, 10, 255))
-        for px_ in (cx-26, cx, cx+26):
-            d.ellipse([px_-3, ty-13, px_+3, ty-7], fill=OURO + (255,))
-        # arabescos: onda dourada do centro pros cantos + volutas nas pontas
-        for lado in (-1, 1):
-            pts = []
-            for i in range(41):
-                t = i / 40
-                x = cx + lado * (34 + t * (x1 - x0 - 130) / 2)
-                y = y0 + 9 + _m.sin(t * _m.pi * 3) * 3.2 * (1 - t * 0.5)
-                pts.append((x, y))
-            d.line(pts, fill=OURO + (230,), width=3)
-            ex = cx + lado * (34 + (x1 - x0 - 130) / 2)
-            d.arc([ex - 13, y0 + 1, ex + 13, y0 + 27], start=90 if lado < 0 else 270,
-                  end=450 if lado < 0 else 630, fill=OURO + (255,), width=3)
-            d.ellipse([ex-3, y0+11, ex+3, y0+17], fill=OURO + (255,))
-        # losangos menores ao longo do topo
-        for frac in (0.22, 0.36, 0.64, 0.78):
-            px_ = x0 + (x1 - x0) * frac; r = 4
-            d.polygon([(px_, y0+9-r), (px_+r, y0+9), (px_, y0+9+r), (px_-r, y0+9)], fill=OURO + (220,))
 
 def tokenizar(texto):
     partes = re.split(r"(\{[^}]*\})", texto or "")
@@ -202,7 +183,9 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids):
             px[xx, yy] = cor + (int(132 + 16 * (yy / max(1, (y1-y0)-1))),)
     m = Image.new("L", veil.size, 0)
     ImageDraw.Draw(m).rounded_rectangle([0, 0, veil.size[0]-1, veil.size[1]-1], radius=14, fill=255)
-    card.paste(veil, (x0, y0), m)
+    from PIL import ImageChops
+    veil.putalpha(ImageChops.multiply(veil.split()[3], m))
+    card.alpha_composite(veil, (x0, y0))
     d = ImageDraw.Draw(card)
     d.rounded_rectangle([x0, y0, x1, y1], radius=14, outline=mistura(ids, 0.9) + (255,), width=2)
 
@@ -295,6 +278,11 @@ def render(carta, arte_path, saida, foco_y=None):
     card.paste(art.crop((cx, cy, cx+iw, cy+ih)), (0, 0))
     tipo_raw = carta.get("tipo") or ""
     lendaria = "Lendár" in tipo_raw
+    if lendaria:
+        orn = BASE / "assets/ornamentos/lendario-topo.png"
+        if orn.exists():
+            im = Image.open(orn).convert("RGBA").resize((722, 120), Image.LANCZOS)
+            card.alpha_composite(im, (14, 0))
     # barra de nome (mais larga que a caixa) + custo — barras sempre 5% menos
     # transparentes que a caixa (caixa 45% -> barras 40%, alpha 153)
     barra(card, 30, 96, ids, alpha=153, lendaria=lendaria)
