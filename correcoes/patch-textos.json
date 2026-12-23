@@ -21,13 +21,6 @@
     "manual": true
   },
   {
-    "id": "AU-W-015",
-    "campo": "texto",
-    "de": "{T}:  Sacrifique uma comida, Crie uma ficha de tesouro. Enquanto Irmã Cecília estiver virada, você pode olhar o card do topo de seu grimório. Você pode castar magicas de criatura do topo de seu grimório uma vez por turno.",
-    "para": "{T}: Sacrifique uma comida, Crie uma ficha de tesouro. Enquanto Irmã Cecília estiver virada, você pode olhar o card do topo de seu grimório. Você pode castar magicas de criatura do topo de seu grimório uma vez por turno.",
-    "manual": false
-  },
-  {
     "id": "AU-W-017",
     "campo": "custo",
     "de": "{1}{w}",
@@ -437,5 +430,13 @@
     "para": "Voar, Ímpeto, Atropelar",
     "manual": true,
     "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
+  },
+  {
+    "id": "AU-W-015",
+    "campo": "texto",
+    "de": "{T}: Sacrifique uma comida, Crie uma ficha de tesouro. Enquanto Irmã Cecília estiver virada, você pode olhar o card do topo de seu grimório. Você pode castar magicas de criatura do topo de seu grimório uma vez por turno.",
+    "para": "{T}: Sacrifique uma comida. Crie uma ficha de tesouro. Enquanto Irmã Cecília estiver virada, você pode olhar o card do topo de seu grimório. Você pode conjurar mágicas de criatura do topo de seu grimório uma vez por turno.",
+    "manual": true,
+    "origem": "Michel: conjurar no lugar de castar + correções (ponto e acento), 23/12"
   }
 ]
