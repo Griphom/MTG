@@ -35,13 +35,6 @@
     "manual": false
   },
   {
-    "id": "AU-W-028",
-    "campo": "nome",
-    "de": "Destrruir o mal",
-    "para": "Destruir o Mal",
-    "manual": true
-  },
-  {
     "id": "AU-W-032",
     "campo": "texto",
     "de": " Exile um artefato alvo que você controla. A criatura alvo ganha indestrutível e pode bloquear qualquer número de criaturas atacantes até o final do turno.Compre um card. Ganhe 3 pontos de vida.",
@@ -543,6 +536,30 @@
     "campo": "flavor",
     "de": null,
     "para": "“O Caduceu não é bom ou ruim, ele armazena a energia canalizada nele, somente isso.” — Giliat",
+    "manual": true,
+    "origem": "flavour ditado pelo Michel na revisão, 23/12"
+  },
+  {
+    "id": "AU-W-028",
+    "campo": "nome",
+    "de": "Destrruir o mal",
+    "para": "Destruir o Mal",
+    "manual": true,
+    "origem": "Michel autorizou corrigir (typo do nome), 23/12"
+  },
+  {
+    "id": "AU-W-028",
+    "campo": "texto",
+    "de": "Escolha um - Destroi a criatura com resistencia 4 ou mais, ou, destroi o encantamento alvo",
+    "para": "Escolha um — • Destrói a criatura com resistência 4 ou mais; ou • Destrói o encantamento alvo.",
+    "manual": true,
+    "origem": "Michel autorizou corrigir (acentos, bullets, ponto), 23/12"
+  },
+  {
+    "id": "AU-W-028",
+    "campo": "flavor",
+    "de": null,
+    "para": "“FULMINE!” — Elyria, o Avatar da Luz",
     "manual": true,
     "origem": "flavour ditado pelo Michel na revisão, 23/12"
   }
