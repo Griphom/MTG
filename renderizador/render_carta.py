@@ -140,6 +140,18 @@ def desenha_ornamento(card, ids):
                 (cx, YT - 13 * SS), (cx + 13 * SS, YT + 1 * SS), (cx + 26 * SS, YT - 10 * SS),
                 (cx + 26 * SS, YT + 6 * SS)], fill=255)
     dm.rounded_rectangle([X0, YB - 18 * SS, X1, YB], radius=16 * SS, fill=255)
+    # corta os cantos inferiores (nada de pontas quadradas sobrando embaixo)
+    for bx, sinal in ((X0, 1), (X1, -1)):
+        ccx, ccy, rr = bx + sinal * 16 * SS, YB - 16 * SS, 16 * SS
+        for x in range(min(bx, ccx) - 1, max(bx, ccx) + 2):
+            for y in range(YB - 18 * SS, YB + 1):
+                if (x - ccx) ** 2 + (y - ccy) ** 2 > rr ** 2 and ((sinal > 0 and x < ccx) or (sinal < 0 and x > ccx)) and y > ccy:
+                    mp[x, y] = 0
+    # pontais laterais ornamentais (como a borda de referência): a placa termina em
+    # ponta no meio da lateral, não em canto reto
+    ym = (YT + YB) // 2 + 4 * SS
+    dm.polygon([(X0 + 4 * SS, ym - 20 * SS), (X0 - 10 * SS, ym), (X0 + 4 * SS, ym + 20 * SS)], fill=255)
+    dm.polygon([(X1 - 4 * SS, ym - 20 * SS), (X1 + 10 * SS, ym), (X1 - 4 * SS, ym + 20 * SS)], fill=255)
     # drop shadow: silhueta deslocada, borrada e escurecida
     sombra_mask = ImageChops.offset(mask, 4 * SS, 5 * SS).filter(ImageFilter.GaussianBlur(3 * SS))
     preto = Image.new("RGBA", (LW, LH), (0, 0, 0, 255))
@@ -147,8 +159,8 @@ def desenha_ornamento(card, ids):
     # placa com degradê da identidade, recortada pela silhueta
     lay = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
     px = lay.load()
-    for x in range(X0, X1):
-        t = (x - X0) / max(1, (X1 - X0 - 1))
+    for x in range(X0 - 12 * SS, X1 + 12 * SS):
+        t = min(1.0, max(0.0, (x - X0) / max(1, (X1 - X0 - 1))))
         cor = tuple(int(ca[k] + (cb[k] - ca[k]) * t) for k in range(3))
         for y in range(0, YB):
             px[x, y] = cor + (153,)   # alpha das barras (40% opaco): a arte respira igual
@@ -162,6 +174,11 @@ def desenha_ornamento(card, ids):
     d.rounded_rectangle([X0 + 6 * SS, YT + 10 * SS, X1 - 6 * SS, YB - 6 * SS],
                         radius=12 * SS, outline=escuro + (235,), width=2 * SS)
     meio = tuple(int((ca[k] + cb[k]) / 2) for k in range(3))
+    ym = (YT + YB) // 2 + 4 * SS
+    d.polygon([(X0 + 4 * SS, ym - 20 * SS), (X0 - 10 * SS, ym), (X0 + 4 * SS, ym + 20 * SS)],
+              outline=escuro + (255,), width=2 * SS)
+    d.polygon([(X1 - 4 * SS, ym - 20 * SS), (X1 + 10 * SS, ym), (X1 - 4 * SS, ym + 20 * SS)],
+              outline=escuro + (255,), width=2 * SS)
     ty = YT + 6 * SS
     d.polygon([(cx - 26 * SS, ty + 2 * SS), (cx - 26 * SS, ty - 16 * SS), (cx - 13 * SS, ty - 5 * SS),
                (cx, ty - 19 * SS), (cx + 13 * SS, ty - 5 * SS), (cx + 26 * SS, ty - 16 * SS),
