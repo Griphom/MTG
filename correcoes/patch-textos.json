@@ -438,5 +438,21 @@
     "para": "{T}: Sacrifique uma comida. Crie uma ficha de tesouro. Enquanto Irmã Cecília estiver virada, você pode olhar o card do topo de seu grimório. Você pode conjurar mágicas de criatura do topo de seu grimório uma vez por turno.",
     "manual": true,
     "origem": "Michel: conjurar no lugar de castar + correções (ponto e acento), 23/12"
+  },
+  {
+    "id": "AU-W-016",
+    "campo": "palavras_chave",
+    "de": "Indestrutível, Refúgio 10 (Quando entrar, olhe 10 cards do topo do seu grimório. Exile um dos cards que você olhou voltado para baixo e coloque o resto dos cards no fundo do seu grimório em uma ordem aleatória.",
+    "para": "Indestrutível, Refúgio 10 (Quando entrar, olhe os 10 cards do topo do seu grimório. Exile um deles voltado para baixo e coloque o resto no fundo do seu grimório em ordem aleatória.)",
+    "manual": true,
+    "origem": "melhoria de texto aprovada pelo Michel, 23/12 (fecha o parêntese do Refúgio)"
+  },
+  {
+    "id": "AU-W-016",
+    "campo": "texto",
+    "de": "No ínício da sua fase de manutenção, ganhe 1 ponto de vida. Quando sua vida for igual ou menor do que 5 pontos de vida, você pode jogar a carta exilada sem pagar seu custo de mana.",
+    "para": "No início da sua fase de manutenção, ganhe 1 ponto de vida. Quando sua vida for igual ou menor do que 5 pontos de vida, você pode jogar a carta exilada sem pagar seu custo de mana.",
+    "manual": true,
+    "origem": "Michel confirmou: gatilho único pra 5 ou menos; só o typo ínício corrigido, 23/12"
   }
 ]
