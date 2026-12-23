@@ -488,5 +488,21 @@
     "para": "Escolha um — • As criaturas atacantes que você controla ganham +X/+0 até o final do turno, onde X é a maior resistência entre as criaturas que você controla; ou • As criaturas atacantes que seus oponentes controlam ganham -0/-X até o final do turno, onde X é o maior poder entre as criaturas que você controla.",
     "manual": true,
     "origem": "Michel: segundo modo também é até o final do turno, 23/12"
+  },
+  {
+    "id": "AU-W-022",
+    "campo": "texto",
+    "de": "Desvire uma criatura que você controla, Investigue.",
+    "para": "Desvire uma criatura que você controla.\nInvestigue.",
+    "manual": true,
+    "origem": "Michel: quebrar em duas linhas/frases, 23/12"
+  },
+  {
+    "id": "AU-W-022",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Nunca deixe para amanhã a explicação que pode ficar para depois de amanhã.” — Alaric e Elyria sobre Cedric Falcamar",
+    "manual": true,
+    "origem": "flavour ditado pelo Michel na revisão, 23/12"
   }
 ]
