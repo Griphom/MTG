@@ -389,11 +389,11 @@
       "custo": "{1}{W}",
       "tipo": "Clérigo Aliado",
       "palavras_chave": "Iniciativa",
-      "texto": "{T}: Obtenha indícios 1: Coloque um marcador +1/+1 em outra criatura que você controla, você pode desvirar aquela criatura.",
+      "texto": "{T}: Obtenha indícios 1. (Coloque um marcador +1/+1 em outra criatura que você controla. Você pode desvirar aquela criatura.)",
       "poder": 2,
       "resistencia": 1,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "“Velmar me confiou o futuro da Ordem! Protegerei Elyria com minha vida, ela é o Avatar da Luz!” — Theon, Acólito da Luz",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-013.jpg",
