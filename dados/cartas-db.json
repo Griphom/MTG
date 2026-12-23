@@ -637,7 +637,7 @@
       "custo": "{1}{W}{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "Escolha um - • As criaturas atacantes que você controla ganham +X/+0 até o final do turno, onde X é a maior resistência entre as criaturas que você controla; ou • As criaturas atacantes que seus oponentes controlam ganham -0/-X onde X é o maior poder entre as criaturas que você controla.",
+      "texto": "Escolha um — • As criaturas atacantes que você controla ganham +X/+0 até o final do turno, onde X é a maior resistência entre as criaturas que você controla; ou • As criaturas atacantes que seus oponentes controlam ganham -0/-X até o final do turno, onde X é o maior poder entre as criaturas que você controla.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
