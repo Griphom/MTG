@@ -471,5 +471,21 @@
     "para": "“Levante as mãos e grite menina: ILUMINE!” — Gael Nurvir",
     "manual": true,
     "origem": "flavour ditado pelo Michel na revisão, 23/12"
+  },
+  {
+    "id": "AU-W-020",
+    "campo": "texto",
+    "de": "Escolha um — • Você ganha 3 de vida; ou • Exile a criatura alvo Preta",
+    "para": "Escolha um — • Você ganha 3 de vida; ou • Exile a criatura alvo Preta.",
+    "manual": true,
+    "origem": "Michel autorizou corrigir (ponto final), 23/12"
+  },
+  {
+    "id": "AU-W-020",
+    "campo": "flavor",
+    "de": null,
+    "para": "“O que eles ensinam nesse monastério? Receitas de chá?” — Íria Falcamar",
+    "manual": true,
+    "origem": "flavour ditado pelo Michel na revisão, 23/12"
   }
 ]
