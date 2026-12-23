@@ -1,25 +1,29 @@
 #!/usr/bin/env python3
 """
-Renderizador de cartas (criaturas e demais tipos) v0.1 — Aura e Umbra.
-Direção (Michel, 23/12/2026): borderless full-bleed como os terrenos,
-mas com a identidade visual de uma carta de Magic de verdade:
-- borda preta externa e faixa preta no rodapé com o artista
-- barra de nome com custo em discos à direita
-- barra de tipo com o símbolo do set (Sol da Luz) colorido pela RARIDADE
-- caixa de texto com véu tingido pela identidade de cor da carta
-  (ex.: Boros W/R = véu avermelhado; mono-W = véu claro quente)
-- placa de poder/resistência no canto inferior direito
+Renderizador de cartas v0.2 — Aura e Umbra.
+Correções do Michel (23/12/2026) sobre a v0.1:
+1) P/T centralizado na placa.
+2) Caixa de texto com +10% de transparência e 3 áreas de espaçamento
+   dinâmico (habilidades / efeitos / flavour): área ausente cede espaço
+   às outras; com as 3 áreas, a fonte cai 1pt.
+3) Barras de nome e de tipo um pouco mais largas que a caixa de texto;
+   barra de nome com 5% de transparência; carta lendária ganha ornamento
+   dourado na barra de nome (moldura dupla, losangos e coroa).
+4) Fonte do nome com acentos nativos: Almendra Bold (sem remendo manual).
+5) Preto só no rodapé: faixa preta de curva suave que some nos cantos
+   (profundidade), sem moldura preta em volta da carta.
+Mantido da v0.1: borda/faixa com artista no rodapé, custo em discos,
+símbolo do set (Sol da Luz) colorido pela raridade, véu tingido pela
+identidade de cor.
 Uso: python3 render_carta.py AU-W-004 [--db caminho] [--arte caminho] [--saida pasta] [--foco-y 0.35]
-Lê a carta do banco JSON (dados/cartas-db.json) e a arte de arte.arquivo.
 """
-import sys, json, re, unicodedata, math
+import sys, json, re
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont
 
 BASE = Path(__file__).resolve().parent.parent
 CARD_W, CARD_H = 750, 1050
-MARGEM = 26                      # borda preta externa
-FONTE_NOME = str(BASE / "assets/fontes/Magicmedieval-pRV1.ttf")
+FONTE_NOME = str(BASE / "assets/fontes/Almendra-Bold.ttf")
 _fonte_dir = Path("/usr/share/fonts/truetype/liberation")
 SANS = str(_fonte_dir / "LiberationSans-Regular.ttf")
 SANS_BOLD = str(_fonte_dir / "LiberationSans-Bold.ttf")
@@ -31,39 +35,9 @@ CORES = {"W": (240, 236, 205), "U": (30, 110, 175), "B": (70, 58, 66),
          "R": (205, 45, 40), "G": (20, 115, 70)}
 RARIDADE_COR = {"C": (25, 25, 25), "I": (150, 165, 178),
                 "R": (201, 162, 39), "M": (226, 88, 34)}
-
-def draw_nome_medieval(d, xy, texto, fonte, fill, tamanho=50):
-    x, y = xy
-    sw = max(2, tamanho // 16)
-    for ch in texto:
-        decomp = unicodedata.normalize("NFD", ch)
-        base = decomp[0]; marcas = decomp[1:]
-        adv = d.textlength(base, font=fonte)
-        if base != " ":
-            bbox = d.textbbox((0, 0), base, font=fonte)
-            d.text((x, y), base, font=fonte, fill=fill, stroke_width=2, stroke_fill=(0, 0, 0, 190))
-            cx = x + adv / 2; topo = y + bbox[1]
-            for m in marcas:
-                nome_m = unicodedata.name(m, "")
-                if "ACUTE" in nome_m:
-                    d.line([cx - tamanho*0.10, topo - tamanho*0.06, cx + tamanho*0.12, topo - tamanho*0.24], fill=fill, width=sw)
-                elif "GRAVE" in nome_m:
-                    d.line([cx + tamanho*0.10, topo - tamanho*0.06, cx - tamanho*0.12, topo - tamanho*0.24], fill=fill, width=sw)
-                elif "CIRCUMFLEX" in nome_m:
-                    d.line([cx - tamanho*0.16, topo - tamanho*0.10, cx, topo - tamanho*0.26], fill=fill, width=sw)
-                    d.line([cx, topo - tamanho*0.26, cx + tamanho*0.16, topo - tamanho*0.10], fill=fill, width=sw)
-                elif "TILDE" in nome_m:
-                    pts = [(cx - tamanho*0.18 + i * tamanho*0.045, topo - tamanho*0.16 + math.sin(i * 1.6) * tamanho*0.045) for i in range(9)]
-                    d.line(pts, fill=fill, width=sw)
-                elif "CEDILLA" in nome_m:
-                    by = y + bbox[3]
-                    d.line([cx, by - tamanho*0.02, cx, by + tamanho*0.10], fill=fill, width=sw)
-                    d.line([cx, by + tamanho*0.10, cx - tamanho*0.10, by + tamanho*0.16], fill=fill, width=sw)
-        x += adv
-    return x
+OURO = (212, 175, 55)
 
 def disco(chave, s):
-    """Disco de mana/custo: colorido do assets, genérico desenhado, T do assets."""
     chave = str(chave).upper()
     p = DISCOS / f"{chave}.png"
     if p.exists():
@@ -99,9 +73,7 @@ def mistura(ids, escurecer=1.0):
     m = tuple(sum(c[k] for c in cs) / len(cs) for k in range(3))
     return tuple(int(v * escurecer) for v in m)
 
-def barra(card, y0, y1, ids, alpha=225):
-    """Barra (nome/tipo) com gradiente horizontal tingido pela identidade."""
-    x0, x1 = MARGEM + 8, CARD_W - MARGEM - 8
+def barra(card, y0, y1, ids, alpha=242, lendaria=False, x0=14, x1=CARD_W-14):
     w, h = x1 - x0, y1 - y0
     grad = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     px = grad.load()
@@ -115,8 +87,18 @@ def barra(card, y0, y1, ids, alpha=225):
     ImageDraw.Draw(m).rounded_rectangle([0, 0, w-1, h-1], radius=16, fill=255)
     card.paste(grad, (x0, y0), m)
     d = ImageDraw.Draw(card)
-    borda = mistura(ids, 0.95)
-    d.rounded_rectangle([x0, y0, x1, y1], radius=16, outline=borda + (255,), width=3)
+    d.rounded_rectangle([x0, y0, x1, y1], radius=16, outline=mistura(ids, 0.95) + (255,), width=3)
+    if lendaria:
+        d.rounded_rectangle([x0+5, y0+5, x1-5, y1-5], radius=12, outline=OURO + (255,), width=2)
+        cy = (y0 + y1) // 2
+        for cx in (x0 + 20, x1 - 20):
+            r = 7
+            d.polygon([(cx, cy-r), (cx+r, cy), (cx, cy+r), (cx-r, cy)], fill=OURO + (255,))
+        # coroa no topo, centro da barra
+        cx = CARD_W // 2; ty = y0 - 4
+        d.polygon([(cx-26, ty+14), (cx-26, ty-8), (cx-13, ty+4), (cx, ty-14),
+                   (cx+13, ty+4), (cx+26, ty-8), (cx+26, ty+14)], fill=OURO + (255,),
+                  outline=(90, 70, 10, 255))
 
 def tokenizar(texto):
     partes = re.split(r"(\{[^}]*\})", texto or "")
@@ -130,14 +112,48 @@ def tokenizar(texto):
                     toks.append(("txt", w))
     return toks
 
-def desenha_texto(card, carta, x0, y0, x1, y1, ids):
-    """Texto de regras com símbolos inline; encolhe a fonte até caber."""
+def quebrar(d, paragrafos, f, largura_max, ds):
+    """Retorna lista de linhas; cada linha é lista de tokens (tipo, valor, largura); None = quebra de parágrafo."""
+    linhas = []
+    for pi, par in enumerate(paragrafos):
+        linha = []; lw = 0
+        for tipo, val in tokenizar(par):
+            w = ds if tipo == "sym" else d.textlength(val, font=f)
+            esp = 0 if lw == 0 else d.textlength(" ", font=f)
+            if lw > 0 and lw + esp + w > largura_max:
+                linhas.append(linha); linha = []; lw = 0; esp = 0
+            linha.append((tipo, val, w)); lw += esp + w
+        if linha:
+            linhas.append(linha)
+        if pi < len(paragrafos) - 1:
+            linhas.append(None)
+    return linhas
+
+def desenha_linhas(card, d, linhas, f, x0, y, largura_espaco, alt_linha, ds):
+    for item in linhas:
+        if item is None:
+            y += 12; continue
+        x = x0
+        for tipo, val, w in item:
+            if tipo == "sym":
+                card.alpha_composite(disco(val, ds), (int(x), int(y + (alt_linha - ds) / 2 - 3)))
+                x += ds
+            else:
+                if x > x0:
+                    x += largura_espaco
+                d.text((x, y), val, font=f, fill=(250, 248, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 120))
+                x += w
+        y += alt_linha
+    return y
+
+def caixa_texto(card, carta, x0, y0, x1, y1, ids):
+    # véu com +10% de transparência (alpha x0.9 em relação à v0.1)
     veil = Image.new("RGBA", (x1-x0, y1-y0), (0, 0, 0, 0))
     px = veil.load()
     base = mistura(ids, 0.30)
     for yy in range(y1-y0):
         t = yy / max(1, (y1-y0)-1)
-        a = int(198 + 34 * t)
+        a = int((178 + 30 * t))
         for xx in range(x1-x0):
             px[xx, yy] = base + (a,)
     m = Image.new("L", veil.size, 0)
@@ -146,119 +162,124 @@ def desenha_texto(card, carta, x0, y0, x1, y1, ids):
     d = ImageDraw.Draw(card)
     d.rounded_rectangle([x0, y0, x1, y1], radius=14, outline=mistura(ids, 0.9) + (255,), width=2)
 
-    paragrafos = []
     kw = (carta.get("palavras_chave") or "").strip()
-    if kw:
-        paragrafos.append(kw)
-    if carta.get("texto"):
-        paragrafos.append(carta["texto"].strip())
+    texto = (carta.get("texto") or "").strip()
     flavor = (carta.get("flavor") or "").strip()
+    n_areas = sum(1 for a in (kw, texto, flavor) if a)
 
     for tam in (31, 29, 27, 25, 23):
-        f = ImageFont.truetype(SANS, tam)
-        f_fl = ImageFont.truetype(SANS_ITALIC, tam - 2)
-        ds = int(tam * 0.92)  # tamanho do disco inline
-        linhas = []           # (lista de (tipo, valor, largura), altura)
+        t_eff = tam - 1 if n_areas == 3 else tam   # 3 áreas: fonte -1pt
+        f = ImageFont.truetype(SANS, t_eff)
+        f_fl = ImageFont.truetype(SANS_ITALIC, t_eff - 2)
+        ds = int(t_eff * 0.92)
+        alt = t_eff + 9
         largura_max = (x1 - x0) - 36
-        for pi, par in enumerate(paragrafos):
-            linha = []; lw = 0
-            for tipo, val in tokenizar(par):
-                w = ds if tipo == "sym" else d.textlength(val, font=f)
-                esp = 0 if lw == 0 else d.textlength(" ", font=f)
-                if lw > 0 and lw + esp + w > largura_max:
-                    linhas.append(linha); linha = []; lw = 0; esp = 0
-                linha.append((tipo, val, w)); lw += esp + w
-            if linha:
-                linhas.append(linha)
-            linhas.append(None)  # quebra de parágrafo
-        if linhas and linhas[-1] is None:
-            linhas.pop()
-        alt_linha = tam + 9
-        total = len([l for l in linhas if l is not None]) * alt_linha + len([l for l in linhas if l is None]) * 12
-        if flavor:
-            total += 14 + (tam - 2) + 8
-        if total <= (y1 - y0) - 28:
+        linhas_kw = quebrar(d, [kw], f, largura_max, ds) if kw else []
+        linhas_tx = quebrar(d, [texto], f, largura_max, ds) if texto else []
+        linhas_fl = quebrar(d, [flavor], f_fl, largura_max, ds) if flavor else []
+        def altura(linhas, a):
+            return sum(a if l is not None else 12 for l in linhas)
+        total = altura(linhas_kw, alt) + altura(linhas_tx, alt) + altura(linhas_fl, alt - 2)
+        if kw and texto:
+            total += 12
+        if flavor and (kw or texto):
+            total += 12
+        if total <= (y1 - y0) - 26:
             break
-    y = y0 + 15
-    for item in linhas:
-        if item is None:
-            y += 12; continue
-        x = x0 + 18
-        for tipo, val, w in item:
-            if tipo == "sym":
-                card.alpha_composite(disco(val, ds), (int(x), int(y + (alt_linha - ds) / 2 - 3)))
-                x += ds
-            else:
-                if x > x0 + 18:
-                    x += d.textlength(" ", font=f)
-                d.text((x, y), val, font=f, fill=(250, 248, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 120))
-                x += w
-        y += alt_linha
-    if flavor:
-        y += 12
-        d.text((x0 + 18, y), flavor, font=f_fl, fill=(238, 234, 220, 235))
+    # áreas dinâmicas: habilidades no topo, flavour ancorado embaixo, efeitos no meio
+    y = y0 + 13
+    if linhas_kw:
+        y = desenha_linhas(card, d, linhas_kw, f, x0 + 18, y, d.textlength(" ", font=f), alt, ds)
+        if linhas_tx:
+            y += 12
+    if linhas_tx:
+        desenha_linhas(card, d, linhas_tx, f, x0 + 18, y, d.textlength(" ", font=f), alt, ds)
+    if linhas_fl:
+        h_fl = sum((alt - 2) if l is not None else 12 for l in linhas_fl)
+        y_fl = y1 - 13 - h_fl
+        desenha_linhas(card, d, linhas_fl, f_fl, x0 + 18, y_fl, d.textlength(" ", font=f_fl), alt - 2, ds)
+
+def faixa_rodape(card):
+    """Preto só no rodapé: curva suave, some nos cantos (profundidade)."""
+    band = Image.new("RGBA", (CARD_W, CARD_H), (0, 0, 0, 0))
+    px = band.load()
+    for x in range(CARD_W):
+        t = (2 * x / CARD_W) - 1
+        topo = int(958 + 34 * (t ** 2))
+        for y in range(topo, CARD_H):
+            px[x, y] = (5, 5, 5, 238)
+    card.alpha_composite(band)
 
 def render(carta, arte_path, saida, foco_y=None):
     ids = identidade(carta)
-    card = Image.new("RGBA", (CARD_W, CARD_H), (8, 8, 8, 255))
-    # arte full-bleed dentro da borda preta
+    card = Image.new("RGBA", (CARD_W, CARD_H), (0, 0, 0, 255))
     art = Image.open(arte_path).convert("RGB")
-    iw, ih = CARD_W - 2*MARGEM, 958 - MARGEM
+    iw, ih = CARD_W, CARD_H
     esc = max(iw / art.size[0], ih / art.size[1])
     art = art.resize((int(art.size[0]*esc + 0.5), int(art.size[1]*esc + 0.5)), Image.LANCZOS)
     fx = (carta.get("arte", {}).get("foco") or {}).get("x", 0.5)
     fy = foco_y if foco_y is not None else (carta.get("arte", {}).get("foco") or {}).get("y", 0.38)
     cx = int(art.size[0] * fx - iw/2); cy = int(art.size[1] * fy - ih/2)
     cx = max(0, min(art.size[0]-iw, cx)); cy = max(0, min(art.size[1]-ih, cy))
-    card.paste(art.crop((cx, cy, cx+iw, cy+ih)), (MARGEM, MARGEM))
-    d = ImageDraw.Draw(card)
-    # barra de nome + custo
-    barra(card, 40, 108, ids)
+    card.paste(art.crop((cx, cy, cx+iw, cy+ih)), (0, 0))
+    tipo_raw = carta.get("tipo") or ""
+    lendaria = "Lendár" in tipo_raw
+    # barra de nome (mais larga que a caixa) + custo
+    barra(card, 30, 96, ids, alpha=242, lendaria=lendaria)
     d = ImageDraw.Draw(card)
     custo = re.findall(r"\{([^}]*)\}", carta.get("custo") or "")
     ds = 42
-    x_custo = CARD_W - MARGEM - 26 - len(custo)*ds - (len(custo)-1)*5
+    x_custo = CARD_W - 14 - 16 - len(custo)*ds - (len(custo)-1)*5
     xc = x_custo
     for s in custo:
-        card.alpha_composite(disco(s, ds), (int(xc), 53)); xc += ds + 5
-    f_nome = ImageFont.truetype(FONTE_NOME, 47)
-    nome = carta["nome"]
-    while draw_nome_medieval(ImageDraw.Draw(Image.new("RGBA", (10, 10))), (0, 0), nome, f_nome, (0, 0, 0, 0), 47) > (x_custo - 70) and f_nome.size > 30:
-        f_nome = ImageFont.truetype(FONTE_NOME, f_nome.size - 3)
-    draw_nome_medieval(d, (MARGEM + 28, 52), nome, f_nome, (255, 252, 240, 255), f_nome.size)
-    # barra de tipo + símbolo do set (Sol da Luz, cor = raridade)
-    barra(card, 640, 704, ids)
+        card.alpha_composite(disco(s, ds), (int(xc), 42)); xc += ds + 5
+    tam = 46
+    f_nome = ImageFont.truetype(FONTE_NOME, tam)
+    while d.textlength(carta["nome"], font=f_nome) > (x_custo - 60) and tam > 28:
+        tam -= 2; f_nome = ImageFont.truetype(FONTE_NOME, tam)
+    bbox = d.textbbox((0, 0), carta["nome"], font=f_nome)
+    x_nome = 56 if lendaria else 36   # lendária: foge do losango do ornamento
+    d.text((x_nome, 63 - (bbox[3]-bbox[1])/2 - bbox[1]), carta["nome"], font=f_nome,
+           fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 190))
+    # barra de tipo + símbolo do set por raridade
+    barra(card, 636, 700, ids, alpha=242)
     d = ImageDraw.Draw(card)
-    f_tipo = ImageFont.truetype(SANS_BOLD, 32)
-    tipo = carta.get("tipo") or ""
-    tipo_txt = (f"Criatura — {tipo}" if carta.get("poder") is not None and "Criatura" not in tipo else tipo)
-    d.text((MARGEM + 28, 655), tipo_txt, font=f_tipo, fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 170))
+    f_tipo = ImageFont.truetype(SANS_BOLD, 31)
+    tipo_txt = (f"Criatura — {tipo_raw}" if carta.get("poder") is not None and "Criatura" not in tipo_raw else tipo_raw)
+    bbox = d.textbbox((0, 0), tipo_txt, font=f_tipo)
+    d.text((36, 668 - (bbox[3]-bbox[1])/2 - bbox[1]), tipo_txt, font=f_tipo,
+           fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 170))
     rar = (carta.get("raridade") or "C").upper()
     sol = silhouette(VETOR / "W.png", RARIDADE_COR.get(rar, (25, 25, 25)))
-    ss = 46; sol = sol.resize((ss, int(ss * sol.size[1] / sol.size[0])), Image.LANCZOS)
+    ss = 44; sol = sol.resize((ss, int(ss * sol.size[1] / sol.size[0])), Image.LANCZOS)
     sombra = silhouette(VETOR / "W.png", (0, 0, 0)); sombra = sombra.resize(sol.size, Image.LANCZOS)
-    card.alpha_composite(sombra, (CARD_W - MARGEM - 30 - sol.size[0] + 2, 649 + 2))
-    card.alpha_composite(sol, (CARD_W - MARGEM - 30 - sol.size[0], 649))
-    # caixa de texto
-    desenha_texto(card, carta, MARGEM + 8, 712, CARD_W - MARGEM - 8, 946, ids)
+    card.alpha_composite(sombra, (CARD_W - 36 - sol.size[0] + 2, 647 + 2))
+    card.alpha_composite(sol, (CARD_W - 36 - sol.size[0], 647))
+    # caixa de texto (mais estreita que as barras)
+    caixa_texto(card, carta, 26, 708, CARD_W - 26, 940, ids)
     d = ImageDraw.Draw(card)
-    # placa P/T
+    # placa P/T centralizada
     if carta.get("poder") is not None:
         pt = f"{carta['poder']}/{carta['resistencia']}"
-        f_pt = ImageFont.truetype(SANS_BOLD, 42)
-        tw = d.textlength(pt, font=f_pt)
-        x0p, y0p = CARD_W - MARGEM - 30 - tw - 36, 906
-        d.rounded_rectangle([x0p, y0p, CARD_W - MARGEM - 6, 962], radius=12,
+        f_pt = ImageFont.truetype(SANS_BOLD, 40)
+        bbox = d.textbbox((0, 0), pt, font=f_pt)
+        tw = bbox[2] - bbox[0]; th = bbox[3] - bbox[1]
+        x1p, y0p, y1p = CARD_W - 20, 902, 958
+        x0p = x1p - tw - 40
+        d.rounded_rectangle([x0p, y0p, x1p, y1p], radius=12,
                             fill=mistura(ids, 0.35) + (255,), outline=mistura(ids, 0.95) + (255,), width=3)
-        d.text((x0p + 18, y0p + 5), pt, font=f_pt, fill=(255, 252, 240, 255))
-    # rodapé sobre a faixa preta: artista à esquerda, id/marca à direita
+        d.text(((x0p + x1p)/2 - tw/2 - bbox[0], (y0p + y1p)/2 - th/2 - bbox[1]), pt,
+               font=f_pt, fill=(255, 252, 240, 255))
+    # rodapé preto curvo + créditos
+    faixa_rodape(card)
+    d = ImageDraw.Draw(card)
     f_rod = ImageFont.truetype(SANS, 22)
     artista = carta.get("artista") or "Falco"
-    d.text((MARGEM + 4, 996), f"Artista: {artista}", font=f_rod, fill=(235, 232, 222, 235))
+    d.text((30, 1002), f"Artista: {artista}", font=f_rod, fill=(235, 232, 222, 235))
     marca = f"{carta['id']} • Aura e Umbra • PT"
     tw = d.textlength(marca, font=f_rod)
-    d.text((CARD_W - MARGEM - 4 - tw, 996), marca, font=f_rod, fill=(235, 232, 222, 200))
-    # contorno final arredondado
+    d.text((CARD_W - 30 - tw, 1002), marca, font=f_rod, fill=(235, 232, 222, 200))
+    # cantos arredondados finais
     mask = Image.new("L", (CARD_W, CARD_H), 0)
     ImageDraw.Draw(mask).rounded_rectangle([0, 0, CARD_W-1, CARD_H-1], radius=36, fill=255)
     final = Image.new("RGBA", (CARD_W, CARD_H), (0, 0, 0, 0))
