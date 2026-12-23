@@ -761,7 +761,7 @@
       "custo": "{1}{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "Desvire uma criatura, ela ganha +1 /+2 até o final do turno.",
+      "texto": "Desvire uma criatura. Ela ganha +1/+2 até o final do turno.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
