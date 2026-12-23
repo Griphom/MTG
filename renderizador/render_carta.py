@@ -123,7 +123,7 @@ def desenha_ornamento(card, ids):
     px = lay.load()
     ca, cb = cor_clara(ids)
     escuro = (110, 85, 24) if len(ids) >= 3 else tuple(int(v * 0.5) for v in mistura(ids, 0.95))
-    X0, X1, YT, YB = 14 * SS, 736 * SS, 18 * SS, 110 * SS
+    X0, X1, YT, YB = 14 * SS, 736 * SS, 18 * SS, 90 * SS   # YB: bottom alinhado ao da barra (96 = 6 + 90)
     for x in range(X0, X1):
         t = (x - X0) / max(1, (X1 - X0 - 1))
         cor = tuple(int(ca[k] + (cb[k] - ca[k]) * t) for k in range(3))
@@ -149,7 +149,7 @@ def desenha_ornamento(card, ids):
     for fx in (X0 + 14 * SS, X1 - 14 * SS):
         d.ellipse([fx - 6 * SS, YB - 15 * SS, fx + 6 * SS, YB - 3 * SS], fill=meio + (230,), outline=escuro + (255,))
     lay = lay.resize((CARD_W, 150), Image.LANCZOS)
-    card.alpha_composite(lay, (0, 8))
+    card.alpha_composite(lay, (0, 6))
 
 def barra(card, y0, y1, ids, alpha=242, lendaria=False, x0=14, x1=CARD_W-14):
     w, h = x1 - x0, y1 - y0
