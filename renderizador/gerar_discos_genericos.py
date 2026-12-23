@@ -18,3 +18,7 @@ for n in range(10):
     out = DISCOS / f"N{n}.png"
     cairosvg.svg2png(url=str(svg), write_to=str(out), output_width=240, output_height=240)
     print("ok", out)
+
+# X (custos variáveis, ex.: {X}{W}) — o renderizador procura discos/X.png
+cairosvg.svg2png(url=str(VETOR / "generico-X.svg"), write_to=str(DISCOS / "X.png"), output_width=240, output_height=240)
+print("ok", DISCOS / "X.png")
