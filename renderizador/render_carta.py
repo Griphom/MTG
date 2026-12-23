@@ -351,17 +351,16 @@ def render(carta, arte_path, saida, foco_y=None):
     f_nome = ImageFont.truetype(FONTE_NOME, tam)
     while d.textlength(carta["nome"], font=f_nome) > (x_custo - 60) and tam > 28:
         tam -= 2; f_nome = ImageFont.truetype(FONTE_NOME, tam)
-    bbox = d.textbbox((0, 0), carta["nome"], font=f_nome)
     x_nome = 56 if lendaria else 36   # lendária: foge do losango do ornamento
-    d.text((x_nome, 63 - (bbox[3]-bbox[1])/2 - bbox[1]), carta["nome"], font=f_nome,
+    # anchor "lm": centro vertical real da fonte no meio da barra (63)
+    d.text((x_nome, 63), carta["nome"], font=f_nome, anchor="lm",
            fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 190))
     # barra de tipo + símbolo do set por raridade — 40% de transparência
     barra(card, 636, 700, ids, alpha=153)
     d = ImageDraw.Draw(card)
     f_tipo = ImageFont.truetype(SANS_BOLD, 31)
     tipo_txt = (f"Criatura — {tipo_raw}" if carta.get("poder") is not None and "Criatura" not in tipo_raw else tipo_raw)
-    bbox = d.textbbox((0, 0), tipo_txt, font=f_tipo)
-    d.text((36, 668 - (bbox[3]-bbox[1])/2 - bbox[1]), tipo_txt, font=f_tipo,
+    d.text((36, 668), tipo_txt, font=f_tipo, anchor="lm",
            fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 170))
     rar = (carta.get("raridade") or "C").upper()
     sol = silhouette(VETOR / "W.png", RARIDADE_COR.get(rar, (25, 25, 25)))
