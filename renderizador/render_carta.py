@@ -147,13 +147,13 @@ def desenha_linhas(card, d, linhas, f, x0, y, largura_espaco, alt_linha, ds):
     return y
 
 def caixa_texto(card, carta, x0, y0, x1, y1, ids):
-    # véu com +10% de transparência (alpha x0.9 em relação à v0.1)
+    # véu com 25% de transparência (pedido do Michel, 23/12: alpha ~191)
     veil = Image.new("RGBA", (x1-x0, y1-y0), (0, 0, 0, 0))
     px = veil.load()
     base = mistura(ids, 0.30)
     for yy in range(y1-y0):
         t = yy / max(1, (y1-y0)-1)
-        a = int((178 + 30 * t))
+        a = int((183 + 16 * t))
         for xx in range(x1-x0):
             px[xx, yy] = base + (a,)
     m = Image.new("L", veil.size, 0)
@@ -224,8 +224,8 @@ def render(carta, arte_path, saida, foco_y=None):
     card.paste(art.crop((cx, cy, cx+iw, cy+ih)), (0, 0))
     tipo_raw = carta.get("tipo") or ""
     lendaria = "Lendár" in tipo_raw
-    # barra de nome (mais larga que a caixa) + custo
-    barra(card, 30, 96, ids, alpha=242, lendaria=lendaria)
+    # barra de nome (mais larga que a caixa) + custo — 20% de transparência (alpha 204)
+    barra(card, 30, 96, ids, alpha=204, lendaria=lendaria)
     d = ImageDraw.Draw(card)
     custo = re.findall(r"\{([^}]*)\}", carta.get("custo") or "")
     ds = 42
@@ -241,8 +241,8 @@ def render(carta, arte_path, saida, foco_y=None):
     x_nome = 56 if lendaria else 36   # lendária: foge do losango do ornamento
     d.text((x_nome, 63 - (bbox[3]-bbox[1])/2 - bbox[1]), carta["nome"], font=f_nome,
            fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 190))
-    # barra de tipo + símbolo do set por raridade
-    barra(card, 636, 700, ids, alpha=242)
+    # barra de tipo + símbolo do set por raridade — 20% de transparência
+    barra(card, 636, 700, ids, alpha=204)
     d = ImageDraw.Draw(card)
     f_tipo = ImageFont.truetype(SANS_BOLD, 31)
     tipo_txt = (f"Criatura — {tipo_raw}" if carta.get("poder") is not None and "Criatura" not in tipo_raw else tipo_raw)
