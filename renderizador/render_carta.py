@@ -40,6 +40,10 @@ OURO = (212, 175, 55)
 
 def disco(chave, s):
     chave = str(chave).upper()
+    if chave.isdigit():
+        p = DISCOS / f"N{chave}.png"   # genérico em SVG (vetor/generico-N.svg)
+        if p.exists():
+            return Image.open(p).convert("RGBA").resize((s, s), Image.LANCZOS)
     p = DISCOS / f"{chave}.png"
     if p.exists():
         return Image.open(p).convert("RGBA").resize((s, s), Image.LANCZOS)
