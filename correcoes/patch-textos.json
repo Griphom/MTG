@@ -348,5 +348,13 @@
     "para": "“Benção ou fardo? Se a Luz me ordenar, aceitarei!” — Elyria, Noviça da Luz",
     "manual": true,
     "origem": "flavour ditado pelo Michel na revisão, 23/12"
+  },
+  {
+    "id": "AU-W-012",
+    "campo": "texto",
+    "de": "{W}, {T} Coloque um marcador -1/-1 em Elyria, Noviça da Luz, Coloque um marcador +2/+2 em outra criatura que você controla",
+    "para": "{W}, {T}: Coloque um marcador -1/-1 em Elyria, Noviça da Luz. Coloque um marcador +2/+2 em outra criatura que você controla.",
+    "manual": true,
+    "origem": "Michel autorizou corrigir o ponto perdido, 23/12 (inclui os dois-pontos após {T}, mesmo padrão das outras cartas)"
   }
 ]
