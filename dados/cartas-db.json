@@ -606,11 +606,11 @@
       "custo": "{W}{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "Escolha um — • Você ganha 3 de vida; ou • Exile a criatura alvo Preta",
+      "texto": "Escolha um — • Você ganha 3 de vida; ou • Exile a criatura alvo Preta.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "“O que eles ensinam nesse monastério? Receitas de chá?” — Íria Falcamar",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-020.jpg",
