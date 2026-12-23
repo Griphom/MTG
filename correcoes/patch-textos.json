@@ -375,14 +375,6 @@
     "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
   },
   {
-    "id": "AU-W-016",
-    "campo": "palavras_chave",
-    "de": "Indestrutível, Refúgio 10 (Quando entrar, olhe 10 cards do topo do seu grimório. Exile um dos cards que você olhou voltado para baixo e coloque o resto dos cards no fundo do seu grimório em uma ordem aleatória.",
-    "para": "Indestrutível, Refúgio 10 (Quando entrar, olhe 10 cards do topo do seu grimório. Exile um dos cards que você olhou voltado para baixo e coloque o resto dos cards no fundo do seu grimório em uma ordem aleatória",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
     "id": "AU-W-043",
     "campo": "palavras_chave",
     "de": "Lampejo, Voar, Vigilância, Impeto, Indestrutível, Vinculo com a Vida",
@@ -407,42 +399,10 @@
     "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
   },
   {
-    "id": "AU-U-016",
-    "campo": "palavras_chave",
-    "de": "Salvaguarda {2} ",
-    "para": "Salvaguarda {2}",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
     "id": "AU-U-021",
     "campo": "palavras_chave",
     "de": "Voar, Vinculo com a Vida",
     "para": "Voar, Vínculo com a Vida",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-U-038",
-    "campo": "palavras_chave",
-    "de": "Sacrifique X Pedras de Mana.",
-    "para": "Sacrifique X Pedras de Mana",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-B-009",
-    "campo": "palavras_chave",
-    "de": "Indestrutível ",
-    "para": "Indestrutível",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-B-010",
-    "campo": "palavras_chave",
-    "de": "Indestrutível ",
-    "para": "Indestrutível",
     "manual": true,
     "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
   },
@@ -475,86 +435,6 @@
     "campo": "palavras_chave",
     "de": "Voar, Impeto, Atropelar",
     "para": "Voar, Ímpeto, Atropelar",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-L-001",
-    "campo": "palavras_chave",
-    "de": "Porto das Runas entra em jogo virado.",
-    "para": "Porto das Runas entra em jogo virado",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-L-002",
-    "campo": "palavras_chave",
-    "de": "Castelo da Luz entra em jogo virado.",
-    "para": "Castelo da Luz entra em jogo virado",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-L-003",
-    "campo": "palavras_chave",
-    "de": "Monastério da Luz entra em jogo virado.",
-    "para": "Monastério da Luz entra em jogo virado",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-L-004",
-    "campo": "palavras_chave",
-    "de": "Capital entra em jogo virado.",
-    "para": "Capital entra em jogo virado",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-L-005",
-    "campo": "palavras_chave",
-    "de": "Porto das Runas entra em jogo virado.",
-    "para": "Porto das Runas entra em jogo virado",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-L-006",
-    "campo": "palavras_chave",
-    "de": "Ilha Boreal entra em jogo virado.",
-    "para": "Ilha Boreal entra em jogo virado",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-L-007",
-    "campo": "palavras_chave",
-    "de": "Acampamento Nômade entra em jogo virado.",
-    "para": "Acampamento Nômade entra em jogo virado",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-L-008",
-    "campo": "palavras_chave",
-    "de": "Poço Branco entra em jogo virado.",
-    "para": "Poço Branco entra em jogo virado",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-L-009",
-    "campo": "palavras_chave",
-    "de": "Rio Escuro entra em jogo virado.",
-    "para": "Rio Escuro entra em jogo virado",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-L-010",
-    "campo": "palavras_chave",
-    "de": "Entreposto Sul entra em jogo virado.",
-    "para": "Entreposto Sul entra em jogo virado",
     "manual": true,
     "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
   }
