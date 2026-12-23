@@ -451,7 +451,7 @@
       "custo": "{3}{W}",
       "tipo": "Clérigo Cidadão",
       "palavras_chave": "Defensor",
-      "texto": "{T}: Sacrifique uma comida, Crie uma ficha de tesouro. Enquanto Irmã Cecília estiver virada, você pode olhar o card do topo de seu grimório. Você pode castar magicas de criatura do topo de seu grimório uma vez por turno.",
+      "texto": "{T}: Sacrifique uma comida. Crie uma ficha de tesouro. Enquanto Irmã Cecília estiver virada, você pode olhar o card do topo de seu grimório. Você pode conjurar mágicas de criatura do topo de seu grimório uma vez por turno.",
       "poder": 3,
       "resistencia": 4,
       "lealdade": null,
