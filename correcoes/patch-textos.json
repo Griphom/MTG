@@ -35,13 +35,6 @@
     "manual": false
   },
   {
-    "id": "AU-W-021",
-    "campo": "texto",
-    "de": "Escolha um -  • As criaturas atacantes que você controla ganham +X/+0 até o final do turno, onde X é a maior resistência entre as criaturas que você controla; ou  • As criaturas atacantes que seus oponentes controlam ganham -0/-X onde X é o maior poder entre as criaturas que você controla.",
-    "para": "Escolha um - • As criaturas atacantes que você controla ganham +X/+0 até o final do turno, onde X é a maior resistência entre as criaturas que você controla; ou • As criaturas atacantes que seus oponentes controlam ganham -0/-X onde X é o maior poder entre as criaturas que você controla.",
-    "manual": false
-  },
-  {
     "id": "AU-W-024",
     "campo": "texto",
     "de": "Todas as criaturas que você controla ganham Salvaguarda 1  e +0/+1 enquanto Proteção da Luz estiver em jogo e você controlar dois ou mais artefatos. No início de sua manutenção, ganhe um ponto de vida. ",
@@ -487,5 +480,13 @@
     "para": "“O que eles ensinam nesse monastério? Receitas de chá?” — Íria Falcamar",
     "manual": true,
     "origem": "flavour ditado pelo Michel na revisão, 23/12"
+  },
+  {
+    "id": "AU-W-021",
+    "campo": "texto",
+    "de": "Escolha um -  • As criaturas atacantes que você controla ganham +X/+0 até o final do turno, onde X é a maior resistência entre as criaturas que você controla; ou  • As criaturas atacantes que seus oponentes controlam ganham -0/-X onde X é o maior poder entre as criaturas que você controla.",
+    "para": "Escolha um — • As criaturas atacantes que você controla ganham +X/+0 até o final do turno, onde X é a maior resistência entre as criaturas que você controla; ou • As criaturas atacantes que seus oponentes controlam ganham -0/-X até o final do turno, onde X é o maior poder entre as criaturas que você controla.",
+    "manual": true,
+    "origem": "Michel: segundo modo também é até o final do turno, 23/12"
   }
 ]
