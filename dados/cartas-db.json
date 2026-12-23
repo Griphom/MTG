@@ -699,15 +699,15 @@
       "custo": "{2}{W}{W}",
       "tipo": "Feitiço",
       "palavras_chave": null,
-      "texto": "Destrua todas as criaturas, todos os artefatos, todos os encantamentos.Depois cada jogador coloca 3 fichas de cidadão 1/1 em jogo.",
+      "texto": "Destrua todas as criaturas, todos os artefatos, todos os encantamentos. Depois cada jogador coloca 3 fichas de cidadão 1/1 em jogo.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-023.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
