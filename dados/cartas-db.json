@@ -358,7 +358,7 @@
       "custo": "{W}{W}",
       "tipo": "Clérigo Aliado",
       "palavras_chave": null,
-      "texto": "{W}, {T} Coloque um marcador -1/-1 em Elyria, Noviça da Luz, Coloque um marcador +2/+2 em outra criatura que você controla",
+      "texto": "{W}, {T}: Coloque um marcador -1/-1 em Elyria, Noviça da Luz. Coloque um marcador +2/+2 em outra criatura que você controla.",
       "poder": 1,
       "resistencia": 2,
       "lealdade": null,
