@@ -667,5 +667,13 @@
     "para": "Salvaguarda descarte um card",
     "manual": true,
     "origem": "Michel trocou a Salvaguarda da Íria transformada: descarte em vez de 2 (ela tem que parecer muito mais forte; e vira motor escondido pra quem joga de B), 23/12"
+  },
+  {
+    "id": "AU-W-043",
+    "campo": "flavor",
+    "de": null,
+    "para": "“A Luz e o Vazio, são partes do mesmo universo, em luta pelo equilíbrio” — Xander",
+    "manual": true,
+    "origem": "flavour ditado pelo Michel na revisão da Elyria Avatar, 23/12"
   }
 ]
