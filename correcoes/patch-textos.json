@@ -683,5 +683,13 @@
     "para": "“Os Guardiões da Luz, estão aqui! Todos somos os guardiões! Todos atendemos ao chamado!” — General Cedric Falcamar",
     "manual": true,
     "origem": "flavour ditado pelo Michel na revisão, 23/12"
+  },
+  {
+    "id": "AU-W-046",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Nenhuma energia deve ser desperdiçada!” — Gael Nurvir, últimas palavras",
+    "manual": true,
+    "origem": "flavour ditado pelo Michel na revisão, 23/12"
   }
 ]
