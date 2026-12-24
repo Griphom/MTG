@@ -619,5 +619,13 @@
     "para": "Escolha um tipo de criatura. Coloque um marcador +1/+1 em cada criatura que você controla do tipo escolhido. Vidência 1.",
     "manual": true,
     "origem": "Michel decidiu: Cura fica incomum e ganha Vidência 1, 23/12"
+  },
+  {
+    "id": "AU-W-036",
+    "campo": "nome",
+    "de": "Proteção Máxima",
+    "para": "Aura Máxima",
+    "manual": true,
+    "origem": "Michel: o nome certo é o do livro, Aura Máxima, 23/12"
   }
 ]
