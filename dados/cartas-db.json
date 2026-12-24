@@ -1214,7 +1214,9 @@
           "aba": "W",
           "linha": 44
         }
-      ]
+      ],
+      "dupla_face": true,
+      "par": "AU-W-040"
     },
     {
       "id": "AU-W-040",
@@ -1245,7 +1247,9 @@
           "aba": "W",
           "linha": 45
         }
-      ]
+      ],
+      "dupla_face": true,
+      "par": "AU-W-039"
     },
     {
       "id": "AU-W-041",
@@ -1338,13 +1342,15 @@
           "aba": "W",
           "linha": 48
         }
-      ]
+      ],
+      "dupla_face": true,
+      "par": "AU-W-044"
     },
     {
       "id": "AU-W-044",
       "nome": "Elyria, O Avatar do Vazio",
       "aba_origem": "W",
-      "raridade": null,
+      "raridade": "M",
       "cor": "B",
       "cmc": null,
       "custo": "Verso  Transformada",
@@ -1369,7 +1375,9 @@
           "aba": "W",
           "linha": 49
         }
-      ]
+      ],
+      "dupla_face": true,
+      "par": "AU-W-043"
     },
     {
       "id": "AU-W-045",
