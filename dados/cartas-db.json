@@ -1047,11 +1047,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-034.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.35
         }
       },
       "fontes": [
@@ -1171,11 +1171,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-038.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.3
         }
       },
       "fontes": [
@@ -1202,11 +1202,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-039.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.3
         }
       },
       "fontes": [
