@@ -896,7 +896,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.35
         }
       },
       "fontes": [
@@ -989,7 +989,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.35
         }
       },
       "fontes": [
@@ -1020,7 +1020,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.35
         }
       },
       "fontes": [
@@ -1078,11 +1078,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-035.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.35
         }
       },
       "fontes": [
@@ -1109,11 +1109,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-036.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.35
         }
       },
       "fontes": [
@@ -1233,11 +1233,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-040.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.3
         }
       },
       "fontes": [
@@ -1264,11 +1264,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-041.jpg",
+        "status": "baixada",
         "foco": {
-          "x": 0.5,
-          "y": 0.5
+          "x": 0.25,
+          "y": 0.35
         }
       },
       "fontes": [
@@ -1295,11 +1295,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-042.jpg",
+        "status": "baixada",
         "foco": {
-          "x": 0.5,
-          "y": 0.5
+          "x": 0.75,
+          "y": 0.35
         }
       },
       "fontes": [
@@ -1326,11 +1326,11 @@
       "flavor": "“A Luz e o Vazio, são partes do mesmo universo, em luta pelo equilíbrio” — Xander",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-043.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.35
         }
       },
       "fontes": [
@@ -1357,11 +1357,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-044.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.35
         }
       },
       "fontes": [
@@ -1419,11 +1419,11 @@
       "flavor": "“Nenhuma energia deve ser desperdiçada!” — Gael Nurvir, últimas palavras",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-046.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.35
         }
       },
       "fontes": [
@@ -1481,11 +1481,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-048.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.35
         }
       },
       "fontes": [
