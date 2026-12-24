@@ -643,5 +643,13 @@
     "para": "{2}{W}{W}",
     "manual": true,
     "origem": "Michel aprovou: +1 pip pela velocidade instantânea, 23/12"
+  },
+  {
+    "id": "AU-W-037",
+    "campo": "flavor",
+    "de": null,
+    "para": "“A Luz age pela vontade de seus devotos, de maneiras imprevisíveis!” — Velmar Lotherin",
+    "manual": true,
+    "origem": "flavour ditado pelo Michel na revisão (cena: Íria acende o Caduceu, Cedric tenta alcançá-la, fim do livro 3), 23/12"
   }
 ]
