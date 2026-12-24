@@ -1842,11 +1842,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-U-001.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.4
         }
       },
       "fontes": [
