@@ -627,5 +627,21 @@
     "para": "Aura Máxima",
     "manual": true,
     "origem": "Michel: o nome certo é o do livro, Aura Máxima, 23/12"
+  },
+  {
+    "id": "AU-W-036",
+    "campo": "tipo",
+    "de": "Feitiço",
+    "para": "Magica Instantânea",
+    "manual": true,
+    "origem": "Michel aprovou: Aura Máxima vira instantânea, 23/12"
+  },
+  {
+    "id": "AU-W-036",
+    "campo": "custo",
+    "de": "{1}{W}{W}",
+    "para": "{2}{W}{W}",
+    "manual": true,
+    "origem": "Michel aprovou: +1 pip pela velocidade instantânea, 23/12"
   }
 ]
