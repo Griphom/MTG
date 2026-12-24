@@ -353,7 +353,7 @@ def caixa_planeswalker(card, carta, x0, y0, x1, y1, ids):
     fundo = tuple(min(255, int(v * 0.45 + 140)) for v in claro)
     d.rounded_rectangle([x0, y0, x1, y1], radius=14, fill=fundo + (255,), outline=mistura(ids, 0.9) + (255,), width=2)
     texto = (carta.get('texto') or '').strip()
-    habs_raw = [h.strip() for h in texto.split(' | ') if h.strip()] or [texto]
+    habs_raw = [h.strip() for h in texto.split('|') if h.strip()] or [texto]
     habs = []
     for hab in habs_raw:
         m = re.match(r'^\(([^)]+)\)\s*(.*)$', hab, re.S)
@@ -362,6 +362,10 @@ def caixa_planeswalker(card, carta, x0, y0, x1, y1, ids):
     xt = x0 + 14 + 64 + 12
     larg = x1 - 12 - xt
     pad, gap = 10, 8
+    # Reserva o canto inferior direito para o escudo de lealdade:
+    # o texto termina antes dele (escudo em y=898..960).
+    reserva_lealdade = 62 if carta.get("lealdade") is not None else 0
+    altura_util = (y1 - y0) - reserva_lealdade
     tam = 16
     escolha = None
     for t in range(27, 15, -1):
@@ -369,7 +373,7 @@ def caixa_planeswalker(card, carta, x0, y0, x1, y1, ids):
         ds_t = int(t * 0.92)
         lins = [quebrar(d, [corpo], f_t, larg, ds_t) for _, corpo in habs]
         total = sum(len(l) * (t + 5) + 6 for l in lins) + (n - 1) * gap + 2 * pad
-        if total <= y1 - y0:
+        if total <= altura_util:
             tam = t
             escolha = (f_t, ds_t, lins)
             break
@@ -379,6 +383,10 @@ def caixa_planeswalker(card, carta, x0, y0, x1, y1, ids):
         escolha = (f_t, ds_t, [quebrar(d, [corpo], f_t, larg, ds_t) for _, corpo in habs])
     f, ds, lins = escolha
     alt_linha = tam + 5
+    # Distribui o respiro que sobrou entre as faixas, sem invadir a reserva.
+    sobra = altura_util - (sum(len(l) * alt_linha + 6 for l in lins) + (n - 1) * gap + 2 * pad)
+    if sobra > 0 and n > 1:
+        gap = gap + sobra // (n - 1)
     y = y0 + pad
     for i, (custo, corpo) in enumerate(habs):
         linhas = lins[i]
@@ -450,21 +458,22 @@ def render(carta, arte_path, saida, foco_y=None):
     d.text((x_nome, 63), carta["nome"], font=f_nome, anchor="lm",
            fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 190))
     # barra de tipo + símbolo do set por raridade — 40% de transparência
-    barra(card, 636, 700, ids, alpha=153)
+    eh_pw = (carta.get("tipo") or "").startswith("Planeswalker")
+    barra(card, 470 if eh_pw else 636, 534 if eh_pw else 700, ids, alpha=153)
     d = ImageDraw.Draw(card)
     f_tipo = ImageFont.truetype(SANS_BOLD, 31)
     tipo_txt = (f"Criatura — {tipo_raw}" if carta.get("poder") is not None and "Criatura" not in tipo_raw else tipo_raw)
-    d.text((36, 668), tipo_txt, font=f_tipo, anchor="lm",
+    d.text((36, 502 if eh_pw else 668), tipo_txt, font=f_tipo, anchor="lm",
            fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 170))
     rar = (carta.get("raridade") or "C").upper()
     sol = silhouette(VETOR / "W.png", RARIDADE_COR.get(rar, (25, 25, 25)))
     ss = 44; sol = sol.resize((ss, int(ss * sol.size[1] / sol.size[0])), Image.LANCZOS)
     sombra = silhouette(VETOR / "W.png", (0, 0, 0)); sombra = sombra.resize(sol.size, Image.LANCZOS)
-    card.alpha_composite(sombra, (CARD_W - 36 - sol.size[0] + 2, 647 + 2))
-    card.alpha_composite(sol, (CARD_W - 36 - sol.size[0], 647))
+    card.alpha_composite(sombra, (CARD_W - 36 - sol.size[0] + 2, (481 if eh_pw else 647) + 2))
+    card.alpha_composite(sol, (CARD_W - 36 - sol.size[0], 481 if eh_pw else 647))
     # caixa de texto (mais estreita que as barras)
     if (carta.get("tipo") or "").startswith("Planeswalker"):
-        caixa_planeswalker(card, carta, 26, 708, CARD_W - 26, 940, ids)
+        caixa_planeswalker(card, carta, 26, 542, CARD_W - 26, 940, ids)
     else:
         caixa_texto(card, carta, 26, 708, CARD_W - 26, 940, ids)
     d = ImageDraw.Draw(card)
