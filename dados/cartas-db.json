@@ -1164,7 +1164,7 @@
       "custo": "{3}{W}{W}",
       "tipo": "Criatura Lendária - Heladrin Paladino Aliado",
       "palavras_chave": "Vigilância, Golpe Duplo",
-      "texto": "Valente — A primeira vez que Cedric Falcamar for alvo de mágicas ou habilidades a cada turno, coloque um marcador +1/+1 nele.",
+      "texto": "Valente — A primeira vez que Cedric Falcamar for alvo de uma mágica ou habilidade que você controla a cada turno, coloque um marcador +1/+1 nele.",
       "poder": 4,
       "resistencia": 4,
       "lealdade": null,
