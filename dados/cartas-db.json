@@ -768,8 +768,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-025.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -972,7 +972,7 @@
       "id": "AU-W-032",
       "nome": "Anjo Guardião",
       "aba_origem": "W",
-      "raridade": "R",
+      "raridade": "M",
       "cor": "W",
       "cmc": 3,
       "custo": "{W}{W}{W}",
@@ -1040,7 +1040,7 @@
       "custo": "{1}{W}",
       "tipo": "Feitiço",
       "palavras_chave": null,
-      "texto": "Escolha um tipo de criatura. Coloque um marcador +1/+1 em cada criatura que você controla do tipo escolhido.",
+      "texto": "Escolha um tipo de criatura. Coloque um marcador +1/+1 em cada criatura que você controla do tipo escolhido. Vidência 1.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
