@@ -796,11 +796,11 @@
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "“Todos servirão, em vida ou em morte? Não sob minha vigilância!” — General Cedric Falcamar",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-026.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -823,15 +823,15 @@
       "custo": "{1}{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "Destroi o artefato ou encantamento alvo",
+      "texto": "Destrói o artefato ou encantamento alvo.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "“O Caduceu não é bom ou ruim, ele armazena a energia canalizada nele, somente isso.” — Giliat",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-027.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -854,15 +854,15 @@
       "custo": "{1}{W}",
       "tipo": "Feitiço",
       "palavras_chave": null,
-      "texto": "Escolha um - Destroi a criatura com resistencia 4 ou mais, ou, destroi o encantamento alvo",
+      "texto": "Escolha um — • Destrói a criatura com resistência 4 ou mais; ou • Destrói o encantamento alvo.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "“FULMINE!” — Elyria, o Avatar da Luz",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-028.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -885,15 +885,15 @@
       "custo": "{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "A criatura alvo ganha indestrutivel até o final do turno.",
+      "texto": "A criatura alvo ganha indestrutível até o final do turno.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "“Contra a Luz, nem o fogo de um dragão é ameaça!” — Brendon Thal",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-029.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -910,13 +910,13 @@
       "id": "AU-W-030",
       "nome": "Proteção Suprema",
       "aba_origem": "W",
-      "raridade": "R",
+      "raridade": "M",
       "cor": "W",
       "cmc": 3,
       "custo": "{2}{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "Até o seu próximo turno, seu total de vida não pode ser alterado, você ganha proteção contra tudo, todas as suas permanentes saem de fase. Exile Proteção Suprema",
+      "texto": "Até o seu próximo turno, seu total de vida não pode ser alterado, você ganha proteção contra tudo, todas as suas permanentes saem de fase. Exile Proteção Suprema.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -954,8 +954,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-031.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -985,8 +985,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-032.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -1016,8 +1016,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-033.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -1140,8 +1140,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-037.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
