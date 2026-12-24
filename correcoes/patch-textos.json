@@ -659,5 +659,13 @@
     "para": "Valente — A primeira vez que Cedric Falcamar for alvo de mágicas ou habilidades a cada turno, coloque um marcador +1/+1 nele.",
     "manual": true,
     "origem": "Michel autorizou corrigir o texto do Cedric (tira o marcador {i} da planilha), 23/12"
+  },
+  {
+    "id": "AU-W-040",
+    "campo": "palavras_chave",
+    "de": "Salvaguarda 2",
+    "para": "Salvaguarda descarte um card",
+    "manual": true,
+    "origem": "Michel trocou a Salvaguarda da Íria transformada: descarte em vez de 2 (ela tem que parecer muito mais forte; e vira motor escondido pra quem joga de B), 23/12"
   }
 ]
