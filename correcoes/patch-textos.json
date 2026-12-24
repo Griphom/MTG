@@ -646,14 +646,6 @@
     "origem": "flavour ditado pelo Michel na revisão (cena: Íria acende o Caduceu, Cedric tenta alcançá-la, fim do livro 3), 23/12"
   },
   {
-    "id": "AU-W-038",
-    "campo": "texto",
-    "de": "Valente - {i} A primeira vez que Cedric Falcamar for alvo de mágicas ou habilidades a cada turno, coloque um marcador +1/+1 nele.",
-    "para": "Valente — A primeira vez que Cedric Falcamar for alvo de mágicas ou habilidades a cada turno, coloque um marcador +1/+1 nele.",
-    "manual": true,
-    "origem": "Michel autorizou corrigir o texto do Cedric (tira o marcador {i} da planilha), 23/12"
-  },
-  {
     "id": "AU-W-040",
     "campo": "palavras_chave",
     "de": "Salvaguarda 2",
@@ -716,5 +708,13 @@
     "para": "{T}, Obter Indícios 1: Crie uma ficha de Ladino verde 1/1. {T}, Obter Indícios 2: Crie uma ficha de mapa. {T}, Obter Indícios 3: Crie uma ficha de tesouro.",
     "manual": true,
     "origem": "Limpeza tipográfica em lote autorizada pelo Michel (Rufiões são um bloco; Maria vai com as outras), 23/12"
+  },
+  {
+    "id": "AU-W-038",
+    "campo": "texto",
+    "de": "Valente — A primeira vez que Cedric Falcamar for alvo de mágicas ou habilidades a cada turno, coloque um marcador +1/+1 nele.",
+    "para": "Valente — A primeira vez que Cedric Falcamar for alvo de uma mágica ou habilidade que você controla a cada turno, coloque um marcador +1/+1 nele.",
+    "manual": true,
+    "origem": "Michel decidiu alinhar o Valente do Cedric ao oficial de Bloomburrow (só mágicas/habilidades que você controla), 24/12"
   }
 ]
