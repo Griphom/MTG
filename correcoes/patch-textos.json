@@ -603,5 +603,13 @@
     "para": "M",
     "manual": true,
     "origem": "Michel: Anjo Guardião tem que ser mítica, 23/12"
+  },
+  {
+    "id": "AU-W-033",
+    "campo": "texto",
+    "de": "Exile a criatura alvo que você controla, depois, devolva-a ao campo de batalha sob o controle de seu dono. Rebote (Se você conjurar esta mágica da sua mão, exile-a conforme ela for resolvida. No início de sua próxima manutenção, você poderá conjurar este card do exílio sem pagar seu custo de mana.)",
+    "para": "Exile a criatura alvo que você controla, depois devolva-a ao campo de batalha sob o controle de seu dono. Rebote (Se você conjurar esta mágica da sua mão, exile-a conforme ela for resolvida. No início de sua próxima manutenção, você poderá conjurar este card do exílio sem pagar seu custo de mana.)",
+    "manual": true,
+    "origem": "Michel autorizou corrigir (vírgulas no depois), 23/12"
   }
 ]
