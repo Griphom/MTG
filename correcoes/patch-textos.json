@@ -578,5 +578,21 @@
     "para": "“Contra a Luz, nem o fogo de um dragão é ameaça!” — Brendon Thal",
     "manual": true,
     "origem": "flavour ditado pelo Michel na revisão, 23/12"
+  },
+  {
+    "id": "AU-W-030",
+    "campo": "texto",
+    "de": "Até o seu próximo turno, seu total de vida não pode ser alterado, você ganha proteção contra tudo, todas as suas permanentes saem de fase. Exile Proteção Suprema",
+    "para": "Até o seu próximo turno, seu total de vida não pode ser alterado, você ganha proteção contra tudo, todas as suas permanentes saem de fase. Exile Proteção Suprema.",
+    "manual": true,
+    "origem": "ponto final, 23/12"
+  },
+  {
+    "id": "AU-W-030",
+    "campo": "raridade",
+    "de": "R",
+    "para": "M",
+    "manual": true,
+    "origem": "Michel propôs e Falco concordou: Proteção Suprema vira mítica, 23/12"
   }
 ]
