@@ -611,5 +611,13 @@
     "para": "Exile a criatura alvo que você controla, depois devolva-a ao campo de batalha sob o controle de seu dono. Rebote (Se você conjurar esta mágica da sua mão, exile-a conforme ela for resolvida. No início de sua próxima manutenção, você poderá conjurar este card do exílio sem pagar seu custo de mana.)",
     "manual": true,
     "origem": "Michel autorizou corrigir (vírgulas no depois), 23/12"
+  },
+  {
+    "id": "AU-W-034",
+    "campo": "texto",
+    "de": "Escolha um tipo de criatura. Coloque um marcador +1/+1 em cada criatura que você controla do tipo escolhido.",
+    "para": "Escolha um tipo de criatura. Coloque um marcador +1/+1 em cada criatura que você controla do tipo escolhido. Vidência 1.",
+    "manual": true,
+    "origem": "Michel decidiu: Cura fica incomum e ganha Vidência 1, 23/12"
   }
 ]
