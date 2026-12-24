@@ -42,52 +42,10 @@
     "manual": false
   },
   {
-    "id": "AU-U-001",
-    "campo": "texto",
-    "de": "(+1) Use vidência 1. Desvire uma criatura alvo. |(-2) Coloque em jogo uma criuatura alvo de custo convertido de mana 3 ou menos. |(-3) Compre três cards.  Depois coloque dois cards de volta no topo de seu grimório em qualquer ordem.| (-8) Procure em seu grimório por uma carta de criatura, revele-a e coloque em sua mão, depois embaralhe seu grimório.",
-    "para": "(+1) Use vidência 1. Desvire uma criatura alvo. |(-2) Coloque em jogo uma criuatura alvo de custo convertido de mana 3 ou menos. |(-3) Compre três cards. Depois coloque dois cards de volta no topo de seu grimório em qualquer ordem.| (-8) Procure em seu grimório por uma carta de criatura, revele-a e coloque em sua mão, depois embaralhe seu grimório.",
-    "manual": false
-  },
-  {
-    "id": "AU-U-003",
-    "campo": "texto",
-    "de": "O Poder e resistência de Zoroar, o avatar da mana é igual a quantidade de terrenos em jogo. Você não tem limite de cartas em sua mão.  {X}{U} Compre X cards. {X}{R}{T} Cause X pontos de dano em qualquer alvo. {X}{B} {T}Retorne para o campo de batalha a carta de criatura alvo que esteja no exílio ou em qualquer cemitério sob o seu controle.{X}{G} A criatura alvo ganha +X/+X até o final do turno. {X}{W} O jogador alvo ganha X pontos de vida. No final de qualquer turno se zoroar estiver virado, exile Zoroar, o avatar da mana depois o devolva para o jogo, transformado em Zoroar, o Mago Resoluto.",
-    "para": "O Poder e resistência de Zoroar, o avatar da mana é igual a quantidade de terrenos em jogo. Você não tem limite de cartas em sua mão. {X}{U} Compre X cards. {X}{R}{T} Cause X pontos de dano em qualquer alvo. {X}{B} {T}Retorne para o campo de batalha a carta de criatura alvo que esteja no exílio ou em qualquer cemitério sob o seu controle.{X}{G} A criatura alvo ganha +X/+X até o final do turno. {X}{W} O jogador alvo ganha X pontos de vida. No final de qualquer turno se zoroar estiver virado, exile Zoroar, o avatar da mana depois o devolva para o jogo, transformado em Zoroar, o Mago Resoluto.",
-    "manual": false
-  },
-  {
     "id": "AU-U-004",
     "campo": "texto",
     "de": "Quando entra, investigue.  Suas magicas e habilidades ativadas custam {1} a menos para cada ficha de pedra de mana que você controla. {U}{t} Crie uma pedra de mana.(Ficha de pedra de mana é um artefato Azul que tem: {T} Sacrifique este artefato crie uma mana de qualquer cor)",
     "para": "Quando entra, investigue. Suas magicas e habilidades ativadas custam {1} a menos para cada ficha de pedra de mana que você controla. {U}{t} Crie uma pedra de mana.(Ficha de pedra de mana é um artefato Azul que tem: {T} Sacrifique este artefato crie uma mana de qualquer cor)",
-    "manual": false
-  },
-  {
-    "id": "AU-U-005",
-    "campo": "texto",
-    "de": "{1}{t} Exile um card de sua mão sob a Bolsa de Zoroar, compre uma carta.  {U}{t} Descarte um card, coloque em sua mão uma das cartas exiladas sob a Bolsa de Zoroar.",
-    "para": "{1}{t} Exile um card de sua mão sob a Bolsa de Zoroar, compre uma carta. {U}{t} Descarte um card, coloque em sua mão uma das cartas exiladas sob a Bolsa de Zoroar.",
-    "manual": false
-  },
-  {
-    "id": "AU-U-010",
-    "campo": "texto",
-    "de": "Esta criatura tripula Veículos como se seu poder fosse 1 a mais. {U}{t} Coloque um marcador +1/+1 em um Cidadão alvo. ",
-    "para": "Esta criatura tripula Veículos como se seu poder fosse 1 a mais. {U}{t} Coloque um marcador +1/+1 em um Cidadão alvo.",
-    "manual": false
-  },
-  {
-    "id": "AU-U-015",
-    "campo": "texto",
-    "de": "{1}{U}{U} - O Terreno básico a sua escolha se torna uma ilha até o final do turno.  Sacrifique Behemote marinho, Crie 8 fichas de comida.",
-    "para": "{1}{U}{U} - O Terreno básico a sua escolha se torna uma ilha até o final do turno. Sacrifique Behemote marinho, Crie 8 fichas de comida.",
-    "manual": false
-  },
-  {
-    "id": "AU-U-016",
-    "campo": "palavras_chave",
-    "de": "Salvaguarda {2} ",
-    "para": "Salvaguarda {2}",
     "manual": false
   },
   {
@@ -330,30 +288,6 @@
     "campo": "palavras_chave",
     "de": "Lampejo, Voar, Vigilância, Impeto, Indestrutível, Vinculo com a Vida",
     "para": "Lampejo, Voar, Vigilância, Ímpeto, Indestrutível, Vínculo com a Vida",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-U-002",
-    "campo": "palavras_chave",
-    "de": "Ímpeto, Salvaguarda descarte um card.",
-    "para": "Ímpeto, Salvaguarda descarte um card",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-U-003",
-    "campo": "palavras_chave",
-    "de": "Ímpeto, Indestrutível, Salvaguarda descarte 3 cards.",
-    "para": "Ímpeto, Indestrutível, Salvaguarda descarte 3 cards",
-    "manual": true,
-    "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
-  },
-  {
-    "id": "AU-U-021",
-    "campo": "palavras_chave",
-    "de": "Voar, Vinculo com a Vida",
-    "para": "Voar, Vínculo com a Vida",
     "manual": true,
     "origem": "correção global autorizada pelo Michel (consistência de erros), 23/12"
   },
@@ -716,5 +650,365 @@
     "para": "Valente — A primeira vez que Cedric Falcamar for alvo de uma mágica ou habilidade que você controla a cada turno, coloque um marcador +1/+1 nele.",
     "manual": true,
     "origem": "Michel decidiu alinhar o Valente do Cedric ao oficial de Bloomburrow (só mágicas/habilidades que você controla), 24/12"
+  },
+  {
+    "id": "AU-U-001",
+    "campo": "custo",
+    "de": "{1}{W}{W}",
+    "para": "{1}{U}{U}",
+    "manual": true,
+    "origem": "Michel confirmou typo da planilha, 24/12"
+  },
+  {
+    "id": "AU-U-001",
+    "campo": "lealdade",
+    "de": 3,
+    "para": 4,
+    "manual": true,
+    "origem": "Michel deixou 3 ou 4; Falco escolheu 4 (sobrevive ao próprio -3 com 1), 24/12"
+  },
+  {
+    "id": "AU-U-001",
+    "campo": "texto",
+    "de": "(+1) Use vidência 1. Desvire uma criatura alvo. |(-2) Coloque em jogo uma criuatura alvo de custo convertido de mana 3 ou menos. |(-3) Compre três cards.  Depois coloque dois cards de volta no topo de seu grimório em qualquer ordem.| (-8) Procure em seu grimório por uma carta de criatura, revele-a e coloque em sua mão, depois embaralhe seu grimório.",
+    "para": "(+1) Vidência 1. Compre um card. Você pode desvirar uma criatura alvo. |(+2) Coloque em jogo uma criatura de sua mão com custo convertido de mana 3 ou menos. |(-3) Compre três cards. Depois coloque dois cards de volta no topo de seu grimório em qualquer ordem. |(-8) Procure em seu grimório por uma carta de criatura, revele-a e coloque em sua mão, depois embaralhe seu grimório.",
+    "manual": true,
+    "origem": "Texto do MODELO original do Michel (MTGCardBuilder, enviado 24/12): +1 compra card, cheat é +2 e é da mão. Planilha tinha degradado. Lealdade 4 confirmada pelo modelo e pelo Michel."
+  },
+  {
+    "id": "AU-U-002",
+    "campo": "texto",
+    "de": "{U}{t} Descarte sua mão, compre essa quantidade de cartas mais uma. {1}{U} Crie uma ficha de Pedra de mana virada. (Ficha de pedra de mana é um artefato Azul que tem: {T} Sacrifique este artefato crie uma mana de qualquer cor) Se no final de qualquer turno você possuir 5 ou mais pedras de mana, transforme Zoroar, o mago resoluto",
+    "para": "{U}{T} Descarte sua mão, compre essa quantidade de cartas mais uma. {1}{U} Crie uma ficha de Pedra de Mana virada. (Ficha de Pedra de Mana é um artefato azul que tem: {T} Sacrifique este artefato: crie um mana de qualquer cor.) Se no final de qualquer turno você possuir 5 ou mais Pedras de Mana, transforme Zoroar, o Mago Resoluto.",
+    "manual": true,
+    "origem": "Limpeza 24/12: {t} maiúsculo, dois-pontos da ficha, um mana, ponto final"
+  },
+  {
+    "id": "AU-U-002",
+    "campo": "palavras_chave",
+    "de": "Ímpeto, Salvaguarda descarte um card.",
+    "para": "Ímpeto, Salvaguarda descarte um card",
+    "manual": true,
+    "origem": "Padrão do set: sem ponto final na Salvaguarda, 24/12"
+  },
+  {
+    "id": "AU-U-003",
+    "campo": "texto",
+    "de": "O Poder e resistência de Zoroar, o avatar da mana é igual a quantidade de terrenos em jogo. Você não tem limite de cartas em sua mão.  {X}{U} Compre X cards. {X}{R}{T} Cause X pontos de dano em qualquer alvo. {X}{B} {T}Retorne para o campo de batalha a carta de criatura alvo que esteja no exílio ou em qualquer cemitério sob o seu controle.{X}{G} A criatura alvo ganha +X/+X até o final do turno. {X}{W} O jogador alvo ganha X pontos de vida. No final de qualquer turno se zoroar estiver virado, exile Zoroar, o avatar da mana depois o devolva para o jogo, transformado em Zoroar, o Mago Resoluto.",
+    "para": "O poder e a resistência de Zoroar, o Avatar da Mana, são iguais à quantidade de terrenos no campo de batalha. Você não tem limite de cartas em sua mão. {X}{U} Compre X cards. {X}{R}{T} Cause X pontos de dano em qualquer alvo. {X}{B}{T} Retorne para o campo de batalha, sob o seu controle, a carta de criatura alvo que esteja no exílio ou em qualquer cemitério. {X}{G} A criatura alvo ganha +X/+X até o final do turno. {X}{W} O jogador alvo ganha X pontos de vida. No final de qualquer turno, se Zoroar estiver virado, exile Zoroar, o Avatar da Mana, depois o devolva para o campo de batalha, transformado em Zoroar, o Mago Resoluto.",
+    "manual": true,
+    "origem": "Limpeza 24/12: crase, campo de batalha, maiúsculas, espaços. SEM {T} nas habilidades U/G/W É PROPOSITAL (Michel 24/12: mana sink, carta 5 cores pra Commander, sem dó)"
+  },
+  {
+    "id": "AU-U-003",
+    "campo": "palavras_chave",
+    "de": "Ímpeto, Indestrutível, Salvaguarda descarte 3 cards.",
+    "para": "Ímpeto, Indestrutível, Salvaguarda descarte 3 cards",
+    "manual": true,
+    "origem": "Padrão do set: sem ponto final na Salvaguarda, 24/12"
+  },
+  {
+    "id": "AU-U-005",
+    "campo": "texto",
+    "de": "{1}{t} Exile um card de sua mão sob a Bolsa de Zoroar, compre uma carta.  {U}{t} Descarte um card, coloque em sua mão uma das cartas exiladas sob a Bolsa de Zoroar.",
+    "para": "{1}{T} Exile um card de sua mão sob a Bolsa de Zoroar, compre uma carta. {U}{T} Descarte um card, coloque em sua mão uma das cartas exiladas sob a Bolsa de Zoroar.",
+    "manual": true,
+    "origem": "Limpeza {t} maiúsculo, aprovada pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-006",
+    "campo": "texto",
+    "de": "A criatura equipada tem Salvaguarda 2 e {t} A Magica Instantânea Alvo tem Rajada.",
+    "para": "A criatura equipada tem Salvaguarda 2 e \"{T}: A mágica instantânea alvo tem Rajada.\"",
+    "manual": true,
+    "origem": "Limpeza aprovada pelo Michel 24/12: acento em Mágica, alvo minúsculo, {T} maiúsculo, aspas na habilidade concedida"
+  },
+  {
+    "id": "AU-U-004",
+    "campo": "flavor",
+    "de": null,
+    "para": "“O último dos M A G I! entendeu?” — Zoroar, o último dos Magi",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-005",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Por que diabos ele tem uma colher de pau aqui dentro?” — Theon, Acólito da Luz",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-006",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Cristais de mana, um brilho azul sutil.” — Cancioneiro da Príncia",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-008",
+    "campo": "texto",
+    "de": "Quando entra use Videncia 2. {U}{t} Busque em seu grimório por um Tripulante do Porto das Runas, coloque em sua mão, depois embaralhe seu grimório.",
+    "para": "Quando entra, use Vidência 2. {U}{T} Procure em seu grimório um Tripulante do Porto das Runas, coloque-o em sua mão, depois embaralhe seu grimório.",
+    "manual": true,
+    "origem": "Limpeza aprovada pelo Michel 24/12: vírgula, Vidência com acento, {T} maiúsculo, verbo procure no padrão do set"
+  },
+  {
+    "id": "AU-U-010",
+    "campo": "texto",
+    "de": "Esta criatura tripula Veículos como se seu poder fosse 1 a mais. {U}{t} Coloque um marcador +1/+1 em um Cidadão alvo. ",
+    "para": "Esta criatura tripula Veículos como se seu poder fosse 1 a mais. {U}{T} Coloque um marcador +1/+1 em um Cidadão alvo.",
+    "manual": true,
+    "origem": "Limpeza {t} maiúsculo aprovada pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-011",
+    "campo": "flavor",
+    "de": null,
+    "para": "“O Porto das Runas está sempre sob a proteção do castelo Ravengard.” — Iristeu, mestre das runas",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-012",
+    "campo": "texto",
+    "de": null,
+    "para": "(Podem atacar em bando com outras criaturas com Formar Bando e até uma sem. Bloquear uma bloqueia todas, e você distribui o dano de combate envolvendo o bando.)",
+    "manual": true,
+    "origem": "Lembrete de Formar Bando (Banding) aprovado pelo Michel 24/12 — vale pro set inteiro (comuns com a keyword, incl. bando de grifos do branco)"
+  },
+  {
+    "id": "AU-U-013",
+    "campo": "texto",
+    "de": "{G}{t}: Crie uma ficha de criatura azul 1/1 do tipo Peixe.",
+    "para": "{G}{T}: Crie uma ficha de criatura azul 1/1 do tipo Peixe.",
+    "manual": true,
+    "origem": "Limpeza {t} maiúsculo aprovada pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-014",
+    "campo": "texto",
+    "de": "Se Grifo das runas estiver em um Bando ele ganha +1/+1 e Iniciativa",
+    "para": "Se Grifo das Runas estiver em um Bando, ele ganha +1/+1 e Iniciativa.",
+    "manual": true,
+    "origem": "Limpeza aprovada pelo Michel 24/12: maiúsculas, vírgula e ponto final"
+  },
+  {
+    "id": "AU-U-015",
+    "campo": "texto",
+    "de": "{1}{U}{U} - O Terreno básico a sua escolha se torna uma ilha até o final do turno.  Sacrifique Behemote marinho, Crie 8 fichas de comida.",
+    "para": "{1}{U}{U}: O terreno básico a sua escolha se torna uma Ilha até o final do turno. Sacrifique Behemote Marinho: crie 8 fichas de Comida.",
+    "manual": true,
+    "origem": "Limpeza aprovada pelo Michel 24/12. Design confirmado: 8 Comidas; com a Cecília (AU-W-015) viram 8 Tesouros — motor entre cores"
+  },
+  {
+    "id": "AU-U-016",
+    "campo": "texto",
+    "de": "Esta magica custa {1} a menos para ser conjurado por cada carta de instantanea e feitiço no seu cemitério.",
+    "para": "Esta mágica custa {1} a menos para ser conjurada por cada carta de instantânea e feitiço no seu cemitério.",
+    "manual": true,
+    "origem": "Limpeza aprovada pelo Michel 24/12: acentos e concordância"
+  },
+  {
+    "id": "AU-U-017",
+    "campo": "texto",
+    "de": "Cada vez que Predador das Runas ataca, você pode sacrificar uma criatura, se fizer, coloque um marcador +1/+1 em Predador das runas.",
+    "para": "Cada vez que Predador das Runas ataca, você pode sacrificar uma criatura. Se o fizer, coloque um marcador +1/+1 em Predador das Runas.",
+    "manual": true,
+    "origem": "Limpeza aprovada pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-018",
+    "campo": "texto",
+    "de": "{T} Obter Indícios 1 : Videncia 1, depois compre uma carta {T} Obter Indícios 2: Crie uma ficha de mapa. {T} Obter Indícios 3 : Crie uma ficha de tesouro.",
+    "para": "{T}, Obter Indícios 1: Use Vidência 1, depois compre uma carta. {T}, Obter Indícios 2: Crie uma ficha de mapa. {T}, Obter Indícios 3: Crie uma ficha de tesouro.",
+    "manual": true,
+    "origem": "Formatação no padrão dos Rufiões do branco, aprovada pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-019",
+    "campo": "texto",
+    "de": "{T} Obter Indícios 1 : Desvire uma criatura. {T} Obter Indícios 2: Crie uma ficha de mapa. {T} Obter Indícios 3 : Crie uma ficha de tesouro.",
+    "para": "{T}, Obter Indícios 1: Desvire uma criatura. {T}, Obter Indícios 2: Crie uma ficha de mapa. {T}, Obter Indícios 3: Crie uma ficha de tesouro.",
+    "manual": true,
+    "origem": "Formatação no padrão dos Rufiões, aprovada 24/12"
+  },
+  {
+    "id": "AU-U-020",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Vamos devagar, tentando não matar quem não concorda conosco, por hoje!” — Gael Nurvir",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-021",
+    "campo": "texto",
+    "de": "Quando entra desvire até duas criaturas alvo que você controla. Falco ganha +1/+1 enquanto você controlar um Paladino ou um outro Aliado",
+    "para": "Quando entra, desvire até duas criaturas alvo que você controla. Falco ganha +1/+1 enquanto você controlar um Paladino ou um outro Aliado.",
+    "manual": true,
+    "origem": "Limpeza aprovada 24/12: vírgula e ponto final"
+  },
+  {
+    "id": "AU-U-022",
+    "campo": "texto",
+    "de": "Quando entra compre uma carta depois descarte uma carta. Se você controla 2 ou mais Portais Runicos Iristeu Guarda das Runas tem Destreza.(Quando você conjurar uma mágica que não seja de criatura enquanto você controla uma criatura com destreza, essa criatura receberá +1/+1 até o fim do turno.)",
+    "para": "Quando entra, compre uma carta, depois descarte uma carta. Se você controla 2 ou mais Portais Rúnicos, Iristeu, Guarda das Runas, tem Destreza. (Quando você conjurar uma mágica que não seja de criatura enquanto você controla uma criatura com Destreza, essa criatura receberá +1/+1 até o fim do turno.)",
+    "manual": true,
+    "origem": "Limpeza aprovada pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-024",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Eu sempre digo as palavras, lembre-se, você estava lá! Qual a palavra mágica?” — Zoroar, o mestre do tempo",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-024",
+    "campo": "texto",
+    "de": "Anule a mágica alvo",
+    "para": "Anule a mágica alvo.",
+    "manual": true,
+    "origem": "Ponto final, 24/12"
+  },
+  {
+    "id": "AU-U-025",
+    "campo": "texto",
+    "de": "Anule a mágica alvo a menos que seu controlador pague {X}. Se aquele jogador não o fizer, ele vira todas os terrenos com habilidades de mana que controla e perde toda a mana não gasta.",
+    "para": "Anule a mágica alvo a menos que seu controlador pague {X}. Se aquele jogador não o fizer, ele vira todos os terrenos com habilidades de mana que controla e perde toda a mana não gasta.",
+    "manual": true,
+    "origem": "Limpeza aprovada pelo Michel 24/12: concordância"
+  },
+  {
+    "id": "AU-U-026",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Não!” — Zoroar, o mago",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-027",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Não! Eu já disse! A não ser que...” — Zoroar, o insistente",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12 (piada contínua da suíte de counters)"
+  },
+  {
+    "id": "AU-U-028",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Negado! Nem que me pague!” — Zoroar, o resoluto",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-028",
+    "campo": "texto",
+    "de": "Anule a magica de não criatura alvo.",
+    "para": "Anule a mágica alvo que não seja de criatura.",
+    "manual": true,
+    "origem": "Limpeza aprovada pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-029",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Está aqui em algum lugar, espera! Vamos procurar juntos! A sim, tinha me esquecido: Não! Agora não!” — Zoroar, o esquecido",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-030",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Grande coisa, com a runa certa, até amadores conseguem!” — Zoroar, o invejoso",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-030",
+    "campo": "texto",
+    "de": "Escolha um, Anule a mágica alvo se for vermelha ou, destrua a permanente alvo vermelha.",
+    "para": "Escolha um: Anule a mágica alvo se ela for vermelha; ou destrua a permanente alvo se ela for vermelha.",
+    "manual": true,
+    "origem": "Limpeza de pontuação aprovada pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-031",
+    "campo": "texto",
+    "de": "A criatura alvo ganha voar até o final do turno",
+    "para": "A criatura alvo ganha Voar até o final do turno.",
+    "manual": true,
+    "origem": "Ponto final e Voar maiúsculo, 24/12"
+  },
+  {
+    "id": "AU-U-032",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Decidam logo! Acampar ou prosseguir?” — Zoroar, o impaciente",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-033",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Theon, pare de usar a Luz, agora é mana! Sem trapacear!” — Zoroar, o mestre inesperado",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-034",
+    "campo": "texto",
+    "de": "Devolva a permanente alvo que você não controla não de terreno para a mão de seu dono.Sobrecarga {6}{U} (Você pode conjurar esta mágica pagando seu custo de sobrecarga. Se fizer isso, substitua “a permanente alvo” em seu texto por “cada permanente”.)",
+    "para": "Devolva a permanente alvo que você não controla e que não seja terreno para a mão de seu dono. Sobrecarga {6}{U} (Você pode conjurar esta mágica pagando seu custo de sobrecarga. Se fizer isso, substitua “a permanente alvo” em seu texto por “cada permanente”.)",
+    "manual": true,
+    "origem": "Limpeza aprovada pelo Michel 24/12 (combo anotado: Cajado de Zoroar dá Rajada à Fenda por {1}{U})"
+  },
+  {
+    "id": "AU-U-035",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Essa aqui era a preferida do Altimar, mas não é para criança! Tem certeza que quer?” — Zoroar, fumante inveterado",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12 (cereza→certeza, typo de digitação dele)"
+  },
+  {
+    "id": "AU-U-036",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Zoroar, você quebrou o Theon!” — Elyria Falcamar",
+    "manual": true,
+    "origem": "Flavour ditado pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-036",
+    "campo": "texto",
+    "de": "Exile X cards to topo de seu grimório onde X é a soma da resistência de todas as criaturas que você controla. Até o final do próximo turno, você pode castar qualquer mágica exilada desta maneira. Crie uma ficha de Artefato Equipamento Sabre Ravengard, Você pode anexá-la gratuitamente a uma criatura do tipo Aliado ou Paladino que você controla.",
+    "para": "Exile X cards do topo de seu grimório, onde X é a soma da resistência de todas as criaturas que você controla. Até o final do próximo turno, você pode conjurar qualquer mágica exilada desta maneira. Crie uma ficha de Artefato Equipamento Sabre Ravengard. Você pode anexá-la gratuitamente a uma criatura do tipo Aliado ou Paladino que você controla.",
+    "manual": true,
+    "origem": "Limpeza aprovada pelo Michel 24/12: to→do, castar→conjurar, pontuação"
+  },
+  {
+    "id": "AU-U-037",
+    "campo": "texto",
+    "de": "A criatura equipada tem Proteção contra o Vermelho e +X/+X onde X é o número de Elementais que você controla. {W}{R},{T} :No ínício da etapa de combate deste turno, crie uma ficha de Elemental de Lava Incolor 3/1 Ímpeto.",
+    "para": "A criatura equipada tem Proteção contra o Vermelho e +X/+X, onde X é o número de Elementais que você controla. {W}{R}, {T}: No início da etapa de combate deste turno, crie uma ficha de Elemental de Lava incolor 3/1 com Ímpeto.",
+    "manual": true,
+    "origem": "Limpeza aprovada pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-038",
+    "campo": "texto",
+    "de": "Cada Jogador escolhe uma criatura, um artefato, um encantamento. Devolva todos as demais criaturas, artefatos e encantamentos para o topo do grimório de seus donos. Depois cada jogador pode comprar até X cards.",
+    "para": "Cada jogador escolhe uma criatura, um artefato, um encantamento. Devolva todas as demais criaturas, artefatos e encantamentos para o topo do grimório de seus donos. Depois, cada jogador pode comprar até X cards.",
+    "manual": true,
+    "origem": "Limpeza aprovada pelo Michel 24/12"
   }
 ]
