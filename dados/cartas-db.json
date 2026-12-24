@@ -923,11 +923,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-030.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.4
         }
       },
       "fontes": [
@@ -1388,11 +1388,11 @@
       "flavor": "“Os Guardiões da Luz, estão aqui! Todos somos os guardiões! Todos atendemos ao chamado!” — General Cedric Falcamar",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-045.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.4
         }
       },
       "fontes": [
@@ -1512,11 +1512,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-049.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.45
         }
       },
       "fontes": [
@@ -1543,11 +1543,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-050.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.45
         }
       },
       "fontes": [
@@ -1574,11 +1574,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-051.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.45
         }
       },
       "fontes": [
@@ -1605,11 +1605,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-052.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.45
         }
       },
       "fontes": [
@@ -1636,11 +1636,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-053.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.45
         }
       },
       "fontes": [
@@ -1667,11 +1667,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-054.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.45
         }
       },
       "fontes": [
@@ -1698,11 +1698,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-055.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.45
         }
       },
       "fontes": [
@@ -1729,11 +1729,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-056.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.35
         }
       },
       "fontes": [
@@ -1764,11 +1764,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-057.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.35
         }
       },
       "fontes": [
@@ -1799,11 +1799,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-W-058.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.35
         }
       },
       "fontes": [
