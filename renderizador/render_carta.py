@@ -342,6 +342,63 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids):
         y_fl = y1 - 13 - h_fl
         desenha_linhas(card, d, linhas_fl, f_fl, x0 + 18, y_fl, d.textlength(" ", font=f_fl), alt - 2, ds)
 
+
+def desenha_escudo(d, x, y, w, h, fill, outline, largura=2):
+    pts = [(x, y + 5), (x + w, y + 5), (x + w, y + h - 14), (x + w // 2, y + h), (x, y + h - 14)]
+    d.polygon(pts, fill=fill + (255,))
+    d.line(pts + [pts[0]], fill=outline + (255,), width=largura, joint='curve')
+def caixa_planeswalker(card, carta, x0, y0, x1, y1, ids):
+    d = ImageDraw.Draw(card)
+    claro = cor_clara(ids, 1.0)[0]
+    fundo = tuple(min(255, int(v * 0.45 + 140)) for v in claro)
+    d.rounded_rectangle([x0, y0, x1, y1], radius=14, fill=fundo + (255,), outline=mistura(ids, 0.9) + (255,), width=2)
+    texto = (carta.get('texto') or '').strip()
+    habs_raw = [h.strip() for h in texto.split(' | ') if h.strip()] or [texto]
+    habs = []
+    for hab in habs_raw:
+        m = re.match(r'^\(([^)]+)\)\s*(.*)$', hab, re.S)
+        habs.append((m.group(1), m.group(2)) if m else ('', hab))
+    n = len(habs)
+    xt = x0 + 14 + 64 + 12
+    larg = x1 - 12 - xt
+    pad, gap = 10, 8
+    tam = 16
+    escolha = None
+    for t in range(27, 15, -1):
+        f_t = ImageFont.truetype(SANS, t)
+        ds_t = int(t * 0.92)
+        lins = [quebrar(d, [corpo], f_t, larg, ds_t) for _, corpo in habs]
+        total = sum(len(l) * (t + 5) + 6 for l in lins) + (n - 1) * gap + 2 * pad
+        if total <= y1 - y0:
+            tam = t
+            escolha = (f_t, ds_t, lins)
+            break
+    if escolha is None:
+        f_t = ImageFont.truetype(SANS, tam)
+        ds_t = int(tam * 0.92)
+        escolha = (f_t, ds_t, [quebrar(d, [corpo], f_t, larg, ds_t) for _, corpo in habs])
+    f, ds, lins = escolha
+    alt_linha = tam + 5
+    y = y0 + pad
+    for i, (custo, corpo) in enumerate(habs):
+        linhas = lins[i]
+        alt_faixa = len(linhas) * alt_linha + 6
+        if i % 2 == 0:
+            d.rounded_rectangle([x0 + 6, y, x1 - 6, y + alt_faixa], radius=10, fill=tuple(min(255, v + 10) for v in fundo) + (255,))
+        else:
+            d.rounded_rectangle([x0 + 6, y, x1 - 6, y + alt_faixa], radius=10, fill=tuple(max(0, v - 12) for v in fundo) + (255,))
+        sw, sh = 64, min(48, alt_faixa - 4)
+        sx, sy = x0 + 14, y + (alt_faixa - sh) // 2
+        desenha_escudo(d, sx, sy, sw, sh, mistura(ids, 0.85), (245, 242, 235), 2)
+        tam_c = 30
+        f_c = ImageFont.truetype(SANS_BOLD, tam_c)
+        while d.textlength(custo, font=f_c) > sw - 10 and tam_c > 18:
+            tam_c -= 2
+            f_c = ImageFont.truetype(SANS_BOLD, tam_c)
+        bb = d.textbbox((0, 0), custo, font=f_c)
+        d.text((sx + (sw - (bb[2] - bb[0])) / 2 - bb[0], sy + (sh - 8 - (bb[3] - bb[1])) / 2 - bb[1]), custo, font=f_c, fill=(245, 242, 235, 255))
+        desenha_linhas(card, d, linhas, f, xt, y + 3, d.textlength(' ', font=f), alt_linha, ds)
+        y += alt_faixa + gap
 def faixa_rodape(card):
     """Preto só no rodapé: curva suave (roundness menor) que some nos
     cantos; desenhada em 2x e reduzida pra borda sair sem serrilhado."""
@@ -406,10 +463,19 @@ def render(carta, arte_path, saida, foco_y=None):
     card.alpha_composite(sombra, (CARD_W - 36 - sol.size[0] + 2, 647 + 2))
     card.alpha_composite(sol, (CARD_W - 36 - sol.size[0], 647))
     # caixa de texto (mais estreita que as barras)
-    caixa_texto(card, carta, 26, 708, CARD_W - 26, 940, ids)
+    if (carta.get("tipo") or "").startswith("Planeswalker"):
+        caixa_planeswalker(card, carta, 26, 708, CARD_W - 26, 940, ids)
+    else:
+        caixa_texto(card, carta, 26, 708, CARD_W - 26, 940, ids)
     d = ImageDraw.Draw(card)
     # placa P/T centralizada
-    if carta.get("poder") is not None:
+    if (carta.get("tipo") or "").startswith("Planeswalker") and carta.get("lealdade") is not None:
+        desenha_escudo(d, CARD_W - 20 - 92, 898, 92, 62, mistura(ids, 0.9), cor_clara(ids, 1.2)[0], 3)
+        f_leal = ImageFont.truetype(SANS_BOLD, 44)
+        lv = str(carta["lealdade"])
+        bb = d.textbbox((0, 0), lv, font=f_leal)
+        d.text((CARD_W - 20 - 92 + (92 - (bb[2] - bb[0])) / 2 - bb[0], 898 + (56 - (bb[3] - bb[1])) / 2 - bb[1]), lv, font=f_leal, fill=(245, 242, 235, 255))
+    elif carta.get("poder") is not None:
         pt = f"{carta['poder']}/{carta['resistencia']}"
         f_pt = ImageFont.truetype(SANS_BOLD, 40)
         bbox = d.textbbox((0, 0), pt, font=f_pt)
