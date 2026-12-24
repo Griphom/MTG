@@ -1873,11 +1873,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-U-002.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.4
         }
       },
       "fontes": [
@@ -1906,11 +1906,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-U-003.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.4
         }
       },
       "fontes": [
@@ -1939,11 +1939,11 @@
       "flavor": "“O último dos M A G I! entendeu?” — Zoroar, o último dos Magi",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-U-004.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.4
         }
       },
       "fontes": [
@@ -1970,11 +1970,11 @@
       "flavor": "“Por que diabos ele tem uma colher de pau aqui dentro?” — Theon, Acólito da Luz",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-U-005.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.4
         }
       },
       "fontes": [
@@ -2001,11 +2001,11 @@
       "flavor": "“Cristais de mana, um brilho azul sutil.” — Cancioneiro da Príncia",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-U-006.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.4
         }
       },
       "fontes": [
