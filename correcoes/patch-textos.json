@@ -1010,5 +1010,45 @@
     "para": "Cada jogador escolhe uma criatura, um artefato, um encantamento. Devolva todas as demais criaturas, artefatos e encantamentos para o topo do grimório de seus donos. Depois, cada jogador pode comprar até X cards.",
     "manual": true,
     "origem": "Limpeza aprovada pelo Michel 24/12"
-  }
+  },
+    {
+      "id": "AU-U-002",
+      "campo": "texto",
+      "de": "*reescrever",
+      "para": "{U}{T}: Descarte sua mão, compre essa quantidade de cartas mais uma.\n{1}{U}: Crie uma ficha de Pedra de Mana virada.\nSe no final de qualquer turno você possuir 5 ou mais Pedras de Mana, transforme Zoroar, o Mago Resoluto.",
+      "manual": true,
+      "origem": "Textos aprovados pelo Michel 24/12"
+    },
+    {
+      "id": "AU-U-003",
+      "campo": "texto",
+      "de": "*reescrever",
+      "para": "O poder e a resistência de Zoroar são iguais ao número de terrenos em jogo.\nVocê não tem limite máximo de tamanho de mão.\n{X}{W}: O jogador alvo ganha X pontos de vida.\n{X}{U}: Compre X cards.\n{X}{B}, {T}: Devolva o card de criatura alvo do exílio ou de qualquer cemitério ao campo de batalha sob seu controle.\n{X}{R}, {T}: Cause X pontos de dano a qualquer alvo.\n{X}{G}: A criatura alvo ganha +X/+X até o final do turno.\nNo início da etapa final, se Zoroar estiver virado, exile-o e devolva-o transformado.",
+      "manual": true,
+      "origem": "Textos aprovados pelo Michel 24/12"
+    },
+    {
+      "id": "AU-U-004",
+      "campo": "texto",
+      "de": "*reescrever",
+      "para": "Quando entra, investigue.\nSuas mágicas e habilidades ativadas custam {1} a menos para cada Pedra de Mana que você controla.\n{U}, {T}: Crie uma Pedra de Mana.",
+      "manual": true,
+      "origem": "Textos aprovados pelo Michel 24/12"
+    },
+    {
+      "id": "AU-U-005",
+      "campo": "texto",
+      "de": "*reescrever",
+      "para": "{1}, {T}: Exile um card de sua mão sob a Bolsa de Zoroar. Compre um card.\n{U}, {T}: Descarte um card. Devolva à sua mão um dos cards exilados sob a Bolsa de Zoroar.",
+      "manual": true,
+      "origem": "Textos aprovados pelo Michel 24/12"
+    },
+    {
+      "id": "AU-U-006",
+      "campo": "texto",
+      "de": "*reescrever",
+      "para": "A criatura equipada tem Salvaguarda 2.\nA criatura equipada tem “{T}: A mágica instantânea alvo ganha Rajada.”",
+      "manual": true,
+      "origem": "Textos aprovados pelo Michel 24/12"
+    }
 ]
