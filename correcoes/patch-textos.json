@@ -562,5 +562,21 @@
     "para": "“FULMINE!” — Elyria, o Avatar da Luz",
     "manual": true,
     "origem": "flavour ditado pelo Michel na revisão, 23/12"
+  },
+  {
+    "id": "AU-W-029",
+    "campo": "texto",
+    "de": "A criatura alvo ganha indestrutivel até o final do turno.",
+    "para": "A criatura alvo ganha indestrutível até o final do turno.",
+    "manual": true,
+    "origem": "Michel autorizou corrigir (acento), 23/12"
+  },
+  {
+    "id": "AU-W-029",
+    "campo": "flavor",
+    "de": null,
+    "para": "“Contra a Luz, nem o fogo de um dragão é ameaça!” — Brendon Thal",
+    "manual": true,
+    "origem": "flavour ditado pelo Michel na revisão, 23/12"
   }
 ]
