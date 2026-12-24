@@ -35,13 +35,6 @@
     "manual": false
   },
   {
-    "id": "AU-W-032",
-    "campo": "texto",
-    "de": " Exile um artefato alvo que você controla. A criatura alvo ganha indestrutível e pode bloquear qualquer número de criaturas atacantes até o final do turno.Compre um card. Ganhe 3 pontos de vida.",
-    "para": "Exile um artefato alvo que você controla. A criatura alvo ganha indestrutível e pode bloquear qualquer número de criaturas atacantes até o final do turno.Compre um card. Ganhe 3 pontos de vida.",
-    "manual": false
-  },
-  {
     "id": "AU-W-041",
     "campo": "texto",
     "de": "Quando entra escolha um tipo de criatura. Coloque um marcador +1/+1 em todas as criaturas do tipo escolhido que você controla. A primeira vez a cada turno que uma criatura que você controla morrer, olhe a carta do topo do seu grimório. Você pode conjurar magicas de criatura do topo do seu grimório se elas forem do tipo escolhido. ",
@@ -594,5 +587,21 @@
     "para": "M",
     "manual": true,
     "origem": "Michel propôs e Falco concordou: Proteção Suprema vira mítica, 23/12"
+  },
+  {
+    "id": "AU-W-032",
+    "campo": "texto",
+    "de": " Exile um artefato alvo que você controla. A criatura alvo ganha indestrutível e pode bloquear qualquer número de criaturas atacantes até o final do turno.Compre um card. Ganhe 3 pontos de vida.",
+    "para": "Exile um artefato alvo que você controla. A criatura alvo ganha indestrutível e pode bloquear qualquer número de criaturas atacantes até o final do turno. Compre um card. Ganhe 3 pontos de vida.",
+    "manual": true,
+    "origem": "Michel autorizou corrigir (espaços), 23/12"
+  },
+  {
+    "id": "AU-W-032",
+    "campo": "raridade",
+    "de": "R",
+    "para": "M",
+    "manual": true,
+    "origem": "Michel: Anjo Guardião tem que ser mítica, 23/12"
   }
 ]
