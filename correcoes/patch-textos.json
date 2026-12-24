@@ -651,5 +651,13 @@
     "para": "“A Luz age pela vontade de seus devotos, de maneiras imprevisíveis!” — Velmar Lotherin",
     "manual": true,
     "origem": "flavour ditado pelo Michel na revisão (cena: Íria acende o Caduceu, Cedric tenta alcançá-la, fim do livro 3), 23/12"
+  },
+  {
+    "id": "AU-W-038",
+    "campo": "texto",
+    "de": "Valente - {i} A primeira vez que Cedric Falcamar for alvo de mágicas ou habilidades a cada turno, coloque um marcador +1/+1 nele.",
+    "para": "Valente — A primeira vez que Cedric Falcamar for alvo de mágicas ou habilidades a cada turno, coloque um marcador +1/+1 nele.",
+    "manual": true,
+    "origem": "Michel autorizou corrigir o texto do Cedric (tira o marcador {i} da planilha), 23/12"
   }
 ]
