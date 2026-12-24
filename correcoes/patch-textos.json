@@ -42,13 +42,6 @@
     "manual": false
   },
   {
-    "id": "AU-W-058",
-    "campo": "texto",
-    "de": "{{T}, Obter Indícios 1: Crie uma ficha de Ladino verde 1/1.  {T} Obter Indícios 2: Crie uma ficha de mapa. {T} Obter Indícios 3 : Crie uma ficha de tesouro.",
-    "para": "{{T}, Obter Indícios 1: Crie uma ficha de Ladino verde 1/1. {T} Obter Indícios 2: Crie uma ficha de mapa. {T} Obter Indícios 3 : Crie uma ficha de tesouro.",
-    "manual": false
-  },
-  {
     "id": "AU-U-001",
     "campo": "texto",
     "de": "(+1) Use vidência 1. Desvire uma criatura alvo. |(-2) Coloque em jogo uma criuatura alvo de custo convertido de mana 3 ou menos. |(-3) Compre três cards.  Depois coloque dois cards de volta no topo de seu grimório em qualquer ordem.| (-8) Procure em seu grimório por uma carta de criatura, revele-a e coloque em sua mão, depois embaralhe seu grimório.",
@@ -699,5 +692,29 @@
     "para": "“Na guerra contra o vazio, precisamos ser inventivos, até bolas de neve podem ser armas nas mãos certas!” — Octavius, o Guerreiro da Luz",
     "manual": true,
     "origem": "flavour ditado pelo Michel na revisão, 23/12"
+  },
+  {
+    "id": "AU-W-056",
+    "campo": "texto",
+    "de": "{T} Obter Indícios 1 : Destrua um artefato que um oponente controla. {T} Obter Indícios 2: Crie uma ficha de mapa. {T} Obter Indícios 3 : Crie uma ficha de tesouro.",
+    "para": "{T}, Obter Indícios 1: Destrua um artefato que um oponente controla. {T}, Obter Indícios 2: Crie uma ficha de mapa. {T}, Obter Indícios 3: Crie uma ficha de tesouro.",
+    "manual": true,
+    "origem": "Limpeza tipográfica em lote autorizada pelo Michel (Rufiões são um bloco; Maria vai com as outras), 23/12"
+  },
+  {
+    "id": "AU-W-057",
+    "campo": "texto",
+    "de": "{{T}, Obter Indícios 1: Exile os dois primeiros cards do topo de seu grimório. Você pode colocar qualquer número de cards de criatura exilados desta maneira em sua mão. {T} Obter Indícios 2: Crie uma ficha de mapa. {T} Obter Indícios 3 : Crie uma ficha de tesouro.",
+    "para": "{T}, Obter Indícios 1: Exile os dois primeiros cards do topo de seu grimório. Você pode colocar qualquer número de cards de criatura exilados desta maneira em sua mão. {T}, Obter Indícios 2: Crie uma ficha de mapa. {T}, Obter Indícios 3: Crie uma ficha de tesouro.",
+    "manual": true,
+    "origem": "Limpeza tipográfica em lote autorizada pelo Michel (Rufiões são um bloco; Maria vai com as outras), 23/12"
+  },
+  {
+    "id": "AU-W-058",
+    "campo": "texto",
+    "de": "{{T}, Obter Indícios 1: Crie uma ficha de Ladino verde 1/1.  {T} Obter Indícios 2: Crie uma ficha de mapa. {T} Obter Indícios 3 : Crie uma ficha de tesouro.",
+    "para": "{T}, Obter Indícios 1: Crie uma ficha de Ladino verde 1/1. {T}, Obter Indícios 2: Crie uma ficha de mapa. {T}, Obter Indícios 3: Crie uma ficha de tesouro.",
+    "manual": true,
+    "origem": "Limpeza tipográfica em lote autorizada pelo Michel (Rufiões são um bloco; Maria vai com as outras), 23/12"
   }
 ]
