@@ -2626,8 +2626,8 @@
       "flavor": "“Não!” — Zoroar, o mago",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-U-026.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -2657,8 +2657,8 @@
       "flavor": "“Não! Eu já disse! A não ser que...” — Zoroar, o insistente",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-U-027.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
