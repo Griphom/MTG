@@ -262,7 +262,7 @@ def desenha_linhas(card, d, linhas, f, x0, y, largura_espaco, alt_linha, ds):
         y += alt_linha
     return y
 
-def caixa_texto(card, carta, x0, y0, x1, y1, ids):
+def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
     # véu com degradê horizontal (mesma tinta das barras) e 45% de
     # transparência (pedido do Michel, 23/12: alpha ~140)
     veil = Image.new("RGBA", (x1-x0, y1-y0), (0, 0, 0, 0))
@@ -285,6 +285,9 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids):
     texto = (carta.get("texto") or "").strip()
     flavor = (carta.get("flavor") or "").strip()
     n_areas = sum(1 for a in (kw, texto, flavor) if a)
+    # Extended box: keep the P/T corner clear, like the planeswalker box
+    # reserves the loyalty-shield corner (plate starts at y=902).
+    reserva_pt = (y1 - 902) if (estendida and carta.get("poder") is not None) else 0
 
     coube = False
     for tam in range(31, 15, -1):
@@ -296,15 +299,17 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids):
         largura_max = (x1 - x0) - 36
         linhas_kw = quebrar(d, [kw], f, largura_max, ds) if kw else []
         linhas_tx = quebrar(d, texto.split("\n"), f, largura_max, ds) if texto else []
+        if estendida and None in linhas_tx:
+            linhas_tx.remove(None)  # compact top: no gap between the first two text paragraphs
         linhas_fl = quebrar(d, [flavor], f_fl, largura_max, ds) if flavor else []
         def altura(linhas, a):
             return sum(a if l is not None else 12 for l in linhas)
         total = altura(linhas_kw, alt) + altura(linhas_tx, alt) + altura(linhas_fl, alt - 2)
-        if kw and texto:
+        if kw and texto and not estendida:
             total += 12
         if flavor and (kw or texto):
             total += 12
-        if total <= (y1 - y0) - 26:
+        if total <= (y1 - y0) - 26 - reserva_pt:
             coube = True
             break
     if not coube:
@@ -314,7 +319,7 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids):
     y = y0 + 13
     if linhas_kw:
         y = desenha_linhas(card, d, linhas_kw, f, x0 + 18, y, d.textlength(" ", font=f), alt, ds)
-        if linhas_tx:
+        if linhas_tx and not estendida:
             y += 12
     if linhas_tx:
         desenha_linhas(card, d, linhas_tx, f, x0 + 18, y, d.textlength(" ", font=f), alt, ds)
@@ -459,21 +464,25 @@ def render(carta, arte_path, saida, foco_y=None):
            fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 190))
     # barra de tipo + símbolo do set por raridade — 40% de transparência
     eh_pw = (carta.get("tipo") or "").startswith("Planeswalker")
-    barra(card, 470 if eh_pw else 636, 534 if eh_pw else 700, ids, alpha=153)
+    caixa_estendida = bool(carta.get("caixa_estendida"))  # reusable mode: tall text box, like the planeswalker's
+    caixa_alta = eh_pw or caixa_estendida
+    barra(card, 470 if caixa_alta else 636, 534 if caixa_alta else 700, ids, alpha=153)
     d = ImageDraw.Draw(card)
     f_tipo = ImageFont.truetype(SANS_BOLD, 31)
     tipo_txt = (f"Criatura — {tipo_raw}" if carta.get("poder") is not None and "Criatura" not in tipo_raw else tipo_raw)
-    d.text((36, 502 if eh_pw else 668), tipo_txt, font=f_tipo, anchor="lm",
+    d.text((36, 502 if caixa_alta else 668), tipo_txt, font=f_tipo, anchor="lm",
            fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 170))
     rar = (carta.get("raridade") or "C").upper()
     sol = silhouette(VETOR / "W.png", RARIDADE_COR.get(rar, (25, 25, 25)))
     ss = 44; sol = sol.resize((ss, int(ss * sol.size[1] / sol.size[0])), Image.LANCZOS)
     sombra = silhouette(VETOR / "W.png", (0, 0, 0)); sombra = sombra.resize(sol.size, Image.LANCZOS)
-    card.alpha_composite(sombra, (CARD_W - 36 - sol.size[0] + 2, (481 if eh_pw else 647) + 2))
-    card.alpha_composite(sol, (CARD_W - 36 - sol.size[0], 481 if eh_pw else 647))
+    card.alpha_composite(sombra, (CARD_W - 36 - sol.size[0] + 2, (481 if caixa_alta else 647) + 2))
+    card.alpha_composite(sol, (CARD_W - 36 - sol.size[0], 481 if caixa_alta else 647))
     # caixa de texto (mais estreita que as barras)
     if (carta.get("tipo") or "").startswith("Planeswalker"):
         caixa_planeswalker(card, carta, 26, 542, CARD_W - 26, 940, ids)
+    elif caixa_estendida:
+        caixa_texto(card, carta, 26, 542, CARD_W - 26, 940, ids, estendida=True)
     else:
         caixa_texto(card, carta, 26, 708, CARD_W - 26, 940, ids)
     d = ImageDraw.Draw(card)

@@ -1891,6 +1891,7 @@
     },
     {
       "id": "AU-U-003",
+    "caixa_estendida": true,
       "nome": "Zoroar, o avatar da mana",
       "aba_origem": "U",
       "raridade": "M",
