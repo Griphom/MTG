@@ -34,7 +34,7 @@ VETOR = BASE / "assets/mana/vetor"
 CORES = {"W": (240, 236, 205), "U": (30, 110, 175), "B": (70, 58, 66),
          "R": (205, 45, 40), "G": (20, 115, 70)}
 RARIDADE_COR = {"C": (246, 246, 240), "I": (150, 165, 178),
-                "R": (201, 162, 39), "M": (226, 88, 34)}
+                "R": (201, 162, 39), "M": (226, 88, 34), "E": (255, 255, 255)}
 REVISAR_TEXTO = []  # ids cuja fonte encostou no piso (revisar redação depois)
 OURO = (212, 175, 55)
 
@@ -62,6 +62,39 @@ def silhouette(sym_path, rgb, alpha=255):
     out.paste(solid, (0, 0), sym)
     if alpha < 255:
         out.putalpha(out.split()[3].point(lambda v: int(v * alpha / 255)))
+    return out
+
+
+# raridade Epica (E): Sol da Luz com degrade prismatico vertical (branco, azul, violeta, vermelho, verde) + nucleo branco
+CORES_PRISMA = [(240, 236, 205), (30, 110, 175), (122, 63, 165), (205, 45, 40), (20, 115, 70)]
+
+
+def sol_prismatico(largura):
+    sym = Image.open(VETOR / "W.png").convert("RGBA")
+    alt = int(largura * sym.size[1] / sym.size[0])
+    sym = sym.resize((largura, alt), Image.LANCZOS)
+    grad = Image.new("RGBA", (largura, alt), (0, 0, 0, 0))
+    dg = ImageDraw.Draw(grad)
+    n = len(CORES_PRISMA)
+    for y in range(alt):
+        t = y / max(alt - 1, 1) * (n - 1)
+        i = min(int(t), n - 2)
+        f = t - i
+        c0, c1 = CORES_PRISMA[i], CORES_PRISMA[i + 1]
+        rgb = tuple(int(c0[k] + (c1[k] - c0[k]) * f) for k in range(3))
+        dg.line([(0, y), (largura, y)], fill=rgb + (255,))
+    out = Image.new("RGBA", (largura, alt), (0, 0, 0, 0))
+    out.paste(grad, (0, 0), sym)
+    cx, cy = largura // 2, alt // 2
+    brilho = Image.new("RGBA", (largura, alt), (0, 0, 0, 0))
+    db = ImageDraw.Draw(brilho)
+    raio = max(largura, alt) * 0.38
+    for passo in range(12, 0, -1):
+        r = raio * passo / 12
+        alfa = int(220 * (1 - passo / 12) ** 2) + 20
+        db.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, alfa))
+    nucleo = Image.composite(brilho, Image.new("RGBA", brilho.size, (0, 0, 0, 0)), out.split()[3])
+    out.alpha_composite(nucleo)
     return out
 
 def identidade(carta):
@@ -473,7 +506,7 @@ def render(carta, arte_path, saida, foco_y=None):
     d.text((36, 502 if caixa_alta else 668), tipo_txt, font=f_tipo, anchor="lm",
            fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 170))
     rar = (carta.get("raridade") or "C").upper()
-    sol = silhouette(VETOR / "W.png", RARIDADE_COR.get(rar, (25, 25, 25)))
+    sol = sol_prismatico(44) if rar == "E" else silhouette(VETOR / "W.png", RARIDADE_COR.get(rar, (25, 25, 25)))
     ss = 44; sol = sol.resize((ss, int(ss * sol.size[1] / sol.size[0])), Image.LANCZOS)
     sombra = silhouette(VETOR / "W.png", (0, 0, 0)); sombra = sombra.resize(sol.size, Image.LANCZOS)
     card.alpha_composite(sombra, (CARD_W - 36 - sol.size[0] + 2, (481 if caixa_alta else 647) + 2))
