@@ -98,6 +98,13 @@ def sol_prismatico(largura):
     return out
 
 def identidade(carta):
+    # Moldura explicita no banco (ex.: artefatos da Power 9 com cor U):
+    # sobrepoe a identidade do custo, sem tocar nas outras cartas.
+    mold = carta.get('moldura')
+    if mold:
+        ids = [ch for ch in str(mold).upper() if ch in CORES]
+        if ids:
+            return ids
     sims = re.findall(r"\{([^}]*)\}", carta.get("custo") or "")
     ids = []
     for s in sims:
