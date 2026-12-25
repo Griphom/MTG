@@ -2,7 +2,7 @@
   "meta": {
     "fonte": "Os Guardiões da Luz_MTG.xlsx",
     "gerado_em": "2026-12-21",
-    "total_cartas_unicas": 212,
+    "total_cartas_unicas": 221,
     "linhas_nomeadas_planilha": 233,
     "observacao": "Duplicatas entre abas (Ciclos/L) fundidas num ID só; fontes preservadas em cada carta. Terrenos básicos (panoramas) ficam fora: são variantes de arte, não cartas nomeadas da planilha."
   },
@@ -3040,6 +3040,285 @@
         {
           "aba": "U",
           "linha": 44
+        }
+      ]
+    },
+    {
+      "id": "AU-U-040",
+      "nome": "Empréstimo de Zoroar",
+      "aba_origem": "U",
+      "raridade": "M",
+      "cor": "U",
+      "cmc": 2,
+      "custo": "{1}{U}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "Jogue um turno extra após este.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "U",
+          "linha": 45
+        }
+      ]
+    },
+    {
+      "id": "AU-U-041",
+      "nome": "Memória dos Falcamar",
+      "aba_origem": "U",
+      "raridade": "M",
+      "cor": "U",
+      "cmc": 1,
+      "custo": "{U}",
+      "tipo": "Mágica Instantânea",
+      "palavras_chave": null,
+      "texto": "O jogador alvo compra três cards.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "U",
+          "linha": 46
+        }
+      ]
+    },
+    {
+      "id": "AU-U-042",
+      "nome": "Redemoinho do Recomeço",
+      "aba_origem": "U",
+      "raridade": "M",
+      "cor": "U",
+      "cmc": 3,
+      "custo": "{2}{U}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "Cada jogador embaralha a própria mão e o próprio cemitério no próprio grimório e compra sete cards.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "U",
+          "linha": 47
+        }
+      ]
+    },
+    {
+      "id": "AU-U-043",
+      "nome": "Lótus da Príncia",
+      "aba_origem": "U",
+      "raridade": "M",
+      "cor": "U",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Artefato",
+      "palavras_chave": "Desprovido",
+      "texto": "{T}, Sacrifique esta carta: Adicione três manas de qualquer cor.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "U",
+          "linha": 48
+        }
+      ]
+    },
+    {
+      "id": "AU-U-044",
+      "nome": "Pérola de Elyria",
+      "aba_origem": "U",
+      "raridade": "M",
+      "cor": "U",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Artefato",
+      "palavras_chave": "Desprovido",
+      "texto": "{T}: Adicione {W}.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "U",
+          "linha": 49
+        }
+      ]
+    },
+    {
+      "id": "AU-U-045",
+      "nome": "Safira de Altimar",
+      "aba_origem": "U",
+      "raridade": "M",
+      "cor": "U",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Artefato",
+      "palavras_chave": "Desprovido",
+      "texto": "{T}: Adicione {U}.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "U",
+          "linha": 50
+        }
+      ]
+    },
+    {
+      "id": "AU-U-046",
+      "nome": "Ônix de Ulgaz",
+      "aba_origem": "U",
+      "raridade": "M",
+      "cor": "U",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Artefato",
+      "palavras_chave": "Desprovido",
+      "texto": "{T}: Adicione {B}.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "U",
+          "linha": 51
+        }
+      ]
+    },
+    {
+      "id": "AU-U-047",
+      "nome": "Rubi de Ravengard",
+      "aba_origem": "U",
+      "raridade": "M",
+      "cor": "U",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Artefato",
+      "palavras_chave": "Desprovido",
+      "texto": "{T}: Adicione {R}.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "U",
+          "linha": 52
+        }
+      ]
+    },
+    {
+      "id": "AU-U-048",
+      "nome": "Esmeralda da Alta Montanha",
+      "aba_origem": "U",
+      "raridade": "M",
+      "cor": "U",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Artefato",
+      "palavras_chave": "Desprovido",
+      "texto": "{T}: Adicione {G}.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "U",
+          "linha": 53
         }
       ]
     },
