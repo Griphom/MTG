@@ -3022,7 +3022,7 @@
       "custo": "{2}{U}{U}",
       "tipo": "Encantamento",
       "palavras_chave": null,
-      "texto": "Você não tem limites de cards na mão. Você pode olhar a carta do topo de seu grimório a qualquer momento. Sacrifique uma Pedra de Mana: Até o final do turno, você pode jogar um card do topo de seu grimório.",
+      "texto": "Você não tem limites de cards na mão.\nVocê pode olhar a carta do topo de seu grimório a qualquer momento.\nSacrifique uma Pedra de Mana: Até o final do turno, você pode jogar um card do topo de seu grimório.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
