@@ -288,7 +288,7 @@ def quebrar(d, paragrafos, f, largura_max, ds):
 def desenha_linhas(card, d, linhas, f, x0, y, largura_espaco, alt_linha, ds):
     for item in linhas:
         if item is None:
-            y += 12; continue
+            y += 0; continue
         x = x0
         for tipo, val, w in item:
             if tipo == "sym":
@@ -343,7 +343,7 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
             linhas_tx.remove(None)  # compact top: no gap between the first two text paragraphs
         linhas_fl = quebrar(d, flavor.split(chr(10)), f_fl, largura_max, ds) if flavor else []
         def altura(linhas, a):
-            return sum(a if l is not None else 12 for l in linhas)
+            return sum(a if l is not None else 0 for l in linhas)
         total = altura(linhas_kw, alt) + altura(linhas_tx, alt) + altura(linhas_fl, alt - 2)
         if kw and texto and not estendida:
             total += 12
@@ -365,12 +365,12 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
         desenha_linhas(card, d, linhas_tx, f, x0 + 18, y, d.textlength(" ", font=f), alt, ds)
     if linhas_fl and not linhas_kw and not linhas_tx:
         # vanilla: flavour sozinho, itálico e CENTRALIZADO na caixa
-        h_fl = sum((alt - 2) if l is not None else 12 for l in linhas_fl)
+        h_fl = sum((alt - 2) if l is not None else 0 for l in linhas_fl)
         y_fl = y0 + ((y1 - y0) - h_fl) / 2
         esp = d.textlength(" ", font=f_fl)
         for item in linhas_fl:
             if item is None:
-                y_fl += 12; continue
+                y_fl += 0; continue
             lw = sum(w for _, _, w in item) + esp * (len(item) - 1)
             x = x0 + ((x1 - x0) - lw) / 2
             for tipo, val, w in item:
@@ -383,7 +383,7 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
                     x += w + esp
             y_fl += alt - 2
     elif linhas_fl:
-        h_fl = sum((alt - 2) if l is not None else 12 for l in linhas_fl)
+        h_fl = sum((alt - 2) if l is not None else 0 for l in linhas_fl)
         y_fl = y1 - 13 - h_fl
         desenha_linhas(card, d, linhas_fl, f_fl, x0 + 18, y_fl, d.textlength(" ", font=f_fl), alt - 2, ds)
 
