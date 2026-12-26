@@ -286,7 +286,7 @@ button.principal{background:#7a4d12;border-color:#a8701f}
 button.principal:hover{background:#96630f}
 main{display:grid;grid-template-columns:300px 400px 1fr;gap:14px;padding:14px;align-items:start}
 #lista{overflow-y:auto;max-height:calc(100vh - 90px);display:flex;flex-direction:column;gap:4px}
-#lista button{text-align:left;background:#22222a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lista button{text-align:left;background:#22222a;white-space:normal;overflow:visible;flex:none;line-height:1.35;padding:7px 9px}
 #lista button.sel{background:#4a3a14;border-color:#a8701f}
 #lista .meta{opacity:.6;font-size:11px}
 img.carta{width:100%;border-radius:10px;background:#000}
@@ -383,12 +383,15 @@ function desenharLista(){
 }
 async function abrir(id){
   atual=await api("/api/carta/"+id);
+  const f0=(atual.arte&&atual.arte.foco)||{x:.5,y:.38};
+  $("f_fx").value=f0.x; $("f_fy").value=f0.y;
+  recarregarPreview(); atualizarCorte();
   $("f_nome").value=atual.nome||""; $("f_custo").value=atual.custo||"";
   $("f_cmc").value=atual.cmc??""; $("f_raridade").value=atual.raridade||"C";
   $("f_tipo").value=atual.tipo||""; $("f_cor").value=atual.cor||"";
   $("f_poder").value=atual.poder??""; $("f_resistencia").value=atual.resistencia??"";
   $("f_lealdade").value=atual.lealdade??""; $("f_moldura").value=atual.moldura||"";
-  $("f_palavras").value=(atual.palavras_chave||[]).join(", ");
+  $("f_palavras").value=atual.palavras_chave||"";
   $("f_texto").value=atual.texto||""; $("f_flavor").value=atual.flavor||"";
   const f=(atual.arte&&atual.arte.foco)||{x:.5,y:.38};
   $("f_fx").value=f.x; $("f_fy").value=f.y;
@@ -408,7 +411,7 @@ function coletar(){
     raridade:$("f_raridade").value, tipo:$("f_tipo").value, cor:$("f_cor").value,
     poder:$("f_poder").value, resistencia:$("f_resistencia").value,
     lealdade:$("f_lealdade").value, moldura:$("f_moldura").value,
-    palavras_chave:$("f_palavras").value.split(",").map(s=>s.trim()).filter(Boolean),
+    palavras_chave:$("f_palavras").value.trim()||null,
     texto:$("f_texto").value, flavor:$("f_flavor").value||null,
     caixa_estendida:$("f_bigbox").checked,
     foco:{x:parseFloat($("f_fx").value), y:parseFloat($("f_fy").value)}};
