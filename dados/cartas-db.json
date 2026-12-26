@@ -6994,6 +6994,316 @@
           "linha": 15
         }
       ]
+    },
+    {
+      "id": "AU-B-041",
+      "nome": "Leif, o renegado",
+      "aba_origem": "B",
+      "raridade": "R",
+      "cor": "B",
+      "cmc": 6,
+      "custo": "{4}{B}{B}",
+      "tipo": "Criatura - Paladino Zumbi",
+      "palavras_chave": null,
+      "texto": "Quando Leif, o renegado, entrar, triture 3 cards.\nVocê pode conjurar cards de seu cemitério como se estivessem em sua mão.",
+      "poder": "5",
+      "resistencia": "6",
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente"
+      },
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fontes": [
+        {
+          "aba": "B",
+          "linha": 46
+        }
+      ]
+    },
+    {
+      "id": "AU-B-042",
+      "nome": "Targ, a quimera",
+      "aba_origem": "B",
+      "raridade": "R",
+      "cor": "B",
+      "cmc": 6,
+      "custo": "{4}{B}{B}",
+      "tipo": "Criatura - Grifo Zumbi",
+      "palavras_chave": "Voar, Iniciativa",
+      "texto": "Targ, a quimera, pode bloquear qualquer número de criaturas.\nTodas as criaturas aptas a bloquear Targ devem fazê-lo.",
+      "poder": "6",
+      "resistencia": "5",
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente"
+      },
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fontes": [
+        {
+          "aba": "B",
+          "linha": 47
+        }
+      ]
+    },
+    {
+      "id": "AU-B-043",
+      "nome": "Torsten, o resistente",
+      "aba_origem": "B",
+      "raridade": "R",
+      "cor": "B",
+      "cmc": 6,
+      "custo": "{5}{B}",
+      "tipo": "Criatura - Cavaleiro Paladino",
+      "palavras_chave": "Golpe Duplo, Vigilância",
+      "texto": "Quando Torsten, o resistente, entrar, vire até duas criaturas alvo que você não controla e coloque um marcador de atordoamento em cada uma delas.\n{B}, {T}: Procure em seu grimório um card de Criatura Grifo, coloque-o em sua mão e depois embaralhe.",
+      "poder": "3",
+      "resistencia": "6",
+      "lealdade": null,
+      "flavor": "Aquela Ruiva não vai usurpar o trono assim tão fácil. Não sob a minha vigilância. — Torsten",
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente"
+      },
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fontes": [
+        {
+          "aba": "B",
+          "linha": 48
+        }
+      ]
+    },
+    {
+      "id": "AU-B-044",
+      "nome": "Aegnor, o regente",
+      "aba_origem": "B",
+      "raridade": "M",
+      "cor": "B",
+      "cmc": 6,
+      "custo": "{5}{B}",
+      "tipo": "Criatura Lendária - Heladrin",
+      "palavras_chave": "Defensor, Salvaguarda 3",
+      "texto": "{B}, Vire uma criatura que você controla: Veja a mão do jogador alvo e escolha um card. Aquele jogador descarta aquele card ou você compra dois cards.\n{B}, Sacrifique uma criatura: O jogador alvo perde 2 pontos de vida e você cria uma ficha de Tesouro.\n{B}, Descarte um card: Cause X pontos de dano a qualquer alvo, onde X é a resistência de Aegnor, o regente.\n{B}{B}{B}, Vire uma criatura que você controla, Exile uma criatura de seu cemitério, Descarte um card: O jogador alvo tritura X cards, onde X é o número de terrenos em jogo.",
+      "poder": "0",
+      "resistencia": "6",
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente"
+      },
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fontes": [
+        {
+          "aba": "B",
+          "linha": 49
+        }
+      ]
+    },
+    {
+      "id": "AU-B-045",
+      "nome": "Ruína de Aethelgard",
+      "aba_origem": "B",
+      "raridade": "R",
+      "cor": "B",
+      "cmc": 6,
+      "custo": "{3}{B}{B}{B}",
+      "tipo": "Encantamento Lendário - Saga",
+      "palavras_chave": null,
+      "texto": "I - Todos os jogadores trituram 3 cards. II - Todos os jogadores perdem 3 pontos de vida. III - Todos os jogadores descartam 3 cards. IV - Escolha um card de qualquer cemitério e o coloque no campo de batalha sob seu controle.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente"
+      },
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fontes": [
+        {
+          "aba": "B",
+          "linha": 50
+        }
+      ]
+    },
+    {
+      "id": "AU-B-046",
+      "nome": "Jardim Real",
+      "aba_origem": "B",
+      "raridade": "M",
+      "cor": "B",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno - Lendário",
+      "palavras_chave": null,
+      "texto": "{T}, {B}, Perca X pontos de vida: Adicione {X}.\n{T}, {B}, Descarte um card: Adicione X manas {B}, onde X é o custo de mana convertido do card descartado.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente"
+      },
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fontes": [
+        {
+          "aba": "B",
+          "linha": 51
+        }
+      ]
+    },
+    {
+      "id": "AU-B-047",
+      "nome": "Palácio da Mércia",
+      "aba_origem": "B",
+      "raridade": "M",
+      "cor": "B",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno - Lendário",
+      "palavras_chave": null,
+      "texto": "{T}, Sacrifique um terreno: Adicione {B}{B}{B}.\nSe você não controlar nenhum outro terreno, sacrifique Palácio da Mércia e destrua todos os terrenos.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente"
+      },
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fontes": [
+        {
+          "aba": "B",
+          "linha": 52
+        }
+      ]
+    },
+    {
+      "id": "AU-B-048",
+      "nome": "Desolação dos Ermos",
+      "aba_origem": "B",
+      "raridade": "C",
+      "cor": "B",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno",
+      "palavras_chave": null,
+      "texto": "{T}, Sacrifique um terreno: O jogador alvo sacrifica um terreno ou uma criatura.\n{T}, Exile seu cemitério: Exile o cemitério do jogador alvo.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente"
+      },
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fontes": [
+        {
+          "aba": "B",
+          "linha": 53
+        }
+      ]
+    },
+    {
+      "id": "AU-B-049",
+      "nome": "Exército da Mércia",
+      "aba_origem": "B",
+      "raridade": "R",
+      "cor": "B",
+      "cmc": 4,
+      "custo": "{1}{B}{B}{B}",
+      "tipo": "Encantamento",
+      "palavras_chave": null,
+      "texto": "{B}, Descarte um card: Arregimente Zumbis X, onde X é igual ao custo de mana convertido daquele card. (Coloque X marcadores +1/+1 num Exército que você controla. Ele também é um Zumbi. Se você não controlar um Exército, crie primeiro uma ficha de criatura preta 0/0 Exército Zumbi.)",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente"
+      },
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fontes": [
+        {
+          "aba": "B",
+          "linha": 54
+        }
+      ]
+    },
+    {
+      "id": "AU-B-050",
+      "nome": "Conter a revolução",
+      "aba_origem": "B",
+      "raridade": "R",
+      "cor": "B",
+      "cmc": 4,
+      "custo": "{1}{B}{B}{B}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "Escolha até dois —\n• Destrua todas as criaturas.\n• Destrua todos os encantamentos.\n• Destrua todos os artefatos.\n• Exile todos os cemitérios.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente"
+      },
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fontes": [
+        {
+          "aba": "B",
+          "linha": 55
+        }
+      ]
     }
   ]
 }
