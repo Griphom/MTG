@@ -309,7 +309,7 @@ input[type=range]{width:100%}
 <main>
 <div id="lista"></div>
 <div>
-<img id="preview" class="carta" alt="render">
+<img id="preview" class="carta" alt="render" style="visibility:hidden">
 <div class="linha2" style="margin-top:8px">
 <button id="btnRender" class="principal">Regenerar carta</button>
 <button id="btnFolha">Regenerar folha (filtro atual)</button>
@@ -317,7 +317,7 @@ input[type=range]{width:100%}
 <label>Folha de destino</label>
 <select id="selFolha" style="width:100%"></select>
 <label>Arte atual / corte pelo foco</label>
-<img id="corte" class="carta" alt="corte">
+<img id="corte" class="carta" alt="corte" style="visibility:hidden">
 </div>
 <div id="form">
 <label>Nome</label><input id="f_nome" type="text">
@@ -398,13 +398,13 @@ async function abrir(id){
   $("f_bigbox").checked=!!atual.caixa_estendida;
   desenharLista(); atualizarCorte(); recarregarPreview();
 }
-function recarregarPreview(){ if(atual) $("preview").src="/render/"+atual.id+".png?t="+Date.now() }
+function recarregarPreview(){ if(atual){ $("preview").style.visibility="visible"; $("preview").src="/render/"+atual.id+".png?t="+Date.now() } }
 let timer=null;
 function atualizarCorte(){
   if(!atual) return;
   $("vx").textContent=$("f_fx").value; $("vy").textContent=$("f_fy").value;
   clearTimeout(timer);
-  timer=setTimeout(()=>{ $("corte").src=`/api/corte?id=${atual.id}&x=${$("f_fx").value}&y=${$("f_fy").value}&t=`+Date.now() },120);
+  timer=setTimeout(()=>{ $("corte").style.visibility="visible"; $("corte").src=`/api/corte?id=${atual.id}&x=${$("f_fx").value}&y=${$("f_fy").value}&t=`+Date.now() },120);
 }
 function coletar(){
   return {id:atual.id, nome:$("f_nome").value, custo:$("f_custo").value,
