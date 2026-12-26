@@ -1,0 +1,436 @@
+#!/usr/bin/env python3
+"""
+Bancada do Set — Aura e Umbra (editor local de cartas)
+Ferramenta do Michel pra micro-ajustes sem intermediário:
+editar texto/flavour, ajustar o foco da arte com preview do corte,
+importar arte da pasta Downloads, salvar no cartas-db.json (com backup)
+e regenerar o render e a folha da cor.
+
+Uso:  python3 editor/editor.py [--porta 8765]
+Abre: http://localhost:8765
+Só usa biblioteca padrão + Pillow (a mesma do renderizador).
+"""
+import json, re, shutil, subprocess, sys, time
+from datetime import datetime
+from pathlib import Path
+from urllib.parse import urlparse, parse_qs
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from PIL import Image
+
+BASE = Path(__file__).resolve().parent.parent
+DB = BASE / "dados" / "cartas-db.json"
+BACKUPS = BASE / "dados" / "backups"
+RENDERS = BASE / "cartas-geradas"
+DOWNLOADS = Path.home() / "Downloads"
+CARD_W, CARD_H = 750, 1050
+CAMPOS = ["nome", "custo", "tipo", "raridade", "cor", "palavras_chave",
+          "texto", "flavor", "poder", "resistencia", "lealdade",
+          "caixa_estendida", "moldura"]
+
+_cache_crop = {}
+
+def carregar_db():
+    return json.load(open(DB, encoding="utf-8"))
+
+def salvar_db(db):
+    BACKUPS.mkdir(parents=True, exist_ok=True)
+    carimbo = datetime.now().strftime("%Y%m%d-%H%M%S")
+    shutil.copy2(DB, BACKUPS / f"cartas-db-{carimbo}.json")
+    tmp = DB.with_suffix(".tmp.json")
+    json.dump(db, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    tmp.replace(DB)
+
+def achar(db, cid):
+    return next((c for c in db["cartas"] if c["id"] == cid), None)
+
+def cmc_de(custo):
+    total = 0
+    for tok in re.findall(r"\{([^{}]*)\}", custo or ""):
+        t = tok.strip().upper()
+        if t.isdigit():
+            total += int(t)
+        elif t in ("X", "Y", "Z"):
+            pass
+        else:
+            total += 1
+    return total
+
+def caminho_arte(carta):
+    arq = (carta.get("arte") or {}).get("arquivo")
+    return (BASE / arq) if arq else None
+
+def corte_preview(carta, fx, fy):
+    """Replica a matemática de corte do render_carta.py (sem desenhar a carta)."""
+    chave = (carta["id"], fx, fy, caminho_arte(carta).stat().st_mtime)
+    if chave in _cache_crop:
+        return _cache_crop[chave]
+    art = Image.open(caminho_arte(carta)).convert("RGB")
+    esc = max(CARD_W / art.size[0], CARD_H / art.size[1])
+    art = art.resize((int(art.size[0] * esc + 0.5), int(art.size[1] * esc + 0.5)), Image.LANCZOS)
+    cx = int(art.size[0] * fx - CARD_W / 2); cy = int(art.size[1] * fy - CARD_H / 2)
+    cx = max(0, min(art.size[0] - CARD_W, cx)); cy = max(0, min(art.size[1] - CARD_H, cy))
+    recorte = art.crop((cx, cy, cx + CARD_W, cy + CARD_H))
+    _cache_crop.clear()
+    _cache_crop[chave] = recorte
+    return recorte
+
+def rodar_render(cid):
+    r = subprocess.run([sys.executable, str(BASE / "renderizador" / "render_carta.py"), cid],
+                       cwd=BASE, capture_output=True, text=True, timeout=180)
+    return {"ok": r.returncode == 0, "saida": (r.stdout + r.stderr).strip()}
+
+def montar_folha(ids, arquivo):
+    cel_w, cel_h, cols = 312, 430, 5
+    linhas = (len(ids) + cols - 1) // cols
+    folha = Image.new("RGB", (cols * cel_w, linhas * cel_h + 10), (22, 22, 20))
+    for i, cid in enumerate(ids):
+        p = RENDERS / f"{cid}.png"
+        if not p.exists():
+            continue
+        im = Image.open(p).convert("RGB").resize((cel_w, cel_h), Image.LANCZOS)
+        folha.paste(im, ((i % cols) * cel_w, (i // cols) * cel_h + 5))
+    destino = RENDERS / Path(arquivo).name
+    folha.save(destino, quality=95)
+    return {"ok": True, "arquivo": destino.name, "cartas": len(ids),
+            "tamanho": f"{folha.size[0]}x{folha.size[1]}"}
+
+class Handler(BaseHTTPRequestHandler):
+    def log_message(self, *a):
+        pass
+
+    def _json(self, obj, status=200):
+        corpo = json.dumps(obj, ensure_ascii=False).encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(corpo)))
+        self.end_headers()
+        self.wfile.write(corpo)
+
+    def _img(self, im, formato="JPEG", qualidade=85):
+        import io
+        buf = io.BytesIO()
+        im.save(buf, formato, quality=qualidade)
+        corpo = buf.getvalue()
+        self.send_response(200)
+        self.send_header("Content-Type", "image/jpeg" if formato == "JPEG" else "image/png")
+        self.send_header("Content-Length", str(len(corpo)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(corpo)
+
+    def _arquivo(self, caminho, tipo):
+        if not caminho or not caminho.exists():
+            return self._json({"erro": "arquivo não encontrado"}, 404)
+        corpo = caminho.read_bytes()
+        self.send_response(200)
+        self.send_header("Content-Type", tipo)
+        self.send_header("Content-Length", str(len(corpo)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(corpo)
+
+    def _body(self):
+        n = int(self.headers.get("Content-Length") or 0)
+        return json.loads(self.rfile.read(n) or b"{}")
+
+    def do_GET(self):
+        u = urlparse(self.path)
+        q = parse_qs(u.query)
+        try:
+            if u.path == "/":
+                corpo = PAGINA.encode("utf-8")
+                self.send_response(200)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.send_header("Content-Length", str(len(corpo)))
+                self.end_headers()
+                self.wfile.write(corpo)
+            elif u.path == "/api/cartas":
+                db = carregar_db()
+                leves = [{k: c.get(k) for k in ("id", "nome", "cor", "raridade", "tipo")}
+                         for c in db["cartas"]]
+                self._json({"cartas": leves, "total": len(leves)})
+            elif u.path.startswith("/api/carta/"):
+                db = carregar_db()
+                c = achar(db, u.path.split("/")[-1])
+                self._json(c if c else {"erro": "carta não encontrada"},
+                           200 if c else 404)
+            elif u.path.startswith("/render/"):
+                cid = u.path.split("/")[-1].replace(".png", "")
+                self._arquivo(RENDERS / f"{cid}.png", "image/png")
+            elif u.path.startswith("/arte/"):
+                db = carregar_db()
+                c = achar(db, u.path.split("/")[-1])
+                self._arquivo(caminho_arte(c) if c else None, "image/jpeg")
+            elif u.path == "/api/corte":
+                db = carregar_db()
+                c = achar(db, q.get("id", [""])[0])
+                if not c:
+                    return self._json({"erro": "carta não encontrada"}, 404)
+                fx = float(q.get("x", ["0.5"])[0]); fy = float(q.get("y", ["0.38"])[0])
+                self._img(corte_preview(c, fx, fy))
+            elif u.path == "/api/downloads":
+                exts = {".jpg", ".jpeg", ".png", ".webp"}
+                arquivos = []
+                if DOWNLOADS.exists():
+                    for p in sorted(DOWNLOADS.iterdir(), key=lambda p: -p.stat().st_mtime):
+                        if p.is_file() and p.suffix.lower() in exts:
+                            arquivos.append({"nome": p.name,
+                                             "kb": round(p.stat().st_size / 1024)})
+                self._json({"arquivos": arquivos})
+            elif u.path == "/api/folhas":
+                folhas = sorted(p.name for p in RENDERS.glob("folha-*.jpg"))
+                self._json({"folhas": folhas})
+            else:
+                self._json({"erro": "rota não encontrada"}, 404)
+        except Exception as e:
+            self._json({"erro": f"{type(e).__name__}: {e}"}, 500)
+
+    def do_POST(self):
+        u = urlparse(self.path)
+        try:
+            corpo = self._body()
+            if u.path == "/api/salvar":
+                db = carregar_db()
+                c = achar(db, corpo.get("id", ""))
+                if not c:
+                    return self._json({"erro": "carta não encontrada"}, 404)
+                for campo in CAMPOS:
+                    if campo in corpo:
+                        valor = corpo[campo]
+                        if campo in ("poder", "resistencia", "lealdade"):
+                            valor = None if valor in ("", None) else int(valor)
+                        if campo == "caixa_estendida":
+                            valor = bool(valor)
+                        if campo == "moldura" and valor == "":
+                            c.pop("moldura", None)
+                            continue
+                        c[campo] = valor
+                if "foco" in corpo:
+                    c.setdefault("arte", {})["foco"] = {
+                        "x": round(float(corpo["foco"]["x"]), 3),
+                        "y": round(float(corpo["foco"]["y"]), 3)}
+                c["cmc"] = cmc_de(c.get("custo"))
+                salvar_db(db)
+                self._json({"ok": True, "cmc": c["cmc"]})
+            elif u.path.startswith("/api/render/"):
+                cid = u.path.split("/")[-1]
+                self._json(rodar_render(cid))
+            elif u.path == "/api/render-lote":
+                resultados = {}
+                for cid in corpo.get("ids", []):
+                    resultados[cid] = rodar_render(cid)["ok"]
+                self._json({"ok": all(resultados.values()), "resultados": resultados})
+            elif u.path == "/api/importar":
+                cid = corpo.get("id", "")
+                nome = Path(corpo.get("arquivo", "")).name
+                origem = DOWNLOADS / nome
+                if not origem.exists():
+                    return self._json({"erro": "arquivo não está na Downloads"}, 404)
+                db = carregar_db()
+                c = achar(db, cid)
+                if not c:
+                    return self._json({"erro": "carta não encontrada"}, 404)
+                destino = BASE / "assets" / "artes" / f"{cid}.jpg"
+                if destino.exists():
+                    carimbo = datetime.now().strftime("%Y%m%d-%H%M%S")
+                    shutil.copy2(destino, destino.parent / f"reserva-{cid}-{carimbo}.jpg")
+                im = Image.open(origem).convert("RGB")
+                im.save(destino, quality=95)
+                c.setdefault("arte", {})["arquivo"] = f"assets/artes/{cid}.jpg"
+                c["arte"]["status"] = "baixada"
+                salvar_db(db)
+                if corpo.get("apagar", True):
+                    origem.unlink()
+                self._json({"ok": True, "destino": str(destino.relative_to(BASE))})
+            elif u.path == "/api/folha":
+                self._json(montar_folha(corpo.get("ids", []), corpo.get("arquivo", "")))
+            else:
+                self._json({"erro": "rota não encontrada"}, 404)
+        except Exception as e:
+            self._json({"erro": f"{type(e).__name__}: {e}"}, 500)
+
+PAGINA = r"""<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Bancada do Set — Aura e Umbra</title>
+<style>
+:root{color-scheme:dark}
+body{margin:0;font-family:system-ui,sans-serif;background:#17171c;color:#eee}
+header{display:flex;gap:10px;align-items:center;padding:10px 14px;background:#202027;position:sticky;top:0;z-index:5;flex-wrap:wrap}
+header b{font-size:17px}
+input,select,textarea,button{background:#2a2a33;color:#eee;border:1px solid #444;border-radius:6px;padding:6px 8px;font-size:14px}
+button{cursor:pointer;background:#3a3f52}
+button:hover{background:#49506a}
+button.principal{background:#7a4d12;border-color:#a8701f}
+button.principal:hover{background:#96630f}
+main{display:grid;grid-template-columns:300px 400px 1fr;gap:14px;padding:14px;align-items:start}
+#lista{overflow-y:auto;max-height:calc(100vh - 90px);display:flex;flex-direction:column;gap:4px}
+#lista button{text-align:left;background:#22222a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lista button.sel{background:#4a3a14;border-color:#a8701f}
+#lista .meta{opacity:.6;font-size:11px}
+img.carta{width:100%;border-radius:10px;background:#000}
+label{display:block;font-size:12px;opacity:.85;margin:10px 0 3px}
+textarea{width:100%;box-sizing:border-box;min-height:64px}
+input[type=text],input[type=number]{width:100%;box-sizing:border-box}
+.linha{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.linha2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+input[type=range]{width:100%}
+#status{font-size:13px;min-height:18px;color:#9fd49f;white-space:pre-wrap}
+.peq{font-size:12px;opacity:.75}
+</style></head><body>
+<header>
+<b>Bancada do Set</b>
+<select id="filtroCor"></select>
+<input id="busca" type="search" placeholder="buscar nome ou id..." style="width:200px">
+<span id="contagem" class="peq"></span>
+<span id="status"></span>
+</header>
+<main>
+<div id="lista"></div>
+<div>
+<img id="preview" class="carta" alt="render">
+<div class="linha2" style="margin-top:8px">
+<button id="btnRender" class="principal">Regenerar carta</button>
+<button id="btnFolha">Regenerar folha (filtro atual)</button>
+</div>
+<label>Folha de destino</label>
+<select id="selFolha" style="width:100%"></select>
+<label>Arte atual / corte pelo foco</label>
+<img id="corte" class="carta" alt="corte">
+</div>
+<div id="form">
+<label>Nome</label><input id="f_nome" type="text">
+<div class="linha">
+<div><label>Custo</label><input id="f_custo" type="text"></div>
+<div><label>CMC (auto)</label><input id="f_cmc" type="text" disabled></div>
+<div><label>Raridade</label><select id="f_raridade" style="width:100%">
+<option>C</option><option>I</option><option>R</option><option>M</option><option>E</option></select></div>
+</div>
+<label>Tipo</label><input id="f_tipo" type="text">
+<div class="linha">
+<div><label>Cor</label><input id="f_cor" type="text"></div>
+<div><label>Poder</label><input id="f_poder" type="number"></div>
+<div><label>Resistência</label><input id="f_resistencia" type="number"></div>
+</div>
+<div class="linha2">
+<div><label>Lealdade</label><input id="f_lealdade" type="number"></div>
+<div><label>Moldura (override)</label><input id="f_moldura" type="text"></div>
+</div>
+<label>Palavras-chave (separadas por vírgula)</label><input id="f_palavras" type="text">
+<label>Texto</label><textarea id="f_texto"></textarea>
+<label>Flavour</label><textarea id="f_flavor"></textarea>
+<label>Foco X: <span id="vx"></span></label>
+<input id="f_fx" type="range" min="0" max="1" step="0.005">
+<label>Foco Y: <span id="vy"></span></label>
+<input id="f_fy" type="range" min="0" max="1" step="0.005">
+<label style="display:flex;gap:8px;align-items:center;margin-top:12px">
+<input id="f_bigbox" type="checkbox" style="width:auto"> Caixa estendida (bigbox)</label>
+<div class="linha2" style="margin-top:12px">
+<button id="btnSalvar" class="principal">Salvar</button>
+<button id="btnSalvarRender" class="principal">Salvar e regenerar</button>
+</div>
+<label>Importar arte da Downloads</label>
+<div class="linha2">
+<select id="selDown"></select>
+<button id="btnImportar">Importar (apaga da Downloads)</button>
+</div>
+<p class="peq">Salvar grava no cartas-db.json com backup automático em dados/backups/.
+A arte antiga vira reserva-&lt;ID&gt;-&lt;data&gt;.jpg. Commit continua pelo git.</p>
+</div>
+</main>
+<script>
+let cartas=[], atual=null, filtroIds=[];
+const $=id=>document.getElementById(id);
+function status(t){$("status").textContent=t}
+async function api(url,opt){const r=await fetch(url,opt);return r.json()}
+async function iniciar(){
+  const d=await api("/api/cartas"); cartas=d.cartas;
+  const cores=["Todas",...new Set(cartas.map(c=>c.cor||"—"))];
+  $("filtroCor").innerHTML=cores.map(c=>`<option>${c}</option>`).join("");
+  const f=await api("/api/folhas");
+  $("selFolha").innerHTML=f.folhas.map(x=>`<option>${x}</option>`).join("");
+  desenharLista(); atualizarDownloads();
+}
+function desenharLista(){
+  const cor=$("filtroCor").value, q=$("busca").value.toLowerCase();
+  filtroIds=cartas.filter(c=>(cor==="Todas"||(c.cor||"—")===cor)&&
+    (c.nome.toLowerCase().includes(q)||c.id.toLowerCase().includes(q)));
+  $("contagem").textContent=filtroIds.length+" cartas";
+  $("lista").innerHTML=filtroIds.map(c=>
+    `<button data-id="${c.id}" class="${atual&&atual.id===c.id?"sel":""}">${c.id.replace("AU-","")} · ${c.nome}<br><span class="meta">${c.tipo||""} · ${c.raridade||""}</span></button>`).join("");
+  document.querySelectorAll("#lista button").forEach(b=>b.onclick=()=>abrir(b.dataset.id));
+}
+async function abrir(id){
+  atual=await api("/api/carta/"+id);
+  $("f_nome").value=atual.nome||""; $("f_custo").value=atual.custo||"";
+  $("f_cmc").value=atual.cmc??""; $("f_raridade").value=atual.raridade||"C";
+  $("f_tipo").value=atual.tipo||""; $("f_cor").value=atual.cor||"";
+  $("f_poder").value=atual.poder??""; $("f_resistencia").value=atual.resistencia??"";
+  $("f_lealdade").value=atual.lealdade??""; $("f_moldura").value=atual.moldura||"";
+  $("f_palavras").value=(atual.palavras_chave||[]).join(", ");
+  $("f_texto").value=atual.texto||""; $("f_flavor").value=atual.flavor||"";
+  const f=(atual.arte&&atual.arte.foco)||{x:.5,y:.38};
+  $("f_fx").value=f.x; $("f_fy").value=f.y;
+  $("f_bigbox").checked=!!atual.caixa_estendida;
+  desenharLista(); atualizarCorte(); recarregarPreview();
+}
+function recarregarPreview(){ if(atual) $("preview").src="/render/"+atual.id+".png?t="+Date.now() }
+let timer=null;
+function atualizarCorte(){
+  if(!atual) return;
+  $("vx").textContent=$("f_fx").value; $("vy").textContent=$("f_fy").value;
+  clearTimeout(timer);
+  timer=setTimeout(()=>{ $("corte").src=`/api/corte?id=${atual.id}&x=${$("f_fx").value}&y=${$("f_fy").value}&t=`+Date.now() },120);
+}
+function coletar(){
+  return {id:atual.id, nome:$("f_nome").value, custo:$("f_custo").value,
+    raridade:$("f_raridade").value, tipo:$("f_tipo").value, cor:$("f_cor").value,
+    poder:$("f_poder").value, resistencia:$("f_resistencia").value,
+    lealdade:$("f_lealdade").value, moldura:$("f_moldura").value,
+    palavras_chave:$("f_palavras").value.split(",").map(s=>s.trim()).filter(Boolean),
+    texto:$("f_texto").value, flavor:$("f_flavor").value||null,
+    caixa_estendida:$("f_bigbox").checked,
+    foco:{x:parseFloat($("f_fx").value), y:parseFloat($("f_fy").value)}};
+}
+async function salvar(){
+  const r=await api("/api/salvar",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(coletar())});
+  status(r.ok?"Salvo ✓ (backup feito)":"Erro: "+r.erro); return r.ok;
+}
+async function regenerar(){
+  status("Regenerando "+atual.id+"...");
+  const r=await api("/api/render/"+atual.id,{method:"POST",headers:{"Content-Type":"application/json"},body:"{}"});
+  status(r.ok?"Render ok ✓":"Render falhou: "+(r.saida||""));
+  recarregarPreview(); return r.ok;
+}
+async function atualizarDownloads(){
+  const d=await api("/api/downloads");
+  $("selDown").innerHTML=d.arquivos.map(a=>`<option value="${a.nome}">${a.nome} (${a.kb} KB)</option>`).join("")||"<option value=''>Downloads vazia</option>";
+}
+$("filtroCor").onchange=desenharLista; $("busca").oninput=desenharLista;
+$("f_fx").oninput=atualizarCorte; $("f_fy").oninput=atualizarCorte;
+$("btnSalvar").onclick=salvar;
+$("btnSalvarRender").onclick=async()=>{ if(await salvar()) await regenerar() };
+$("btnRender").onclick=regenerar;
+$("btnImportar").onclick=async()=>{
+  const arq=$("selDown").value; if(!arq) return;
+  const r=await api("/api/importar",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:atual.id,arquivo:arq,apagar:true})});
+  status(r.ok?"Arte importada ✓ "+r.destino:"Erro: "+r.erro);
+  if(r.ok){ atualizarDownloads(); atualizarCorte(); }
+};
+$("btnFolha").onclick=async()=>{
+  const ids=filtroIds.map(c=>c.id);
+  status("Regenerando "+ids.length+" cartas + folha...");
+  const r=await api("/api/render-lote",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ids})});
+  const f=await api("/api/folha",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ids,arquivo:$("selFolha").value})});
+  status(f.ok?("Folha ok ✓ "+f.arquivo+" ("+f.cartas+" cartas, "+f.tamanho+")"):"Erro na folha: "+f.erro);
+  recarregarPreview();
+};
+iniciar();
+</script></body></html>
+"""
+
+if __name__ == "__main__":
+    porta = 8765
+    if "--porta" in sys.argv:
+        porta = int(sys.argv[sys.argv.index("--porta") + 1])
+    print(f"Bancada do Set em http://localhost:{porta}  (repo: {BASE})")
+    ThreadingHTTPServer(("127.0.0.1", porta), Handler).serve_forever()
