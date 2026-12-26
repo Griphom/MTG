@@ -341,7 +341,7 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
         linhas_tx = quebrar(d, texto.split("\n"), f, largura_max, ds) if texto else []
         if estendida and None in linhas_tx:
             linhas_tx.remove(None)  # compact top: no gap between the first two text paragraphs
-        linhas_fl = quebrar(d, [flavor], f_fl, largura_max, ds) if flavor else []
+        linhas_fl = quebrar(d, flavor.split(chr(10)), f_fl, largura_max, ds) if flavor else []
         def altura(linhas, a):
             return sum(a if l is not None else 12 for l in linhas)
         total = altura(linhas_kw, alt) + altura(linhas_tx, alt) + altura(linhas_fl, alt - 2)
