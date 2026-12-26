@@ -290,15 +290,19 @@ def desenha_linhas(card, d, linhas, f, x0, y, largura_espaco, alt_linha, ds):
         if item is None:
             y += 0; continue
         x = x0
+        anterior = None
         for tipo, val, w in item:
             if tipo == "sym":
+                if x > x0:
+                    x += largura_espaco
                 card.alpha_composite(disco(val, ds), (int(x), int(y + (alt_linha - ds) / 2 - 3)))
                 x += ds
             else:
-                if x > x0:
+                if x > x0 and not (anterior == "sym" and val.strip(".,;:!?") == "" and val):
                     x += largura_espaco
                 d.text((x, y), val, font=f, fill=(250, 248, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 120))
                 x += w
+            anterior = tipo
         y += alt_linha
     return y
 
