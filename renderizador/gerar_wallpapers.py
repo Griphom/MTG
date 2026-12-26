@@ -5,6 +5,7 @@ import sys
 from PIL import Image, ImageDraw, ImageFont
 
 ARTE, SAIDA = sys.argv[1], sys.argv[2]
+SLUG = sys.argv[3] if len(sys.argv) > 3 else "alaric"
 import os
 os.makedirs(SAIDA, exist_ok=True)
 art = Image.open(ARTE).convert("RGB")
@@ -40,11 +41,11 @@ def marca(im, titulo_f, sub_f):
 
 FONTE = os.path.join(os.path.dirname(__file__), "..", "assets", "fontes", "Almendra-Bold.ttf")
 desk = crop_ratio(1920, 1080, foco_y=0.16)
-desk.save(f"{SAIDA}/wallpaper-alaric-desktop.jpg", quality=92)
+desk.save(f"{SAIDA}/wallpaper-{SLUG}-desktop.jpg", quality=92)
 cel = crop_ratio(1080, 1920, foco_y=0.30)
-cel.save(f"{SAIDA}/wallpaper-alaric-celular.jpg", quality=92)
+cel.save(f"{SAIDA}/wallpaper-{SLUG}-celular.jpg", quality=92)
 fd = ImageFont.truetype(FONTE, 64); fs = ImageFont.truetype("/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf", 30)
-marca(desk, fd, fs).save(f"{SAIDA}/wallpaper-alaric-desktop-marca.jpg", quality=92)
+marca(desk, fd, fs).save(f"{SAIDA}/wallpaper-{SLUG}-desktop-marca.jpg", quality=92)
 fm = ImageFont.truetype(FONTE, 54); fsm = ImageFont.truetype("/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf", 26)
-marca(cel, fm, fsm).save(f"{SAIDA}/wallpaper-alaric-celular-marca.jpg", quality=92)
+marca(cel, fm, fsm).save(f"{SAIDA}/wallpaper-{SLUG}-celular-marca.jpg", quality=92)
 print("wallpapers ok")
