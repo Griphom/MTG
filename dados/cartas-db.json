@@ -3345,8 +3345,8 @@
       "flavor": "Todos servirão. Em vida, ou na morte…",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-B-001.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -3438,8 +3438,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-B-004.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -3628,8 +3628,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-B-010.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -3880,8 +3880,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-B-018.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -3915,8 +3915,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-B-019.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -4287,8 +4287,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-B-031.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -4411,8 +4411,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-B-035.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
