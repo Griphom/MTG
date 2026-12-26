@@ -466,6 +466,106 @@ def faixa_rodape(card):
     band = band.resize((CARD_W, CARD_H), Image.LANCZOS)
     card.alpha_composite(band)
 
+def parse_capitulos(texto):
+    # Quebra o texto de Saga em capitulos: "I - ... II - ..." -> [(numeral, texto), ...].
+    texto = (texto or "").strip()
+    padrao = re.compile(r"\b([IVXLCDM]+)\s*-\s*")
+    partes = padrao.split(texto)
+    caps = []
+    for i in range(1, len(partes) - 1, 2):
+        num = partes[i].strip()
+        txt = partes[i + 1].strip()
+        if num and txt:
+            caps.append((num, txt))
+    return caps
+
+
+def caixa_saga(card, carta, ids):
+    # Coluna de capítulos da moldura de Saga (esquerda, ~45% da largura).
+    # A arte (fundo da carta) fica em destaque na metade direita; a coluna
+    # é o mesmo véu translúcido da caixa de texto. No topo, o lembrete de
+    # Saga gerado a partir do número de capítulos; abaixo, cada capítulo
+    # com o numeral num losango à esquerda e divisórias entre as seções.
+    caps = parse_capitulos(carta.get("texto") or "")
+    if not caps:
+        return
+    x0, x1, y0, y1 = 14, 348, 106, 880
+    ultimo = caps[-1][0]
+    lembrete = (f"(Conforme esta Saga entra e após sua etapa de compra, "
+                f"adicione um marcador de conhecimento. Sacrifique após o {ultimo}.)")
+    # véu translúcido no padrão da caixa de texto (degradê horizontal, 45%)
+    veil = Image.new("RGBA", (x1 - x0, y1 - y0), (0, 0, 0, 0))
+    px = veil.load()
+    c_ini, c_fim, _ = tinta(ids)
+    for xx in range(x1 - x0):
+        t = xx / max(1, (x1 - x0) - 1)
+        cor = tuple(int(c_ini[k] + (c_fim[k] - c_ini[k]) * t) for k in range(3))
+        for yy in range(y1 - y0):
+            px[xx, yy] = cor + (int(132 + 16 * (yy / max(1, (y1 - y0) - 1))),)
+    m = Image.new("L", veil.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, veil.size[0] - 1, veil.size[1] - 1], radius=14, fill=255)
+    from PIL import ImageChops
+    veil.putalpha(ImageChops.multiply(veil.split()[3], m))
+    card.alpha_composite(veil, (x0, y0))
+    d = ImageDraw.Draw(card)
+    d.rounded_rectangle([x0, y0, x1, y1], radius=14, outline=mistura(ids, 0.9) + (255,), width=2)
+    pad = 18
+    larg_txt = x1 - x0 - 2 * pad
+    larg_cap = larg_txt - 56
+    # auto-fit: maior fonte que caiba na coluna, piso de legibilidade 16
+    coube = False
+    for t in range(30, 15, -1):
+        f = ImageFont.truetype(SANS, t)
+        t_it = max(16, t - 6)
+        f_it = ImageFont.truetype(SANS_ITALIC, t_it)
+        ds = int(t * 0.92)
+        alt = t + 9
+        alt_it = t_it + 8
+        linhas_lem = quebrar(d, [lembrete], f_it, larg_txt, ds)
+        h_lem = sum((alt_it if l is not None else 10) for l in linhas_lem)
+        linhas_caps = []
+        total = 14 + h_lem + 22
+        for j, (_, txt) in enumerate(caps):
+            linhas = quebrar(d, [txt], f, larg_cap, ds)
+            linhas_caps.append(linhas)
+            total += sum((alt if l is not None else 10) for l in linhas)
+            if j < len(caps) - 1:
+                total += 22
+        total += 14
+        if total <= (y1 - y0) - 12:
+            coube = True
+            break
+    if not coube:
+        cid = carta.get("id")
+        REVISAR_TEXTO.append(cid)
+        print(f"REVISAR_TEXTO {cid} (fonte da Saga no piso de 16)")
+    # sobra vertical: distribuída nos intervalos entre as seções
+    n_gap = len(caps)
+    sobra = max(0, (y1 - y0) - 12 - total)
+    extra = sobra // n_gap if n_gap else 0
+    # desenha: lembrete, divisória, capítulos com marcador e divisórias
+    y = y0 + 14
+    y = desenha_linhas(card, d, linhas_lem, f_it, x0 + pad, y, d.textlength(" ", font=f_it), alt_it, ds)
+    y += 10
+    d.line([(x0 + pad, y), (x1 - pad, y)], fill=mistura(ids, 0.9) + (255,), width=2)
+    y += 10 + extra
+    clara = cor_clara(ids)[0]
+    for idx, (num, txt) in enumerate(caps):
+        linhas = linhas_caps[idx]
+        # marcador: losango com o numeral, à esquerda da seção
+        cxm, cym = x0 + pad + 24, y + alt // 2
+        r = 24
+        d.polygon([(cxm, cym - r), (cxm + r, cym), (cxm, cym + r), (cxm - r, cym)],
+                  fill=clara + (255,), outline=mistura(ids, 0.95) + (255,))
+        f_num = ImageFont.truetype(SANS_BOLD, 17)
+        d.text((cxm, cym), num, font=f_num, anchor="mm", fill=(25, 23, 20, 255))
+        y = desenha_linhas(card, d, linhas, f, x0 + pad + 56, y, d.textlength(" ", font=f), alt, ds)
+        if idx < len(caps) - 1:
+            y += 10
+            d.line([(x0 + pad, y), (x1 - pad, y)], fill=mistura(ids, 0.9) + (255,), width=2)
+            y += 10 + extra
+
+
 def render(carta, arte_path, saida, foco_y=None):
     ids = identidade(carta)
     card = Image.new("RGBA", (CARD_W, CARD_H), (0, 0, 0, 255))
@@ -479,7 +579,8 @@ def render(carta, arte_path, saida, foco_y=None):
     cx = max(0, min(art.size[0]-iw, cx)); cy = max(0, min(art.size[1]-ih, cy))
     card.paste(art.crop((cx, cy, cx+iw, cy+ih)), (0, 0))
     tipo_raw = carta.get("tipo") or ""
-    lendaria = "Lendár" in tipo_raw
+    eh_saga = "Saga" in tipo_raw and bool(parse_capitulos(carta.get("texto") or ""))
+    lendaria = "Lendár" in tipo_raw and not eh_saga
     if lendaria:
         desenha_ornamento(card, ids)
     # barra de nome (mais larga que a caixa) + custo — barras sempre 5% menos
@@ -506,20 +607,29 @@ def render(carta, arte_path, saida, foco_y=None):
     eh_pw = (carta.get("tipo") or "").startswith("Planeswalker")
     caixa_estendida = bool(carta.get("caixa_estendida"))  # reusable mode: tall text box, like the planeswalker's
     caixa_alta = eh_pw or caixa_estendida
-    barra(card, 470 if caixa_alta else 636, 534 if caixa_alta else 700, ids, alpha=153)
+    # Saga: linha de tipo na base (a coluna de capítulos e a arte vão até ela)
+    if eh_saga:
+        y_tb0, y_tb1, y_tt, y_sol = 890, 934, 912, 890
+    else:
+        y_tb0, y_tb1 = (470, 534) if caixa_alta else (636, 700)
+        y_tt = 502 if caixa_alta else 668
+        y_sol = 481 if caixa_alta else 647
+    barra(card, y_tb0, y_tb1, ids, alpha=153)
     d = ImageDraw.Draw(card)
     f_tipo = ImageFont.truetype(SANS_BOLD, 31)
     tipo_txt = (f"Criatura — {tipo_raw}" if carta.get("poder") is not None and "Criatura" not in tipo_raw else tipo_raw)
-    d.text((36, 502 if caixa_alta else 668), tipo_txt, font=f_tipo, anchor="lm",
+    d.text((36, y_tt), tipo_txt, font=f_tipo, anchor="lm",
            fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 170))
     rar = (carta.get("raridade") or "C").upper()
     sol = sol_prismatico(44) if rar == "E" else silhouette(VETOR / "W.png", RARIDADE_COR.get(rar, (25, 25, 25)))
     ss = 44; sol = sol.resize((ss, int(ss * sol.size[1] / sol.size[0])), Image.LANCZOS)
     sombra = silhouette(VETOR / "W.png", (0, 0, 0)); sombra = sombra.resize(sol.size, Image.LANCZOS)
-    card.alpha_composite(sombra, (CARD_W - 36 - sol.size[0] + 2, (481 if caixa_alta else 647) + 2))
-    card.alpha_composite(sol, (CARD_W - 36 - sol.size[0], 481 if caixa_alta else 647))
-    # caixa de texto (mais estreita que as barras)
-    if (carta.get("tipo") or "").startswith("Planeswalker"):
+    card.alpha_composite(sombra, (CARD_W - 36 - sol.size[0] + 2, y_sol + 2))
+    card.alpha_composite(sol, (CARD_W - 36 - sol.size[0], y_sol))
+    # caixa de texto (mais estreita que as barras) — Saga usa a coluna de capítulos
+    if eh_saga:
+        caixa_saga(card, carta, ids)
+    elif (carta.get("tipo") or "").startswith("Planeswalker"):
         caixa_planeswalker(card, carta, 26, 542, CARD_W - 26, 940, ids)
     elif caixa_estendida:
         caixa_texto(card, carta, 26, 542, CARD_W - 26, 940, ids, estendida=True)
