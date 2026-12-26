@@ -1271,7 +1271,7 @@
         "arquivo": "assets/artes/AU-W-041.jpg",
         "status": "baixada",
         "foco": {
-          "x": 0.25,
+          "x": 0.75,
           "y": 0.35
         }
       },
@@ -1302,7 +1302,7 @@
         "arquivo": "assets/artes/AU-W-042.jpg",
         "status": "baixada",
         "foco": {
-          "x": 0.75,
+          "x": 0.25,
           "y": 0.35
         }
       },
