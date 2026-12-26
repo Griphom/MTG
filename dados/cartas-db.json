@@ -7100,7 +7100,7 @@
       "custo": "{5}{B}",
       "tipo": "Criatura Lendária - Heladrin",
       "palavras_chave": "Defensor, Salvaguarda 3",
-      "texto": "{B}, Vire uma criatura que você controla: Veja a mão do jogador alvo e escolha um card. Aquele jogador descarta aquele card ou você compra dois cards.\n{B}, Sacrifique uma criatura: O jogador alvo perde 2 pontos de vida e você cria uma ficha de Tesouro.\n{B}, Descarte um card: Cause X pontos de dano a qualquer alvo, onde X é a resistência de Aegnor, o regente.\n{B} {B} {B}, Vire uma criatura que você controla, Exile uma criatura de seu cemitério, Descarte um card: O jogador alvo tritura X cards, onde X é o número de terrenos em jogo.",
+      "texto": "{B}, Vire uma criatura que você controla: Veja a mão do jogador alvo e escolha um card. Aquele jogador descarta aquele card ou você compra dois cards.\n\n{B}, Sacrifique uma criatura: O jogador alvo perde 2 pontos de vida e você cria uma ficha de Tesouro.\n\n{B}, Descarte um card: Cause X pontos de dano a qualquer alvo, onde X é a resistência de Aegnor, o regente.\n\n{B} {B} {B}, Vire uma criatura que você controla, Exile uma criatura de seu cemitério, Descarte um card: O jogador alvo tritura X cards, onde X é o número de terrenos em jogo.",
       "poder": "0",
       "resistencia": "6",
       "lealdade": null,
@@ -7353,7 +7353,7 @@
       "poder": 3,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": "Os grifos da capital não descansaram. Apenas trocaram de cavaleiro.",
+      "flavor": "Os grifos da capital não descansaram.\nApenas trocaram de cavaleiro.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-052.jpg",
