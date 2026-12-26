@@ -585,13 +585,13 @@ def render(carta, arte_path, saida, foco_y=None):
     tipo_raw = carta.get("tipo") or ""
     eh_saga = "Saga" in tipo_raw and bool(parse_capitulos(carta.get("texto") or ""))
     lendaria = "Lendár" in tipo_raw and not eh_saga
-    if lendaria:
-        desenha_ornamento(card, ids)
+    # 26/12/2026 (Michel): SEM placa ornamentada nas lendárias — todas as cartas
+    # usam a mesma barra de nome limpa do frame borderless. A função
+    # desenha_ornamento fica no arquivo, desligada, pra se um dia quiserem voltar.
     # barra de nome (mais larga que a caixa) + custo — barras sempre 5% menos
     # transparentes que a caixa (caixa 45% -> barras 40%, alpha 153).
     # Lendária: NÃO há barra — a placa do ornamento a substitui (nome/custo vão sobre ela).
-    if not lendaria:
-        barra(card, 30, 96, ids, alpha=153, lendaria=lendaria)
+    barra(card, 30, 96, ids, alpha=153)
     d = ImageDraw.Draw(card)
     custo = re.findall(r"\{([^}]*)\}", carta.get("custo") or "")
     ds = 42
@@ -603,7 +603,7 @@ def render(carta, arte_path, saida, foco_y=None):
     f_nome = ImageFont.truetype(FONTE_NOME, tam)
     while d.textlength(carta["nome"], font=f_nome) > (x_custo - 60) and tam > 28:
         tam -= 2; f_nome = ImageFont.truetype(FONTE_NOME, tam)
-    x_nome = 56 if lendaria else 36   # lendária: foge do losango do ornamento
+    x_nome = 36
     # anchor "lm": centro vertical real da fonte no meio da barra (63)
     d.text((x_nome, 63), carta["nome"], font=f_nome, anchor="lm",
            fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 190))
