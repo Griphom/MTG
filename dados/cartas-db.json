@@ -3407,8 +3407,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-B-003.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -4566,8 +4566,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-B-040.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -7013,8 +7013,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente"
+        "arquivo": "assets/artes/AU-B-041.jpg",
+        "status": "baixada"
       },
       "foco": {
         "x": 0.5,
@@ -7044,8 +7044,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente"
+        "arquivo": "assets/artes/AU-B-042.jpg",
+        "status": "baixada"
       },
       "foco": {
         "x": 0.5,
@@ -7075,8 +7075,8 @@
       "flavor": "Aquela Ruiva não vai usurpar o trono assim tão fácil. Não sob a minha vigilância. — Torsten",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente"
+        "arquivo": "assets/artes/AU-B-043.jpg",
+        "status": "baixada"
       },
       "foco": {
         "x": 0.5,
@@ -7106,8 +7106,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente"
+        "arquivo": "assets/artes/AU-B-044.jpg",
+        "status": "baixada"
       },
       "foco": {
         "x": 0.5,
@@ -7137,8 +7137,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente"
+        "arquivo": "assets/artes/AU-B-045.jpg",
+        "status": "baixada"
       },
       "foco": {
         "x": 0.5,
@@ -7168,8 +7168,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente"
+        "arquivo": "assets/artes/AU-B-046.jpg",
+        "status": "baixada"
       },
       "foco": {
         "x": 0.5,
@@ -7199,8 +7199,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente"
+        "arquivo": "assets/artes/AU-B-047.jpg",
+        "status": "baixada"
       },
       "foco": {
         "x": 0.5,
@@ -7230,8 +7230,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente"
+        "arquivo": "assets/artes/AU-B-048.jpg",
+        "status": "baixada"
       },
       "foco": {
         "x": 0.5,
@@ -7261,8 +7261,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente"
+        "arquivo": "assets/artes/AU-B-049.jpg",
+        "status": "baixada"
       },
       "foco": {
         "x": 0.5,
@@ -7292,8 +7292,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente"
+        "arquivo": "assets/artes/AU-B-050.jpg",
+        "status": "baixada"
       },
       "foco": {
         "x": 0.5,
