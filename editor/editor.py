@@ -59,12 +59,33 @@ def caminho_arte(carta):
     arq = (carta.get("arte") or {}).get("arquivo")
     return (BASE / arq) if arq else None
 
+_placeholder = None
+
+def placeholder():
+    global _placeholder
+    if _placeholder is None:
+        from PIL import ImageDraw, ImageFont
+        im = Image.new("RGB", (CARD_W, CARD_H), (22, 22, 20))
+        d = ImageDraw.Draw(im)
+        try:
+            f = ImageFont.truetype("/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf", 54)
+        except Exception:
+            f = ImageFont.load_default()
+        t = "SEM ARTE"
+        w = d.textlength(t, font=f)
+        d.text(((CARD_W - w) / 2, CARD_H / 2 - 30), t, font=f, fill=(150, 150, 145))
+        _placeholder = im
+    return _placeholder
+
 def corte_preview(carta, fx, fy):
     """Replica a matemática de corte do render_carta.py (sem desenhar a carta)."""
-    chave = (carta["id"], fx, fy, caminho_arte(carta).stat().st_mtime)
+    caminho = caminho_arte(carta)
+    if caminho is None or not caminho.exists():
+        return placeholder()
+    chave = (carta["id"], fx, fy, caminho.stat().st_mtime)
     if chave in _cache_crop:
         return _cache_crop[chave]
-    art = Image.open(caminho_arte(carta)).convert("RGB")
+    art = Image.open(caminho).convert("RGB")
     esc = max(CARD_W / art.size[0], CARD_H / art.size[1])
     art = art.resize((int(art.size[0] * esc + 0.5), int(art.size[1] * esc + 0.5)), Image.LANCZOS)
     cx = int(art.size[0] * fx - CARD_W / 2); cy = int(art.size[1] * fy - CARD_H / 2)
@@ -146,7 +167,8 @@ class Handler(BaseHTTPRequestHandler):
                 self.wfile.write(corpo)
             elif u.path == "/api/cartas":
                 db = carregar_db()
-                leves = [{k: c.get(k) for k in ("id", "nome", "cor", "raridade", "tipo")}
+                leves = [{**{k: c.get(k) for k in ("id", "nome", "cor", "raridade", "tipo")},
+                          "arte": (c.get("arte") or {}).get("status")}
                          for c in db["cartas"]]
                 self._json({"cartas": leves, "total": len(leves)})
             elif u.path.startswith("/api/carta/"):
@@ -356,7 +378,7 @@ function desenharLista(){
     (c.nome.toLowerCase().includes(q)||c.id.toLowerCase().includes(q)));
   $("contagem").textContent=filtroIds.length+" cartas";
   $("lista").innerHTML=filtroIds.map(c=>
-    `<button data-id="${c.id}" class="${atual&&atual.id===c.id?"sel":""}">${c.id.replace("AU-","")} · ${c.nome}<br><span class="meta">${c.tipo||""} · ${c.raridade||""}</span></button>`).join("");
+    `<button data-id="${c.id}" class="${atual&&atual.id===c.id?"sel":""}">${c.id.replace("AU-","")} · ${c.nome}<br><span class="meta">${c.tipo||""} · ${c.raridade||""}${c.arte!=="baixada"?" · sem arte":""}</span></button>`).join("");
   document.querySelectorAll("#lista button").forEach(b=>b.onclick=()=>abrir(b.dataset.id));
 }
 async function abrir(id){
