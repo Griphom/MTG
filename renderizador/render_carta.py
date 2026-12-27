@@ -572,6 +572,75 @@ def caixa_saga(card, carta, ids):
             y += 10 + extra
 
 
+TIPOS_BASICOS = {"Planície": "W", "Ilha": "U", "Pântano": "B", "Montanha": "R", "Floresta": "G"}
+
+
+def letras_basicas(carta):
+    # letras de mana dos tipos basicos presentes na linha de tipo, na ordem
+    tipo = carta.get("tipo") or ""
+    return [letra for nome, letra in sorted(TIPOS_BASICOS.items(),
+            key=lambda kv: tipo.find(kv[0])) if nome in tipo]
+
+
+def render_terreno(carta, arte_path, saida):
+    # Terreno sem texto (basicos e duais): frame proprio — nome em cima,
+    # barra de tipo embaixo como nas Sagas, arte cheia e o(s) simbolo(s)
+    # fantasma de mana dos tipos basicos sobre a arte (sacada do Michel,
+    # 27/12: um no meio pros simples, dois lado a lado nas duais).
+    ids = identidade(carta)
+    card = Image.new("RGBA", (CARD_W, CARD_H), (0, 0, 0, 255))
+    art = Image.open(arte_path).convert("RGB")
+    esc = max(CARD_W / art.size[0], CARD_H / art.size[1])
+    art = art.resize((int(art.size[0]*esc + 0.5), int(art.size[1]*esc + 0.5)), Image.LANCZOS)
+    fx = (carta.get("arte", {}).get("foco") or {}).get("x", 0.5)
+    fy = (carta.get("arte", {}).get("foco") or {}).get("y", 0.5)
+    cx = int(art.size[0] * fx - CARD_W/2); cy = int(art.size[1] * fy - CARD_H/2)
+    cx = max(0, min(art.size[0]-CARD_W, cx)); cy = max(0, min(art.size[1]-CARD_H, cy))
+    card.paste(art.crop((cx, cy, cx+CARD_W, cy+CARD_H)), (0, 0))
+    # simbolos fantasma sobre a arte
+    letras = letras_basicas(carta)
+    if len(letras) == 1:
+        pos = [(375, 500, 430)]
+    else:
+        pos = [(252, 500, 320), (498, 500, 320)][:len(letras)]
+    for letra, (gx, gy, tam_g) in zip(letras, pos):
+        halo = silhouette(VETOR / f"{letra}.png", (255, 250, 230), 55)
+        halo = halo.resize((tam_g + 14, int((tam_g + 14) * halo.size[1] / halo.size[0])), Image.LANCZOS)
+        card.alpha_composite(halo, (gx - halo.size[0]//2, gy - halo.size[1]//2 + 4))
+        glifo = silhouette(VETOR / f"{letra}.png", (12, 10, 8), 118)
+        glifo = glifo.resize((tam_g, int(tam_g * glifo.size[1] / glifo.size[0])), Image.LANCZOS)
+        card.alpha_composite(glifo, (gx - glifo.size[0]//2, gy - glifo.size[1]//2))
+    # barra de nome (sem custo: terreno nao se conjura)
+    barra(card, 20, 84, ids)
+    d = ImageDraw.Draw(card)
+    tam = 40
+    f_nome = ImageFont.truetype(FONTE_NOME, tam)
+    while d.textlength(carta["nome"], font=f_nome) > 640 and tam > 24:
+        tam -= 2; f_nome = ImageFont.truetype(FONTE_NOME, tam)
+    d.text((36, 52), carta["nome"], font=f_nome, anchor="lm",
+           fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 190))
+    # barra de tipo embaixo, como nas Sagas, com o sol da raridade
+    barra(card, 946, 990, ids)
+    d = ImageDraw.Draw(card)
+    f_tipo = ImageFont.truetype(SANS_BOLD, 28)
+    d.text((36, 968), carta.get("tipo") or "", font=f_tipo, anchor="lm",
+           fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 170))
+    rar = (carta.get("raridade") or "C").upper()
+    sol = sol_prismatico(44) if rar == "E" else silhouette(VETOR / "W.png", RARIDADE_COR.get(rar, (25, 25, 25)))
+    ss = 36; sol = sol.resize((ss, int(ss * sol.size[1] / sol.size[0])), Image.LANCZOS)
+    sombra = silhouette(VETOR / "W.png", (0, 0, 0)); sombra = sombra.resize(sol.size, Image.LANCZOS)
+    card.alpha_composite(sombra, (CARD_W - 36 - sol.size[0] + 2, 948))
+    card.alpha_composite(sol, (CARD_W - 36 - sol.size[0], 946))
+    faixa_rodape(card, ids, 0.36)
+    mask = Image.new("L", (CARD_W, CARD_H), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, CARD_W-1, CARD_H-1], radius=36, fill=255)
+    final = Image.new("RGBA", (CARD_W, CARD_H), (0, 0, 0, 0))
+    final.paste(card, (0, 0), mask)
+    saida.parent.mkdir(parents=True, exist_ok=True)
+    final.save(saida)
+    print("ok", saida)
+
+
 def render_batalha(carta, arte_path, saida):
     # Batalha (Cerco): canvas horizontal 1050x750, na linguagem do frame v2.
     # Nome no topo, tipo e caixa a esquerda, escudo de defesa no canto
@@ -800,5 +869,7 @@ if __name__ == "__main__":
     saida = Path(opt.get("saida", BASE / "cartas-geradas")) / f"{cid}.png"
     if (carta.get("tipo") or "").startswith("Batalha"):
         render_batalha(carta, arte, saida)
+    elif (carta.get("tipo") or "").startswith("Terreno") and not (carta.get("texto") or "").strip() and letras_basicas(carta):
+        render_terreno(carta, arte, saida)
     else:
         render(carta, arte, saida, float(opt["foco-y"]) if "foco-y" in opt else None)
