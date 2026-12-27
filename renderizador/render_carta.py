@@ -623,7 +623,7 @@ def render_batalha(carta, arte_path, saida):
     d.text((40, 56), carta["nome"], font=f_nome, anchor="lm",
            fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 190))
     # barra de tipo + sol da raridade
-    faixa(24, 452, 880, 508)
+    faixa(24, 452, 1026, 508)
     d = ImageDraw.Draw(card)
     f_tipo = ImageFont.truetype(SANS_BOLD, 30)
     d.text((40, 480), carta.get("tipo") or "", font=f_tipo, anchor="lm",
@@ -632,12 +632,13 @@ def render_batalha(carta, arte_path, saida):
     sol = sol_prismatico(44) if rar == "E" else silhouette(VETOR / "W.png", RARIDADE_COR.get(rar, (25, 25, 25)))
     ss = 40; sol = sol.resize((ss, int(ss * sol.size[1] / sol.size[0])), Image.LANCZOS)
     sombra = silhouette(VETOR / "W.png", (0, 0, 0)); sombra = sombra.resize(sol.size, Image.LANCZOS)
-    card.alpha_composite(sombra, (880 - 16 - sol.size[0] + 2, 462))
-    card.alpha_composite(sol, (880 - 16 - sol.size[0], 460))
-    # caixa de texto: a mesma do frame v2 (auto-fit, piso 19, bloco centrado);
-    # larga (ate 880) porque o lembrete do Cerco e longo — o escudo de defesa
-    # comeca em x=916, sem sobreposicao
-    caixa_texto(card, carta, 24, 520, 880, 700, ids)
+    card.alpha_composite(sombra, (1026 - 16 - sol.size[0] + 2, 462))
+    card.alpha_composite(sol, (1026 - 16 - sol.size[0], 460))
+    # caixa de texto: a mesma do frame v2 (auto-fit, piso 19, bloco centrado),
+    # em largura total — o escudo de defesa entra DEPOIS, pendurado sobre a
+    # quina inferior direita da caixa, como na Invasion of Alara (pedido do
+    # Michel em 27/12: "a caixa pode avancar ate acima do marcador de hits")
+    caixa_texto(card, carta, 24, 520, 1026, 700, ids)
     # escudo de defesa no canto inferior direito
     defesa = str(carta.get("defesa")) if carta.get("defesa") is not None else "?"
     desenha_escudo(d, W - 24 - 110, 622, 110, 76, mistura(ids, 0.9), cor_clara(ids, 1.2)[0], 3)
