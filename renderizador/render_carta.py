@@ -572,6 +572,95 @@ def caixa_saga(card, carta, ids):
             y += 10 + extra
 
 
+def render_batalha(carta, arte_path, saida):
+    # Batalha (Cerco): canvas horizontal 1050x750, na linguagem do frame v2.
+    # Nome no topo, tipo e caixa a esquerda, escudo de defesa no canto
+    # inferior direito. A carta entra em jogo virada 90 graus.
+    W, H = 1050, 750
+    ids = identidade(carta)
+    card = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+    art = Image.open(arte_path).convert("RGB")
+    esc = max(W / art.size[0], H / art.size[1])
+    art = art.resize((int(art.size[0]*esc + 0.5), int(art.size[1]*esc + 0.5)), Image.LANCZOS)
+    fx = (carta.get("arte", {}).get("foco") or {}).get("x", 0.5)
+    fy = (carta.get("arte", {}).get("foco") or {}).get("y", 0.5)
+    cx = int(art.size[0] * fx - W/2); cy = int(art.size[1] * fy - H/2)
+    cx = max(0, min(art.size[0]-W, cx)); cy = max(0, min(art.size[1]-H, cy))
+    card.paste(art.crop((cx, cy, cx+W, cy+H)), (0, 0))
+    # faixa preta do rodape (creditos), como no frame vertical
+    card.alpha_composite(Image.new("RGBA", (W, 44), (5, 5, 5, 225)), (0, 706))
+    c_ini, c_fim, _ = tinta(ids)
+
+    def faixa(x0, y0, x1, y1, alpha=153):
+        lay = Image.new("RGBA", (x1-x0, y1-y0), (0, 0, 0, 0))
+        px = lay.load()
+        for xx in range(x1-x0):
+            t = xx / max(1, (x1-x0)-1)
+            cor = tuple(int(c_ini[k] + (c_fim[k] - c_ini[k]) * t) for k in range(3))
+            for yy in range(y1-y0):
+                px[xx, yy] = cor + (alpha,)
+        m = Image.new("L", lay.size, 0)
+        ImageDraw.Draw(m).rounded_rectangle([0, 0, lay.size[0]-1, lay.size[1]-1], radius=14, fill=255)
+        from PIL import ImageChops
+        lay.putalpha(ImageChops.multiply(lay.split()[3], m))
+        card.alpha_composite(lay, (x0, y0))
+        dd = ImageDraw.Draw(card)
+        dd.rounded_rectangle([x0, y0, x1, y1], radius=14, outline=mistura(ids, 0.9) + (255,), width=2)
+
+    d = ImageDraw.Draw(card)
+    # barra de nome + custo
+    faixa(24, 24, W-24, 88)
+    custo = re.findall(r"\{([^}]*)\}", carta.get("custo") or "")
+    ds = 42
+    x_custo = (W - 24 - 16 - len(custo)*ds - (len(custo)-1)*5) if custo else W - 40
+    xc = x_custo
+    for s in custo:
+        card.alpha_composite(disco(s, ds), (int(xc), 35)); xc += ds + 5
+    tam = 44
+    f_nome = ImageFont.truetype(FONTE_NOME, tam)
+    while d.textlength(carta["nome"], font=f_nome) > (x_custo - 60) and tam > 26:
+        tam -= 2; f_nome = ImageFont.truetype(FONTE_NOME, tam)
+    d.text((40, 56), carta["nome"], font=f_nome, anchor="lm",
+           fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 190))
+    # barra de tipo + sol da raridade
+    faixa(24, 452, 700, 508)
+    d = ImageDraw.Draw(card)
+    f_tipo = ImageFont.truetype(SANS_BOLD, 30)
+    d.text((40, 480), carta.get("tipo") or "", font=f_tipo, anchor="lm",
+           fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 170))
+    rar = (carta.get("raridade") or "C").upper()
+    sol = sol_prismatico(44) if rar == "E" else silhouette(VETOR / "W.png", RARIDADE_COR.get(rar, (25, 25, 25)))
+    ss = 40; sol = sol.resize((ss, int(ss * sol.size[1] / sol.size[0])), Image.LANCZOS)
+    sombra = silhouette(VETOR / "W.png", (0, 0, 0)); sombra = sombra.resize(sol.size, Image.LANCZOS)
+    card.alpha_composite(sombra, (700 - 16 - sol.size[0] + 2, 462))
+    card.alpha_composite(sol, (700 - 16 - sol.size[0], 460))
+    # caixa de texto: a mesma do frame v2 (auto-fit, piso 19, bloco centrado)
+    caixa_texto(card, carta, 24, 520, 700, 700, ids)
+    # escudo de defesa no canto inferior direito
+    defesa = str(carta.get("defesa")) if carta.get("defesa") is not None else "?"
+    desenha_escudo(d, W - 24 - 110, 622, 110, 76, mistura(ids, 0.9), cor_clara(ids, 1.2)[0], 3)
+    f_def = ImageFont.truetype(SANS_BOLD, 48)
+    bb = d.textbbox((0, 0), defesa, font=f_def)
+    d.text((W - 24 - 110 + (110 - (bb[2]-bb[0]))/2 - bb[0], 622 + (66 - (bb[3]-bb[1]))/2 - bb[1]),
+           defesa, font=f_def, fill=(245, 242, 235, 255))
+    # creditos no rodape
+    d = ImageDraw.Draw(card)
+    f_rod = ImageFont.truetype(SANS, 22)
+    artista = carta.get("artista") or "Falco"
+    d.text((28, 716), f"Artista: {artista}", font=f_rod, fill=(235, 232, 222, 235))
+    marca = f"{carta['id']} • Aura e Umbra • PT"
+    tw = d.textlength(marca, font=f_rod)
+    d.text((W - 24 - 110 - 18 - tw, 716), marca, font=f_rod, fill=(235, 232, 222, 200))
+    # cantos arredondados finais
+    mask = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, W-1, H-1], radius=36, fill=255)
+    final = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    final.paste(card, (0, 0), mask)
+    saida.parent.mkdir(parents=True, exist_ok=True)
+    final.save(saida)
+    print("ok", saida)
+
+
 def render(carta, arte_path, saida, foco_y=None):
     ids = identidade(carta)
     card = Image.new("RGBA", (CARD_W, CARD_H), (0, 0, 0, 255))
@@ -706,4 +795,7 @@ if __name__ == "__main__":
             im.save(ph, quality=92)
         arte = ph
     saida = Path(opt.get("saida", BASE / "cartas-geradas")) / f"{cid}.png"
-    render(carta, arte, saida, float(opt["foco-y"]) if "foco-y" in opt else None)
+    if (carta.get("tipo") or "").startswith("Batalha"):
+        render_batalha(carta, arte, saida)
+    else:
+        render(carta, arte, saida, float(opt["foco-y"]) if "foco-y" in opt else None)
