@@ -8348,6 +8348,180 @@
       },
       "fontes": [],
       "caixa_estendida": false
+    },
+    {
+      "id": "AU-BT-001",
+      "nome": "A Cidadela do Caos",
+      "aba_origem": "Batalhas",
+      "raridade": "M",
+      "cor": "WR",
+      "cmc": 4,
+      "custo": "{2}{W}{R}",
+      "tipo": "Batalha - Cerco",
+      "defesa": 5,
+      "palavras_chave": null,
+      "texto": "(Quando um Cerco entrar, escolha um oponente para protegê-lo. Você e outros jogadores podem atacá-lo. Quando ele for derrotado, exile-o e conjure-o transformado.)\nQuando A Cidadela do Caos entrar, crie duas fichas de criatura Soldado branca e vermelha 1/1 com ímpeto. As criaturas que você controla recebem +1/+0 até o final do turno.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "dupla_face": true,
+      "par": "AU-BT-004"
+    },
+    {
+      "id": "AU-BT-004",
+      "nome": "Os Guardiões da Luz",
+      "aba_origem": "Batalhas",
+      "raridade": "M",
+      "cor": "WR",
+      "cmc": 0,
+      "custo": null,
+      "moldura": "WR",
+      "tipo": "Encantamento Lendário",
+      "palavras_chave": null,
+      "texto": "As criaturas que você controla recebem +1/+1.\nToda vez que uma criatura que você controla causar dano de combate a um jogador, você ganha 1 ponto de vida.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "A Luz para sempre brilharia em seus corações.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "dupla_face": true,
+      "par": "AU-BT-001"
+    },
+    {
+      "id": "AU-BT-002",
+      "nome": "O Expurgo da Capital",
+      "aba_origem": "Batalhas",
+      "raridade": "M",
+      "cor": "UB",
+      "cmc": 4,
+      "custo": "{2}{U}{B}",
+      "tipo": "Batalha - Cerco",
+      "defesa": 6,
+      "palavras_chave": null,
+      "texto": "(Quando um Cerco entrar, escolha um oponente para protegê-lo. Você e outros jogadores podem atacá-lo. Quando ele for derrotado, exile-o e conjure-o transformado.)\nQuando O Expurgo da Capital entrar, cada oponente descarta um card e tritura três cards. Você compra um card.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "dupla_face": true,
+      "par": "AU-BT-005"
+    },
+    {
+      "id": "AU-BT-005",
+      "nome": "A Gênese do Vazio",
+      "aba_origem": "Batalhas",
+      "raridade": "M",
+      "cor": "UB",
+      "cmc": 0,
+      "custo": null,
+      "moldura": "UB",
+      "tipo": "Encantamento Lendário",
+      "palavras_chave": null,
+      "texto": "No início de sua manutenção, cada jogador tritura dois cards.\nToda vez que um card for para o cemitério de um oponente vindo do grimório dele, você pode pagar 1 ponto de vida. Se fizer isso, compre um card.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "dupla_face": true,
+      "par": "AU-BT-002"
+    },
+    {
+      "id": "AU-BT-003",
+      "nome": "A Última Aurora",
+      "aba_origem": "Batalhas",
+      "raridade": "M",
+      "cor": "WUBRG",
+      "cmc": 5,
+      "custo": "{W}{U}{B}{R}{G}",
+      "tipo": "Batalha - Cerco",
+      "defesa": 7,
+      "palavras_chave": null,
+      "texto": "(Quando um Cerco entrar, escolha um oponente para protegê-lo. Você e outros jogadores podem atacá-lo. Quando ele for derrotado, exile-o e conjure-o transformado.)\nQuando A Última Aurora entrar, você ganha 7 pontos de vida e as criaturas que você controla recebem +2/+2 e ganham atropelar até o final do turno.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "Que a luz nos ilumine.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "dupla_face": true,
+      "par": "AU-BT-006"
+    },
+    {
+      "id": "AU-BT-006",
+      "nome": "O Caos em Fúria",
+      "aba_origem": "Batalhas",
+      "raridade": "M",
+      "cor": "WUBRG",
+      "cmc": 0,
+      "custo": null,
+      "moldura": "WUBRG",
+      "tipo": "Encantamento Lendário",
+      "palavras_chave": null,
+      "texto": "As criaturas que você controla têm voar e salvaguarda 2.\nNo início de sua etapa final, se você ganhou pontos de vida neste turno, cada oponente perde 2 pontos de vida. Se você perdeu pontos de vida neste turno, compre um card.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "dupla_face": true,
+      "par": "AU-BT-003"
     }
   ]
 }
