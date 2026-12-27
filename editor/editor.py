@@ -222,8 +222,8 @@ class Handler(BaseHTTPRequestHandler):
                         if campo in ("poder", "resistencia", "lealdade"):
                             if valor in ("", None):
                                 valor = None
-                            elif campo in ("poder", "resistencia") and str(valor).strip() in ("*", "X"):
-                                valor = str(valor).strip()
+                            elif campo in ("poder", "resistencia") and str(valor).strip().upper() in ("*", "X"):
+                                valor = str(valor).strip().upper()
                             else:
                                 valor = int(valor)
                         if campo == "caixa_estendida":
@@ -367,8 +367,8 @@ input[type=range]{width:100%}
 <label>Tipo</label><input id="f_tipo" type="text">
 <div class="linha">
 <div><label>Cor</label><input id="f_cor" type="text"></div>
-<div><label>Poder</label><input id="f_poder" type="number"></div>
-<div><label>Resistência</label><input id="f_resistencia" type="number"></div>
+<div><label>Poder (número, * ou X)</label><input id="f_poder" type="text"></div>
+<div><label>Resistência (número, * ou X)</label><input id="f_resistencia" type="text"></div>
 </div>
 <div class="linha2">
 <div><label>Lealdade</label><input id="f_lealdade" type="number"></div>
