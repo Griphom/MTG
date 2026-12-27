@@ -4468,7 +4468,7 @@
       "custo": "{2}{U}{B}",
       "tipo": "Encantamento Lendário - Saga",
       "palavras_chave": null,
-      "texto": "I - Sacrifique uma criatura, ganhe X pontos de vida, onde X é o custo de mana convertido daquela criatura. II - Descarte um card. O jogador alvo perde 2 pontos de vida. III - Sacrifique um artefato. O jogador alvo coloca duas cartas do topo do seu grimório em seu cemitério. IIII - Exile 6 cartas de seu cemitério, busque em seu grimório, cemitério ou sua mão por uma criatura com custo convertido de mana igual a 6 e a coloque em campo de batalha, sem pagar seu custo. Se você procurou em seu grimório, embaralhe.",
+      "texto": "I - Sacrifique uma criatura, ganhe X pontos de vida, onde X é o custo de mana convertido daquela criatura. II - Descarte um card. O jogador alvo perde 2 pontos de vida. III - Sacrifique um artefato. O jogador alvo coloca duas cartas do topo do seu grimório em seu cemitério. IV - Exile 6 cartas de seu cemitério, busque em seu grimório, cemitério ou sua mão por uma criatura com custo convertido de mana igual a 6 e a coloque em campo de batalha, sem pagar seu custo. Se você procurou em seu grimório, embaralhe.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
