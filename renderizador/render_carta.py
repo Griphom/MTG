@@ -599,12 +599,14 @@ def render_terreno(carta, arte_path, saida):
     cx = int(art.size[0] * fx - CARD_W/2); cy = int(art.size[1] * fy - CARD_H/2)
     cx = max(0, min(art.size[0]-CARD_W, cx)); cy = max(0, min(art.size[1]-CARD_H, cy))
     card.paste(art.crop((cx, cy, cx+CARD_W, cy+CARD_H)), (0, 0))
-    # simbolos fantasma sobre a arte
+    # simbolos fantasma sobre a arte (tamanho ajustavel por carta na
+    # Bancada: arte.fantasma = escala, padrao 1.0 — pedido do Michel 27/12)
     letras = letras_basicas(carta)
+    escala_f = (carta.get("arte", {}).get("fantasma") or 1.0)
     if len(letras) == 1:
-        pos = [(375, 500, 430)]
+        pos = [(375, 500, int(430 * escala_f))]
     else:
-        pos = [(252, 500, 320), (498, 500, 320)][:len(letras)]
+        pos = [(252, 500, int(320 * escala_f)), (498, 500, int(320 * escala_f))][:len(letras)]
     for letra, (gx, gy, tam_g) in zip(letras, pos):
         halo = silhouette(VETOR / f"{letra}.png", (255, 250, 230), 55)
         halo = halo.resize((tam_g + 14, int((tam_g + 14) * halo.size[1] / halo.size[0])), Image.LANCZOS)
@@ -612,8 +614,9 @@ def render_terreno(carta, arte_path, saida):
         glifo = silhouette(VETOR / f"{letra}.png", (12, 10, 8), 118)
         glifo = glifo.resize((tam_g, int(tam_g * glifo.size[1] / glifo.size[0])), Image.LANCZOS)
         card.alpha_composite(glifo, (gx - glifo.size[0]//2, gy - glifo.size[1]//2))
-    # barra de nome (sem custo: terreno nao se conjura)
-    barra(card, 20, 84, ids)
+    # barra de nome (sem custo: terreno nao se conjura) — com a
+    # transparencia da caixa de texto, nao a barra solida (Michel, 27/12)
+    barra(card, 20, 84, ids, alpha=150)
     d = ImageDraw.Draw(card)
     tam = 40
     f_nome = ImageFont.truetype(FONTE_NOME, tam)
@@ -622,7 +625,7 @@ def render_terreno(carta, arte_path, saida):
     d.text((36, 52), carta["nome"], font=f_nome, anchor="lm",
            fill=(255, 252, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 190))
     # barra de tipo embaixo, como nas Sagas, com o sol da raridade
-    barra(card, 946, 990, ids)
+    barra(card, 946, 990, ids, alpha=150)
     d = ImageDraw.Draw(card)
     f_tipo = ImageFont.truetype(SANS_BOLD, 28)
     d.text((36, 968), carta.get("tipo") or "", font=f_tipo, anchor="lm",
@@ -631,9 +634,29 @@ def render_terreno(carta, arte_path, saida):
     sol = sol_prismatico(44) if rar == "E" else silhouette(VETOR / "W.png", RARIDADE_COR.get(rar, (25, 25, 25)))
     ss = 36; sol = sol.resize((ss, int(ss * sol.size[1] / sol.size[0])), Image.LANCZOS)
     sombra = silhouette(VETOR / "W.png", (0, 0, 0)); sombra = sombra.resize(sol.size, Image.LANCZOS)
-    card.alpha_composite(sombra, (CARD_W - 36 - sol.size[0] + 2, 948))
-    card.alpha_composite(sol, (CARD_W - 36 - sol.size[0], 946))
+    # sol CENTRADO na vertical da barra (946-990, centro 968) — Michel
+    # notou o desvio em 27/12
+    sol_y = 968 - sol.size[1] // 2
+    card.alpha_composite(sombra, (CARD_W - 36 - sol.size[0] + 2, sol_y + 2))
+    card.alpha_composite(sol, (CARD_W - 36 - sol.size[0], sol_y))
     faixa_rodape(card, ids, 0.36)
+    # borda nas cores que o terreno gera (pedido do Michel, 27/12):
+    # anel arredondado seguindo a silhueta, degradê entre os tipos basicos
+    if letras:
+        c_ini, c_fim, _ = tinta(letras)
+        anel = Image.new("RGBA", (CARD_W, CARD_H), (0, 0, 0, 0))
+        px = anel.load()
+        for x in range(CARD_W):
+            t = x / max(1, CARD_W - 1)
+            cor = tuple(int(c_ini[k] + (c_fim[k] - c_ini[k]) * t) for k in range(3))
+            for y in range(CARD_H):
+                px[x, y] = cor + (235,)
+        m = Image.new("L", (CARD_W, CARD_H), 0)
+        dm = ImageDraw.Draw(m)
+        dm.rounded_rectangle([5, 5, CARD_W-6, CARD_H-6], radius=31, outline=255, width=13)
+        from PIL import ImageChops
+        anel.putalpha(ImageChops.multiply(anel.split()[3], m))
+        card.alpha_composite(anel, (0, 0))
     mask = Image.new("L", (CARD_W, CARD_H), 0)
     ImageDraw.Draw(mask).rounded_rectangle([0, 0, CARD_W-1, CARD_H-1], radius=36, fill=255)
     final = Image.new("RGBA", (CARD_W, CARD_H), (0, 0, 0, 0))

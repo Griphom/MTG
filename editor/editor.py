@@ -241,6 +241,8 @@ class Handler(BaseHTTPRequestHandler):
                     c.setdefault("arte", {})["foco"] = {
                         "x": round(float(corpo["foco"]["x"]), 3),
                         "y": round(float(corpo["foco"]["y"]), 3)}
+                if corpo.get("fantasma") is not None:
+                    c.setdefault("arte", {})["fantasma"] = round(float(corpo["fantasma"]), 2)
                 if "par" in corpo:
                     novo_par = (corpo.get("par") or "").strip()
                     antigo_par = c.get("par")
@@ -356,7 +358,7 @@ input[type=range]{width:100%}
 .peq{font-size:12px;opacity:.75}
 </style></head><body>
 <header>
-<b>Bancada do Set</b><span class="peq">v1.4</span>
+<b>Bancada do Set</b><span class="peq">v1.5</span>
 <select id="filtroCor"></select>
 <input id="busca" type="search" placeholder="buscar nome ou id..." style="width:200px">
 <span id="contagem" class="peq"></span>
@@ -409,6 +411,10 @@ input[type=range]{width:100%}
 <input id="f_fx" type="range" min="0" max="1" step="0.005">
 <label>Foco Y: <span id="vy"></span></label>
 <input id="f_fy" type="range" min="0" max="1" step="0.005">
+<div id="boxFantasma" style="display:none">
+<label>Tamanho dos fantasmas (só terrenos): <span id="vfan"></span></label>
+<input id="f_fantasma" type="range" min="0.5" max="1.6" step="0.05" style="width:100%">
+</div>
 <label style="display:flex;gap:8px;align-items:center;margin-top:12px">
 <input id="f_bigbox" type="checkbox" style="width:auto"> Caixa estendida (bigbox)</label>
 <div class="linha2" style="margin-top:12px">
@@ -473,6 +479,10 @@ async function abrir(id){
   $("f_texto").value=atual.texto||""; $("f_flavor").value=atual.flavor||"";
   const f=(atual.arte&&atual.arte.foco)||{x:.5,y:.38};
   $("f_fx").value=f.x; $("f_fy").value=f.y;
+  const ehTerreno=(atual.tipo||"").startsWith("Terreno");
+  $("boxFantasma").style.display=ehTerreno?"block":"none";
+  $("f_fantasma").value=(atual.arte&&atual.arte.fantasma)||1;
+  $("vfan").textContent=$("f_fantasma").value;
   $("f_bigbox").checked=!!atual.caixa_estendida;
   $("f_par").innerHTML=`<option value="">— sem par (uma face só) —</option>`+
     cartas.filter(x=>x.id!==atual.id).map(x=>`<option value="${x.id}" ${atual.par===x.id?"selected":""}>${x.id.replace("AU-","")} · ${x.nome}</option>`).join("");
@@ -495,6 +505,7 @@ function coletar(){
     palavras_chave:$("f_palavras").value.trim()||null,
     texto:$("f_texto").value, flavor:$("f_flavor").value||null,
     caixa_estendida:$("f_bigbox").checked,
+    fantasma:($("f_tipo").value||"").startsWith("Terreno")?parseFloat($("f_fantasma").value):null,
     foco:{x:parseFloat($("f_fx").value), y:parseFloat($("f_fy").value)}};
 }
 async function salvar(){
@@ -515,6 +526,7 @@ async function atualizarDownloads(){
 }
 $("filtroCor").onchange=desenharLista; $("busca").oninput=desenharLista;
 $("f_fx").oninput=atualizarCorte; $("f_fy").oninput=atualizarCorte;
+$("f_fantasma").oninput=()=>{ $("vfan").textContent=$("f_fantasma").value };
 $("btnSalvar").onclick=salvar;
 $("btnSalvarRender").onclick=async()=>{ if(await salvar()) await regenerar() };
 $("btnRender").onclick=regenerar;
