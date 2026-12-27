@@ -359,14 +359,16 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
     if not coube:
         REVISAR_TEXTO.append(carta["id"])
         print(f"REVISAR_TEXTO {carta['id']} (fonte no piso de 19)")
-    # áreas dinâmicas: habilidades no topo, flavour ancorado embaixo, efeitos no meio
-    y = y0 + 13
+    # Conteúdo em bloco CENTRALIZADO na vertical (pedido do Michel, 27/12):
+    # habilidades, efeitos e flavour descem juntos pro meio da caixa —
+    # carta de uma linha lê no meio, não no topo.
+    y = y0 + max(13, ((y1 - y0) - total) / 2)
     if linhas_kw:
         y = desenha_linhas(card, d, linhas_kw, f, x0 + 18, y, d.textlength(" ", font=f), alt, ds)
         if linhas_tx and not estendida:
             y += 12
     if linhas_tx:
-        desenha_linhas(card, d, linhas_tx, f, x0 + 18, y, d.textlength(" ", font=f), alt, ds)
+        y = desenha_linhas(card, d, linhas_tx, f, x0 + 18, y, d.textlength(" ", font=f), alt, ds)
     if linhas_fl and not linhas_kw and not linhas_tx:
         # vanilla: flavour sozinho, itálico e CENTRALIZADO na caixa
         h_fl = sum((alt - 2) if l is not None else 0 for l in linhas_fl)
@@ -387,9 +389,9 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
                     x += w + esp
             y_fl += alt - 2
     elif linhas_fl:
-        h_fl = sum((alt - 2) if l is not None else 0 for l in linhas_fl)
-        y_fl = y1 - 13 - h_fl
-        desenha_linhas(card, d, linhas_fl, f_fl, x0 + 18, y_fl, d.textlength(" ", font=f_fl), alt - 2, ds)
+        if kw or texto:
+            y += 12
+        desenha_linhas(card, d, linhas_fl, f_fl, x0 + 18, y, d.textlength(" ", font=f_fl), alt - 2, ds)
 
 
 def desenha_escudo(d, x, y, w, h, fill, outline, largura=2):
