@@ -8143,7 +8143,7 @@
       "custo": "{2}{R}{R}",
       "tipo": "Feitiço",
       "palavras_chave": null,
-      "texto": "Vidência 2.\nCrie uma ficha de artefato do tipo Equipamento chamada Sabre de Ravengard. Ela tem \"A criatura equipada recebe +3/+1 e tem iniciativa\" e \"Equipar {2}\".",
+      "texto": "Vidência 2.\nCrie uma ficha de artefato do tipo Equipamento chamada Sabre de Ravengard. Ela tem \"A criatura equipada tem proteção contra o vermelho e recebe +X/+X, onde X é o número de Elementais que você controla\" e \"Equipar {2}\".",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
