@@ -104,15 +104,19 @@ def montar_folha(ids, arquivo):
     cel_w, cel_h, cols = 312, 430, 5
     linhas = (len(ids) + cols - 1) // cols
     folha = Image.new("RGB", (cols * cel_w, linhas * cel_h + 10), (22, 22, 20))
+    coladas, faltando = 0, []
     for i, cid in enumerate(ids):
         p = RENDERS / f"{cid}.png"
         if not p.exists():
+            faltando.append(cid)
             continue
         im = Image.open(p).convert("RGB").resize((cel_w, cel_h), Image.LANCZOS)
         folha.paste(im, ((i % cols) * cel_w, (i // cols) * cel_h + 5))
+        coladas += 1
     destino = RENDERS / Path(arquivo).name
     folha.save(destino, quality=95)
-    return {"ok": True, "arquivo": destino.name, "cartas": len(ids),
+    return {"ok": True, "arquivo": destino.name, "cartas": coladas,
+            "faltando": faltando,
             "tamanho": f"{folha.size[0]}x{folha.size[1]}"}
 
 class Handler(BaseHTTPRequestHandler):
@@ -168,6 +172,7 @@ class Handler(BaseHTTPRequestHandler):
             elif u.path == "/api/cartas":
                 db = carregar_db()
                 leves = [{**{k: c.get(k) for k in ("id", "nome", "cor", "raridade", "tipo")},
+                          "par": c.get("par"),
                           "arte": (c.get("arte") or {}).get("status")}
                          for c in db["cartas"]]
                 self._json({"cartas": leves, "total": len(leves)})
@@ -236,6 +241,24 @@ class Handler(BaseHTTPRequestHandler):
                     c.setdefault("arte", {})["foco"] = {
                         "x": round(float(corpo["foco"]["x"]), 3),
                         "y": round(float(corpo["foco"]["y"]), 3)}
+                if "par" in corpo:
+                    novo_par = (corpo.get("par") or "").strip()
+                    antigo_par = c.get("par")
+                    if antigo_par and antigo_par != novo_par:
+                        outro = achar(db, antigo_par)
+                        if outro and outro.get("par") == c["id"]:
+                            outro.pop("par", None); outro.pop("dupla_face", None)
+                    if novo_par and novo_par != c["id"] and achar(db, novo_par):
+                        outro = achar(db, novo_par)
+                        ex = outro.get("par")
+                        if ex and ex != c["id"]:
+                            exc = achar(db, ex)
+                            if exc and exc.get("par") == outro["id"]:
+                                exc.pop("par", None); exc.pop("dupla_face", None)
+                        outro["dupla_face"] = True; outro["par"] = c["id"]
+                        c["dupla_face"] = True; c["par"] = novo_par
+                    else:
+                        c.pop("par", None); c.pop("dupla_face", None)
                 c["cmc"] = cmc_de(c.get("custo"))
                 salvar_db(db)
                 self._json({"ok": True, "cmc": c["cmc"]})
@@ -333,7 +356,7 @@ input[type=range]{width:100%}
 .peq{font-size:12px;opacity:.75}
 </style></head><body>
 <header>
-<b>Bancada do Set</b>
+<b>Bancada do Set</b><span class="peq">v1.4</span>
 <select id="filtroCor"></select>
 <input id="busca" type="search" placeholder="buscar nome ou id..." style="width:200px">
 <span id="contagem" class="peq"></span>
@@ -351,8 +374,11 @@ input[type=range]{width:100%}
 <button id="btnRender" class="principal">Regenerar carta</button>
 <button id="btnFolha">Regenerar folha (filtro atual)</button>
 </div>
-<label>Folha de destino</label>
-<select id="selFolha" style="width:100%"></select>
+<label>Folha de destino (ou crie uma nova)</label>
+<div class="linha2">
+<select id="selFolha"></select>
+<input id="novaFolha" type="text" placeholder="nova: folha-vermelha.jpg">
+</div>
 <label>Arte atual / corte pelo foco</label>
 <img id="corte" class="carta" alt="corte" style="visibility:hidden">
 </div>
@@ -374,6 +400,8 @@ input[type=range]{width:100%}
 <div><label>Lealdade</label><input id="f_lealdade" type="number"></div>
 <div><label>Moldura (override)</label><input id="f_moldura" type="text"></div>
 </div>
+<label>Dupla-face: frente/verso (par)</label>
+<select id="f_par" style="width:100%"></select>
 <label>Palavras-chave (separadas por vírgula)</label><input id="f_palavras" type="text">
 <label>Texto</label><textarea id="f_texto"></textarea>
 <label>Flavour</label><textarea id="f_flavor"></textarea>
@@ -392,6 +420,7 @@ input[type=range]{width:100%}
 <select id="selDown"></select>
 <button id="btnImportar">Importar (apaga da Downloads)</button>
 </div>
+<button id="btnDownRefresh" style="margin-top:6px">↻ Buscar de novo na Downloads (sem F5)</button>
 <p class="peq">Salvar grava no cartas-db.json com backup automático em dados/backups/.
 A arte antiga vira reserva-&lt;ID&gt;-&lt;data&gt;.jpg. Commit continua pelo git.</p>
 </div>
@@ -415,7 +444,7 @@ function desenharLista(){
     (c.nome.toLowerCase().includes(q)||c.id.toLowerCase().includes(q)));
   $("contagem").textContent=filtroIds.length+" cartas";
   $("lista").innerHTML=filtroIds.map(c=>
-    `<button data-id="${c.id}" class="${atual&&atual.id===c.id?"sel":""}">${c.id.replace("AU-","")} · ${c.nome}<br><span class="meta">${c.tipo||""} · ${c.raridade||""}${c.arte!=="baixada"?" · sem arte":""}</span></button>`).join("");
+    `<button data-id="${c.id}" class="${atual&&atual.id===c.id?"sel":""}">${c.id.replace("AU-","")} · ${c.nome}<br><span class="meta">${c.tipo||""} · ${c.raridade||""}${c.par?" · ⇄ par "+c.par.replace("AU-",""):""}${c.arte!=="baixada"?" · sem arte":""}</span></button>`).join("");
   document.querySelectorAll("#lista button").forEach(b=>b.onclick=()=>abrir(b.dataset.id));
 }
 $("btnNova").onclick=async()=>{
@@ -445,7 +474,9 @@ async function abrir(id){
   const f=(atual.arte&&atual.arte.foco)||{x:.5,y:.38};
   $("f_fx").value=f.x; $("f_fy").value=f.y;
   $("f_bigbox").checked=!!atual.caixa_estendida;
-  desenharLista(); atualizarCorte(); recarregarPreview();
+  $("f_par").innerHTML=`<option value="">— sem par (uma face só) —</option>`+
+    cartas.filter(x=>x.id!==atual.id).map(x=>`<option value="${x.id}" ${atual.par===x.id?"selected":""}>${x.id.replace("AU-","")} · ${x.nome}</option>`).join("");
+  desenharLista(); atualizarCorte(); recarregarPreview(); atualizarDownloads();
 }
 function recarregarPreview(){ if(atual){ $("preview").style.visibility="visible"; $("preview").src="/render/"+atual.id+".png?t="+Date.now() } }
 let timer=null;
@@ -460,6 +491,7 @@ function coletar(){
     raridade:$("f_raridade").value, tipo:$("f_tipo").value, cor:$("f_cor").value,
     poder:$("f_poder").value, resistencia:$("f_resistencia").value,
     lealdade:$("f_lealdade").value, moldura:$("f_moldura").value,
+    par:$("f_par").value,
     palavras_chave:$("f_palavras").value.trim()||null,
     texto:$("f_texto").value, flavor:$("f_flavor").value||null,
     caixa_estendida:$("f_bigbox").checked,
@@ -467,7 +499,9 @@ function coletar(){
 }
 async function salvar(){
   const r=await api("/api/salvar",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(coletar())});
-  status(r.ok?"Salvo ✓ (backup feito)":"Erro: "+r.erro); return r.ok;
+  status(r.ok?"Salvo ✓ (backup feito)":"Erro: "+r.erro);
+  if(r.ok){ const d=await api("/api/cartas"); cartas=d.cartas; desenharLista(); }
+  return r.ok;
 }
 async function regenerar(){
   status("Regenerando "+atual.id+"...");
@@ -490,12 +524,21 @@ $("btnImportar").onclick=async()=>{
   status(r.ok?"Arte importada ✓ "+r.destino:"Erro: "+r.erro);
   if(r.ok){ atualizarDownloads(); atualizarCorte(); }
 };
+$("btnDownRefresh").onclick=async()=>{ await atualizarDownloads(); status("Downloads verificada: "+$("selDown").options.length+" arquivo(s) na lista.") };
 $("btnFolha").onclick=async()=>{
   const ids=filtroIds.map(c=>c.id);
+  let arquivo=$("novaFolha").value.trim()||$("selFolha").value;
+  if(!arquivo){status("Escolha uma folha existente ou digite um nome novo.");return}
+  if(!/\.jpe?g$/i.test(arquivo)) arquivo+=".jpg";
   status("Regenerando "+ids.length+" cartas + folha...");
   const r=await api("/api/render-lote",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ids})});
-  const f=await api("/api/folha",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ids,arquivo:$("selFolha").value})});
-  status(f.ok?("Folha ok ✓ "+f.arquivo+" ("+f.cartas+" cartas, "+f.tamanho+")"):"Erro na folha: "+f.erro);
+  const falhas=Object.entries(r.resultados||{}).filter(([k,v])=>!v).map(([k])=>k);
+  const f=await api("/api/folha",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ids,arquivo})});
+  status(f.ok?("Folha ok ✓ "+f.arquivo+" ("+f.cartas+" cartas, "+f.tamanho+")"
+    +(f.faltando&&f.faltando.length?" · sem render: "+f.faltando.join(", "):"")
+    +(falhas.length?" · render falhou: "+falhas.join(", "):"")):"Erro na folha: "+f.erro);
+  const fl=await api("/api/folhas"); $("selFolha").innerHTML=fl.folhas.map(x=>`<option>${x}</option>`).join("");
+  $("selFolha").value=arquivo; $("novaFolha").value="";
   recarregarPreview();
 };
 iniciar();

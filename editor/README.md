@@ -26,6 +26,12 @@ Depois abre **http://localhost:8765** no navegador. Pra parar: Ctrl+C no termina
 - **Regenerar carta** roda o renderizador na hora; **Regenerar folha** renderiza
   todas as cartas do filtro atual e remonta a folha escolhida (layout padrão:
   5 colunas, 312×430 por carta).
+- **v1.4**: vincular **frente/verso de cartas dupla-face** (campo "par" no
+  formulário; salvar liga os dois lados e desliga o par antigo); botão
+  **↻ Buscar de novo na Downloads** (sem F5); folha pode ser **criada com nome
+  novo** (ex.: folha-vermelha.jpg) e o resultado avisa quais cartas ficaram sem
+  render. Cartas **sem arte** agora renderizam com um fundo-sol provisório
+  (renderizador), então carta nova já nasce na folha.
 
 ## Fluxo combinado
 

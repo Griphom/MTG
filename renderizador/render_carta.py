@@ -690,6 +690,18 @@ if __name__ == "__main__":
     d = json.load(open(db_path))
     cartas = d["cartas"] if isinstance(d, dict) else d
     carta = next(c for c in cartas if c["id"] == cid)
-    arte = Path(opt.get("arte") or (BASE / carta["arte"]["arquivo"]))
+    arq_arte = opt.get("arte") or (carta.get("arte") or {}).get("arquivo")
+    arte = (BASE / arq_arte) if arq_arte else None
+    if arte is None or not arte.exists():
+        # Carta sem arte ainda: fundo escuro com o sol do set, pra carta
+        # existir no render e na folha ate a arte chegar (Bancada v1.4).
+        ph = Path("/tmp/au-sem-arte.jpg")
+        if not ph.exists():
+            im = Image.new("RGB", (1200, 1200), (26, 24, 30))
+            dd = ImageDraw.Draw(im)
+            dd.ellipse([350, 350, 850, 850], outline=(196, 120, 60), width=26)
+            dd.ellipse([520, 520, 680, 680], fill=(196, 120, 60))
+            im.save(ph, quality=92)
+        arte = ph
     saida = Path(opt.get("saida", BASE / "cartas-geradas")) / f"{cid}.png"
     render(carta, arte, saida, float(opt["foco-y"]) if "foco-y" in opt else None)
