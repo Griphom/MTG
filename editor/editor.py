@@ -220,7 +220,12 @@ class Handler(BaseHTTPRequestHandler):
                     if campo in corpo:
                         valor = corpo[campo]
                         if campo in ("poder", "resistencia", "lealdade"):
-                            valor = None if valor in ("", None) else int(valor)
+                            if valor in ("", None):
+                                valor = None
+                            elif campo in ("poder", "resistencia") and str(valor).strip() in ("*", "X"):
+                                valor = str(valor).strip()
+                            else:
+                                valor = int(valor)
                         if campo == "caixa_estendida":
                             valor = bool(valor)
                         if campo == "moldura" and valor == "":
@@ -234,6 +239,34 @@ class Handler(BaseHTTPRequestHandler):
                 c["cmc"] = cmc_de(c.get("custo"))
                 salvar_db(db)
                 self._json({"ok": True, "cmc": c["cmc"]})
+            elif u.path == "/api/nova":
+                serie = (corpo.get("serie") or "AU-R").strip()
+                nome = (corpo.get("nome") or "").strip()
+                if not nome:
+                    return self._json({"erro": "dê um nome pra carta"}, 400)
+                db = carregar_db()
+                nums = []
+                for c in db["cartas"]:
+                    if c["id"].startswith(serie + "-"):
+                        try:
+                            nums.append(int(c["id"].rsplit("-", 1)[1]))
+                        except ValueError:
+                            pass
+                nid = f"{serie}-{(max(nums) + 1) if nums else 1:03d}"
+                sufixo = serie.split("-", 1)[1] if "-" in serie else serie
+                nova = {"id": nid, "nome": nome, "aba_origem": sufixo,
+                        "raridade": "C",
+                        "cor": sufixo if sufixo in ("W", "U", "B", "R", "G") else "",
+                        "cmc": 0, "custo": "", "tipo": "",
+                        "palavras_chave": None, "texto": None, "poder": None,
+                        "resistencia": None, "lealdade": None, "flavor": None,
+                        "artista": "Falco",
+                        "arte": {"arquivo": None, "status": "pendente",
+                                 "foco": {"x": 0.5, "y": 0.5}},
+                        "fontes": []}
+                db["cartas"].append(nova)
+                salvar_db(db)
+                self._json({"ok": True, "carta": nova})
             elif u.path.startswith("/api/render/"):
                 cid = u.path.split("/")[-1]
                 self._json(rodar_render(cid))
@@ -305,6 +338,10 @@ input[type=range]{width:100%}
 <input id="busca" type="search" placeholder="buscar nome ou id..." style="width:200px">
 <span id="contagem" class="peq"></span>
 <span id="status"></span>
+<br>
+<select id="novaSerie"><option>AU-W</option><option>AU-U</option><option>AU-B</option><option selected>AU-R</option><option>AU-G</option><option>AU-L</option><option>AU-Ciclos</option></select>
+<input id="novaNome" type="text" placeholder="nome da carta nova..." style="width:200px">
+<button id="btnNova">＋ Adicionar carta</button>
 </header>
 <main>
 <div id="lista"></div>
@@ -381,6 +418,18 @@ function desenharLista(){
     `<button data-id="${c.id}" class="${atual&&atual.id===c.id?"sel":""}">${c.id.replace("AU-","")} · ${c.nome}<br><span class="meta">${c.tipo||""} · ${c.raridade||""}${c.arte!=="baixada"?" · sem arte":""}</span></button>`).join("");
   document.querySelectorAll("#lista button").forEach(b=>b.onclick=()=>abrir(b.dataset.id));
 }
+$("btnNova").onclick=async()=>{
+  const nome=$("novaNome").value.trim();
+  if(!nome){status("Dê um nome pra carta nova.");return}
+  const r=await api("/api/nova",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({serie:$("novaSerie").value,nome})});
+  if(r.erro){status("Erro: "+r.erro);return}
+  $("novaNome").value="";
+  const d=await api("/api/cartas"); cartas=d.cartas;
+  if([...$("filtroCor").options].some(o=>o.value===(r.carta.cor||"—"))) $("filtroCor").value=r.carta.cor||"—";
+  desenharLista();
+  status("Carta criada: "+r.carta.id+" · "+r.carta.nome+" — edite os campos e salve.");
+  abrir(r.carta.id);
+};
 async function abrir(id){
   atual=await api("/api/carta/"+id);
   const f0=(atual.arte&&atual.arte.foco)||{x:.5,y:.38};
