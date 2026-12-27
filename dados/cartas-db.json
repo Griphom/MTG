@@ -2954,7 +2954,7 @@
       "id": "AU-U-037",
       "nome": "Sabre de Ravengard",
       "aba_origem": "U",
-      "raridade": null,
+      "raridade": "C",
       "cor": "WR",
       "cmc": 0,
       "custo": "FICHA",
@@ -2979,7 +2979,8 @@
           "aba": "U",
           "linha": 42
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-038",
@@ -4590,7 +4591,7 @@
       "cmc": 5,
       "custo": "{3}{R}{R}",
       "tipo": "Criatura Lendária - Heladrin Mago Rúnico",
-      "palavras_chave": "Parceira de Hugo, o guardião de Alta Montanha. (Quando entra, procure em seu grimório por um card com o nome Hugo, o guardião de Alta Montanha. Revele esse card, coloque em sua mão e embaralhe seu grimório)",
+      "palavras_chave": "Parceira de Hugo, o guardião de Alta Montanha.",
       "texto": "Quando entra, desvire até 2 terrenos ou artefatos virados que você controla.\n{1} {R}, Sacrifique um artefato: Procure em seu grimório por um Portal Rúnico, coloque em sua mão. Embaralhe seu grimório.",
       "poder": 3,
       "resistencia": 4,
@@ -4598,11 +4599,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-001.jpg",
+        "status": "baixada",
         "foco": {
-          "x": 0.5,
-          "y": 0.5
+          "x": 0.33,
+          "y": 0.26
         }
       },
       "fontes": [
@@ -4610,7 +4611,8 @@
           "aba": "R",
           "linha": 6
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-002",
@@ -4621,7 +4623,7 @@
       "cmc": 4,
       "custo": "{2}{W}{R}",
       "tipo": "Criatura Lendária - Paladino Aliado",
-      "palavras_chave": "Golpe Duplo. Parceiro de Hilda, a rainha das runas. (Quando entra, procure em seu grimório por um card com o nome Hilda, a rainha das runas. Revele esse card, coloque em sua mão e embaralhe seu grimório)",
+      "palavras_chave": "Golpe Duplo. Parceiro de Hilda, a rainha das runas.",
       "texto": "Quando entra, ganhe um ponto de vida para cada Portal Rúnico que você controla.\n{1} {W}, {T}: Ganhe X pontos de vida, onde X é o número de Portais Rúnicos que você controla.\n{1} {R}, {T}: Descarte uma carta, exile duas cartas do topo de seu grimório, você pode jogar essas cartas até o final de seu próximo turno.",
       "poder": 2,
       "resistencia": 4,
@@ -4629,11 +4631,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-002.jpg",
+        "status": "baixada",
         "foco": {
-          "x": 0.5,
-          "y": 0.5
+          "x": 0.66,
+          "y": 0.55
         }
       },
       "fontes": [
@@ -4641,30 +4643,31 @@
           "aba": "R",
           "linha": 7
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-003",
-      "nome": "Príncipe Alaric Smidson Ravengard",
+      "nome": "Rei Alaric Smidson Ravengard I",
       "aba_origem": "R",
       "raridade": "M",
       "cor": "WUR",
       "cmc": 5,
       "custo": "{2}{W}{U}{R}",
-      "tipo": "Criatura Lendária - Heladrin Guerreiro Rúnico",
-      "palavras_chave": "Ímpeto, Iniciativa, Salvaguarda 2",
-      "texto": "Convocar (para cada mana do custo dessa mágica, você pode virar uma criatura que você controla em vez de pagar esse mana. Cada criatura virada substitui um mana genérico ou um mana de uma das cores dessa criatura.)\nQuando entra, crie 2 fichas de Elemental incolor 3/1 com Ímpeto.\nQuando ataca, desvire X criaturas que você controla, onde X é o número de artefatos que você controla.\n{W}, {T}, Sacrifique um artefato: Procure em seu grimório por uma carta de equipamento, coloque em sua mão, depois embaralhe seu grimório.",
+      "tipo": "Criatura Lendária - Guerreiro Rúnico",
+      "palavras_chave": "Convocar, Ímpeto, Iniciativa, Salvaguarda 2",
+      "texto": "Quando entra, crie 2 fichas de Elemental incolor 3/1 com Ímpeto.\nQuando ataca, desvire 3 criaturas que você controla.\n{W}, {T}, Sacrifique um artefato: Procure em seu grimório por uma carta de equipamento, coloque em sua mão, depois embaralhe seu grimório.",
       "poder": 5,
       "resistencia": 5,
       "lealdade": null,
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-003.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.405
         }
       },
       "fontes": [
@@ -4672,7 +4675,8 @@
           "aba": "R",
           "linha": 8
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-004",
@@ -4683,19 +4687,19 @@
       "cmc": 5,
       "custo": "{2}{W}{U}{R}",
       "tipo": "Artefato Lendário - Equipamento",
-      "palavras_chave": "Salvaguarda 2, Equipar {5}, Equipar Guerreiro Rúnico {0}",
-      "texto": "A criatura equipada tem +X/+X, onde X é o número de Elementais que você controla.\nQuando a criatura equipada ataca, crie 3 fichas de Elemental incolor 3/1 com Ímpeto.",
+      "palavras_chave": "Salvaguarda 2",
+      "texto": "A criatura equipada tem +X/+X, onde X é o número de Elementais que você controla.\n\nQuando a criatura equipada ataca, crie 3 fichas de Elemental incolor 3/1 com Ímpeto.\n\nEquipar {5}\n\nEquipar Guerreiro Rúnico {0}",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-004.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.54
         }
       },
       "fontes": [
@@ -4703,7 +4707,8 @@
           "aba": "R",
           "linha": 9
         }
-      ]
+      ],
+      "caixa_estendida": true
     },
     {
       "id": "AU-R-005",
@@ -4715,18 +4720,18 @@
       "custo": "{R}",
       "tipo": "Criatura - Cavaleiro Aliado",
       "palavras_chave": "Flanquear",
-      "texto": null,
+      "texto": "",
       "poder": 1,
       "resistencia": 1,
       "lealdade": null,
       "flavor": "Alta Montanha é independente! A Luz guarde a Rainha Ravengard!",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-005.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.74
         }
       },
       "fontes": [
@@ -4734,7 +4739,8 @@
           "aba": "R",
           "linha": 10
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-006",
@@ -4750,14 +4756,14 @@
       "poder": 2,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": "Os nossos portais unem Alta Montanha, e nós protegemos a Rainha!",
+      "flavor": "Os nossos portais unem Alta Montanha, \ne nós protegemos a Rainha!",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-006.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.445
         }
       },
       "fontes": [
@@ -4765,7 +4771,8 @@
           "aba": "R",
           "linha": 11
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-007",
@@ -4784,8 +4791,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-007.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -4796,7 +4803,8 @@
           "aba": "R",
           "linha": 12
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-008",
@@ -4815,8 +4823,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-008.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -4827,7 +4835,8 @@
           "aba": "R",
           "linha": 13
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-009",
@@ -4846,8 +4855,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-009.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -4858,7 +4867,8 @@
           "aba": "R",
           "linha": 14
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-010",
@@ -4877,11 +4887,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-010.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.445
         }
       },
       "fontes": [
@@ -4889,7 +4899,8 @@
           "aba": "R",
           "linha": 15
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-011",
@@ -4908,8 +4919,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-011.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -4920,7 +4931,8 @@
           "aba": "R",
           "linha": 16
         }
-      ]
+      ],
+      "caixa_estendida": true
     },
     {
       "id": "AU-R-012",
@@ -4932,15 +4944,15 @@
       "custo": "{R}",
       "tipo": "Criatura - Goblin",
       "palavras_chave": "Ímpeto",
-      "texto": null,
+      "texto": "",
       "poder": 1,
       "resistencia": 1,
       "lealdade": null,
       "flavor": "Gahhh, por Xander!\n— Zekko, o preferido de Xander",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-012.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -4951,7 +4963,8 @@
           "aba": "R",
           "linha": 17
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-013",
@@ -4970,11 +4983,11 @@
       "flavor": "Você vai na frente!\n— Frase motivacional dos goblins",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-013.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.41
         }
       },
       "fontes": [
@@ -4982,7 +4995,8 @@
           "aba": "R",
           "linha": 18
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-014",
@@ -5001,8 +5015,8 @@
       "flavor": "No 3... espera, você sabe contar?\n— Goblin voluntário, últimas palavras",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-014.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5013,7 +5027,8 @@
           "aba": "R",
           "linha": 19
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-015",
@@ -5032,8 +5047,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-015.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5044,7 +5059,8 @@
           "aba": "R",
           "linha": 20
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-016",
@@ -5063,8 +5079,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-016.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5075,7 +5091,8 @@
           "aba": "R",
           "linha": 21
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-017",
@@ -5094,8 +5111,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-017.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5106,7 +5123,8 @@
           "aba": "R",
           "linha": 22
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-018",
@@ -5122,11 +5140,11 @@
       "poder": 2,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Quem é Zekko? - Rei dos goblins eleito na última semana.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-018.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5137,7 +5155,8 @@
           "aba": "R",
           "linha": 23
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-019",
@@ -5156,8 +5175,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-019.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5168,7 +5187,8 @@
           "aba": "R",
           "linha": 24
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-020",
@@ -5187,8 +5207,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-020.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5199,7 +5219,8 @@
           "aba": "R",
           "linha": 25
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-021",
@@ -5218,11 +5239,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-021.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.455
         }
       },
       "fontes": [
@@ -5230,7 +5251,8 @@
           "aba": "R",
           "linha": 26
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-022",
@@ -5242,15 +5264,15 @@
       "custo": "{1}{R}",
       "tipo": "Criatura - Elemental",
       "palavras_chave": "Golpe Duplo",
-      "texto": null,
+      "texto": "",
       "poder": 1,
       "resistencia": 1,
       "lealdade": null,
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-022.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5261,7 +5283,8 @@
           "aba": "R",
           "linha": 27
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-023",
@@ -5280,11 +5303,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-023.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.41
         }
       },
       "fontes": [
@@ -5292,7 +5315,8 @@
           "aba": "R",
           "linha": 28
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-024",
@@ -5311,11 +5335,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-024.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.45
         }
       },
       "fontes": [
@@ -5323,7 +5347,8 @@
           "aba": "R",
           "linha": 29
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-025",
@@ -5342,11 +5367,11 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-025.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.46
         }
       },
       "fontes": [
@@ -5354,7 +5379,8 @@
           "aba": "R",
           "linha": 30
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-026",
@@ -5373,8 +5399,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-026.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5389,7 +5415,8 @@
           "aba": "Ciclos",
           "linha": 12
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-027",
@@ -5408,8 +5435,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-027.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5424,7 +5451,8 @@
           "aba": "Ciclos",
           "linha": 13
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-R-028",
@@ -5443,8 +5471,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-R-028.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5459,7 +5487,8 @@
           "aba": "Ciclos",
           "linha": 14
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-G-001",
@@ -7369,6 +7398,956 @@
           "linha": 57
         }
       ]
+    },
+    {
+      "id": "AU-R-029",
+      "nome": "Theon, o Mago do Fogo",
+      "aba_origem": "R",
+      "raridade": "M",
+      "cor": "R",
+      "cmc": 4,
+      "custo": "{1}{W}{U}{R}",
+      "tipo": "Criatura Lendária - Clérigo Mago",
+      "palavras_chave": "Ímpeto, Golpe Duplo, Vigilância",
+      "texto": "{W},{T}: O jogador alvo ganha 2 pontos de vida\n{U},{T}: Vidência 1, depois compra uma carta.\n{R},{T}: Theon causa 2 pontos de dano a qualquer alvo.",
+      "poder": 3,
+      "resistencia": 4,
+      "lealdade": null,
+      "flavor": "Duzentos e trinta e cinco anos, \ntrês meses e vinte e cinco dias... - Theon",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-029.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-030",
+      "nome": "Mísseis Mágicos",
+      "aba_origem": "R",
+      "raridade": "I",
+      "cor": "R",
+      "cmc": 2,
+      "custo": "{1}{R}",
+      "tipo": "Mágica Instantânea",
+      "palavras_chave": "Rajada",
+      "texto": "Cause 1 ponto de dano a qualquer alvo.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "Obrigado Zoroar do passado! - Zoroar o agradecido.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-030.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-031",
+      "nome": "Raio",
+      "aba_origem": "R",
+      "raridade": "C",
+      "cor": "R",
+      "cmc": 1,
+      "custo": "{R}",
+      "tipo": "Mágica Instantânea",
+      "palavras_chave": null,
+      "texto": "Cause 3 pontos de dano a qualquer alvo.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "Raios e trovões que partam os lemingues em grupos de três! - Zoroar - o rompe-tormentas.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-031.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-032",
+      "nome": "Choque",
+      "aba_origem": "R",
+      "raridade": "C",
+      "cor": "R",
+      "cmc": 1,
+      "custo": "{R}",
+      "tipo": "Mágica Instantânea",
+      "palavras_chave": null,
+      "texto": "Cause 2 pontos de dano a qualquer alvo.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "Mago do fogo? Eu teria ficado mais uns 50 anos e ficaria bom de verdade. - Zoroar - o sarcástico.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-032.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-033",
+      "nome": "Explosão Elemental do Vermelho",
+      "aba_origem": "R",
+      "raridade": "C",
+      "cor": "R",
+      "cmc": 1,
+      "custo": "{R}",
+      "tipo": "Mágica Instantânea",
+      "palavras_chave": null,
+      "texto": "Escolha um: \n• Anule a mágica azul alvo. \n• Destrua a permanente azul alvo.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-033.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-034",
+      "nome": "Explosão de Chamas",
+      "aba_origem": "R",
+      "raridade": "C",
+      "cor": "R",
+      "cmc": 1,
+      "custo": "{R}",
+      "tipo": "Mágica Instantânea",
+      "palavras_chave": null,
+      "texto": "Escolha um: \n• Anule a mágica alvo se for azul. \n• Destrua a permanente alvo se for azul.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "Impressionante. Mas pode fazer de novo? Pisquei na hora! - Zoroar - o convencido.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-034.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.575
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-035",
+      "nome": "Runas Prismáticas",
+      "aba_origem": "R",
+      "raridade": "R",
+      "cor": "R",
+      "cmc": 3,
+      "custo": "{1}{U}{R}",
+      "tipo": "Mágica Instantânea",
+      "palavras_chave": null,
+      "texto": "Mude a cor da mágica ou permanente alvo para a cor de sua escolha (efeito permanente, não acaba no fim do turno).",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "O poder das runas não deve ser subestimado! - Iristeu - Mestre rúnico.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-035.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-036",
+      "nome": "Emboscada Rúnica",
+      "aba_origem": "R",
+      "raridade": "I",
+      "cor": "R",
+      "cmc": 3,
+      "custo": "{2}{R}",
+      "tipo": "Mágica Instantânea",
+      "palavras_chave": "Reforçar {X}{U}",
+      "texto": "Vire todas as criaturas do jogador alvo.\nSe você pagou o custo de reforçar, coloque um marcador de atordoamento em até X criaturas alvo.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-036.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.395
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-037",
+      "nome": "Armadura Rúnica",
+      "aba_origem": "R",
+      "raridade": "R",
+      "cor": "R",
+      "cmc": 3,
+      "custo": "{1}{R}{R}",
+      "tipo": "Artefato - Equipamento",
+      "palavras_chave": null,
+      "texto": "{R}: A criatura equipada ganha +1/+0 até o final do turno.\n{R}{R}: A criatura equipada ganha travessia de montanha até o final do turno.\n{R}{R}{R}: A criatura equipada não pode ser bloqueada por apenas uma criatura até o final do turno.\nEquipar {R}",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-037.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.42
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-038",
+      "nome": "Devastação Rúnica",
+      "aba_origem": "R",
+      "raridade": "I",
+      "cor": "R",
+      "cmc": 4,
+      "custo": "{2}{R}{R}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "Como custo adicional para conjurar esta mágica, vire um Paladino que você controla.\nCause 3 pontos de dano a cada criatura sem voar que o oponente alvo controla.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "Hugo é o Protetor de Alta Montanha. - Hilda Ravengard.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-038.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.46
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-039",
+      "nome": "Goblin enlouquecido",
+      "aba_origem": "R",
+      "raridade": "I",
+      "cor": "R",
+      "cmc": 3,
+      "custo": "{1}{B}{R}",
+      "tipo": "Criatura - Goblin",
+      "palavras_chave": "Ímpeto",
+      "texto": "Toda vez que Goblin enlouquecido recebe dano, descarte uma carta, depois compre uma carta.\n{B}{R}: Todas as cartas ganham Loucura {B}{R} até o final do turno. ",
+      "poder": 1,
+      "resistencia": 3,
+      "lealdade": null,
+      "flavor": "Nunca soube o porquê Xander criou essas criaturas! - Zoroar, o inconformado.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-039.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-040",
+      "nome": "Goblin atiçador",
+      "aba_origem": "R",
+      "raridade": "C",
+      "cor": "R",
+      "cmc": 2,
+      "custo": "{1}{R}",
+      "tipo": "Criatura - Goblin",
+      "palavras_chave": "Ímpeto",
+      "texto": "{R}, {T}: Goblin atiçador causa 1 ponto de dano a uma criatura alvo.",
+      "poder": 1,
+      "resistencia": 2,
+      "lealdade": null,
+      "flavor": "Alguns goblins são normais, outros precisam de incentivo para agir! \n- Matrona dos goblins",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-040.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-041",
+      "nome": "Matrona dos goblins",
+      "aba_origem": "R",
+      "raridade": "C",
+      "cor": "R",
+      "cmc": 3,
+      "custo": "{2}{R}",
+      "tipo": "Criatura - Goblin",
+      "palavras_chave": null,
+      "texto": "Quando entra no campo de batalha, você pode procurar um card de Goblin em seu grimório, revelá-lo, colocá-lo em sua mão e depois embaralhar.",
+      "poder": 1,
+      "resistencia": 1,
+      "lealdade": null,
+      "flavor": "\"Uma ajudinha aqui?\" - Matrona dos goblins",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-041.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-042",
+      "nome": "Xamã das runas",
+      "aba_origem": "R",
+      "raridade": "R",
+      "cor": "R",
+      "cmc": 3,
+      "custo": "{2}{R}",
+      "tipo": "Criatura - Xamã Aliado",
+      "palavras_chave": "Destreza",
+      "texto": "Quando entra, crie uma ficha de criatura vermelha do tipo Corvo 1/1 com voar.",
+      "poder": 2,
+      "resistencia": 2,
+      "lealdade": null,
+      "flavor": "Em Alta Montanha as notícias \ncorrem com o vento.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-042.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.6
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-043",
+      "nome": "Caçador rúnico",
+      "aba_origem": "R",
+      "raridade": "R",
+      "cor": "R",
+      "cmc": 1,
+      "custo": "{R}",
+      "tipo": "Criatura - Caçador Aliado",
+      "palavras_chave": "Investida {1}{R}",
+      "texto": "Destreza\nQuando ataca, se você controlar uma criatura com voar, compre uma carta, depois descarte uma carta.",
+      "poder": 1,
+      "resistencia": 1,
+      "lealdade": null,
+      "flavor": "Se não estiver ventando, forçamos as correntes de ar. - Ditado popular de Alta Montanha",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-043.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-044",
+      "nome": "Castelo Ravengard",
+      "aba_origem": "R",
+      "raridade": "M",
+      "cor": "R",
+      "cmc": 0,
+      "custo": "",
+      "tipo": "Terreno Lendário",
+      "palavras_chave": null,
+      "texto": "{T}: Adicione {R}.\n{R}, {T}: Procure em seu grimório por um Portal Rúnico, coloque-o em sua mão, depois embaralhe.\n{R}, {T}, Sacrifique um artefato: Crie duas fichas de Pedra de Mana.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-044.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-045",
+      "nome": "Estalagem do Caminho Leste",
+      "aba_origem": "R",
+      "raridade": "I",
+      "cor": "R",
+      "cmc": 0,
+      "custo": "",
+      "tipo": "Terreno",
+      "palavras_chave": null,
+      "texto": "{T}: Adicione {R}\n{R}, {T}: Adicione {W}\n{1}{R}, {T}: Adicione {U}\n{2}{R}, {T}: Adicione {G}",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "Aquecendo o coração daqueles que passam por aqui.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-045.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-046",
+      "nome": "Portal do Vórtice",
+      "aba_origem": "R",
+      "raridade": "M",
+      "cor": "R",
+      "cmc": 0,
+      "custo": "",
+      "tipo": "Terreno Artefato - Lendário",
+      "palavras_chave": "Indestrutível, Alternância",
+      "texto": "Manutenção cumulativa {R}\n{T}: Adicione {R} para cada Portal Rúnico em jogo.\n{T}, Exaurir: Adicione {R} para cada terreno em jogo.\n{T}, Sacrifique um terreno: Devolva a carta de criatura alvo do exílio para a mão de seu dono.  ",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-046.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.69
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-047",
+      "nome": "Manter os portais",
+      "aba_origem": "R",
+      "raridade": "M",
+      "cor": "R",
+      "cmc": 1,
+      "custo": "{X}{R}",
+      "tipo": "Encantamento Lendário",
+      "palavras_chave": null,
+      "texto": "Todos os terrenos que você controla saem de fase.\nColoque X marcadores sobre Manter os portais.\nRemova um marcador sobre Manter os portais, adicione {W}{U}{R}{G}.\nQuando o último marcador for removido de Manter os portais, exile-o; seus terrenos entram em fase.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "\"Vamos dizer que foi empate!\" - Zoroar, o parcial.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-047.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-048",
+      "nome": "Bola de Fogo",
+      "aba_origem": "R",
+      "raridade": "I",
+      "cor": "R",
+      "cmc": 1,
+      "custo": "{X}{R}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "Esta mágica custa {1} a mais para ser conjurada para cada alvo além do primeiro. \nBola de Fogo causa X pontos de dano divididos igualmente, arredondando para baixo, entre qualquer número de alvos.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "Acorda pedregulho inútil! - Zoroar, o impertinente",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-048.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-049",
+      "nome": "Forjar a arma",
+      "aba_origem": "R",
+      "raridade": "M",
+      "cor": "R",
+      "cmc": 4,
+      "custo": "{1}{U}{B}{R}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "Crie 5 Pedras de Mana viradas.\nDesvire até 4 criaturas alvo.\nVidência 3.\nDescarte 2 cartas, compre 1 carta.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "Agora sim! Estava precisando! Obrigado Xander! - Zoroar, o amigo dos Nephilings",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-049.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-050",
+      "nome": "A Balada Ravengard",
+      "aba_origem": "R",
+      "raridade": "M",
+      "cor": "R",
+      "cmc": 3,
+      "custo": "{1}{R}{R}",
+      "tipo": "Encantamento Lendário - Saga",
+      "palavras_chave": null,
+      "texto": "I - Descarte uma carta, compre uma carta.\nII - Exile 2 cartas do topo do seu grimório.\nIII - Neste turno você pode conjurar mágicas do exílio como se estivessem em sua mão.\nIV - Exile esta saga e retorne para o campo de batalha transformada.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-050.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false,
+      "dupla_face": true,
+      "par": "AU-R-051"
+    },
+    {
+      "id": "AU-R-051",
+      "nome": "Rainha Hilda Ravengard",
+      "aba_origem": "R",
+      "raridade": "M",
+      "cor": "R",
+      "cmc": 0,
+      "custo": "",
+      "tipo": "Criatura - Heladrin Nobre Aliado",
+      "palavras_chave": "Ímpeto, Golpe Duplo",
+      "texto": "{R}{T}, Exile 2 cartas do topo de seu grimório: Suas mágicas e feitiços conjurados do exílio têm Rajada até o final do turno. ",
+      "poder": 3,
+      "resistencia": 6,
+      "lealdade": null,
+      "flavor": "Ravengard não se curvará ao império corrupto da Mércia - Brado de guerra de Alta Montanha.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-051.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false,
+      "dupla_face": true,
+      "par": "AU-R-050",
+      "moldura": "R"
+    },
+    {
+      "id": "AU-R-052",
+      "nome": "Impulso Temerário",
+      "aba_origem": "R",
+      "raridade": "C",
+      "cor": "R",
+      "cmc": 2,
+      "custo": "{1}{R}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "Exile os dois cards do topo de seu grimório. Até o final do seu próximo turno, você pode jogar esses cards.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "Dessa vez basta, vamos acabar com os planos de Heleonor! - Hilda Rainha de Alta Montanha",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-052.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.595
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-053",
+      "nome": "Determinação de Hilda",
+      "aba_origem": "R",
+      "raridade": "C",
+      "cor": "R",
+      "cmc": 2,
+      "custo": "{1}{R}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "Exile os dois cards do topo de seu grimório. Até o final do seu próximo turno, você pode jogar esses cards.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "Hilda às vezes é muito impulsiva! Cuide dela, Luiz! - Hugo, o protetor de Alta Montanha.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-053.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.645
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-054",
+      "nome": "Irmãos de Armas",
+      "aba_origem": "R",
+      "raridade": "R",
+      "cor": "R",
+      "cmc": 3,
+      "custo": "{1}{W}{R}",
+      "tipo": "Encantamento",
+      "palavras_chave": null,
+      "texto": "Quando entra, ganhe 2 pontos de vida.\nTodos os Aliados que você controla têm:\n{T}: Adicione {W} ou {R}",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "Após 15 anos, finalmente os Guerreiros da Luz estão juntos novamente!",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-054.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.765
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-055",
+      "nome": "Os Guerreiros da Luz",
+      "aba_origem": "R",
+      "raridade": "R",
+      "cor": "R",
+      "cmc": 4,
+      "custo": "{1}{W}{W}{R}",
+      "tipo": "Encantamento",
+      "palavras_chave": null,
+      "texto": "Todos os Paladinos que você controla têm +0/+1.\nTodos os Aliados que você controla têm +1/+0.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "É impossível não ouvir o chamado da Luz em nossos corações! - Os Guerreiros da Luz.",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "assets/artes/AU-R-055.jpg",
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.55
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-056",
+      "nome": "Leitura Brutal",
+      "aba_origem": "R",
+      "raridade": "R",
+      "cor": "R",
+      "cmc": 4,
+      "custo": "{2}{R}{R}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "Vidência 2.\nCrie uma ficha de artefato do tipo Equipamento chamada Sabre de Ravengard. Ela tem \"A criatura equipada recebe +3/+1 e tem iniciativa\" e \"Equipar {2}\".",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-057",
+      "nome": "Explosão Ígnea",
+      "aba_origem": "R",
+      "raridade": "I",
+      "cor": "R",
+      "cmc": 2,
+      "custo": "{1}{R}",
+      "tipo": "Instantânea",
+      "palavras_chave": null,
+      "texto": "Explosão Ígnea causa 3 pontos de dano a qualquer alvo e 1 ponto de dano a cada outra criatura.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-R-058",
+      "nome": "A Montanha Desperta",
+      "aba_origem": "R",
+      "raridade": "M",
+      "cor": "R",
+      "cmc": 6,
+      "custo": "{4}{R}{R}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "A Montanha Desperta causa 4 pontos de dano a cada criatura sem voar.\nCrie duas fichas de criatura vermelha do tipo Elemental 3/1 com atropelar e ímpeto. Exile-as no início da próxima etapa final.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-W-059",
+      "nome": "Dízimo da Luz",
+      "aba_origem": "W",
+      "raridade": "R",
+      "cor": "W",
+      "cmc": 4,
+      "custo": "{3}{W}",
+      "tipo": "Encantamento",
+      "palavras_chave": null,
+      "texto": "Toda vez que um oponente comprar uma carta, aquele jogador pode pagar {2}. Se ele não o fizer, crie uma ficha de Tesouro.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": "A Luz não se vende. — Íria (vencida na votação do conselho)",
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-W-060",
+      "nome": "Dízimo de Mana",
+      "aba_origem": "W",
+      "raridade": "C",
+      "cor": "W",
+      "cmc": 1,
+      "custo": "{W}",
+      "tipo": "Instantânea",
+      "palavras_chave": null,
+      "texto": "Anule a mágica alvo a menos que seu controlador pague {1}.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-W-061",
+      "nome": "Claustro do Monastério",
+      "aba_origem": "W",
+      "raridade": "I",
+      "cor": "W",
+      "cmc": 3,
+      "custo": "{2}{W}",
+      "tipo": "Encantamento",
+      "palavras_chave": null,
+      "texto": "As criaturas não podem atacar você a menos que seu controlador pague {2} para cada criatura atacante.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-W-062",
+      "nome": "Frei Cobrador",
+      "aba_origem": "W",
+      "raridade": "I",
+      "cor": "W",
+      "cmc": 2,
+      "custo": "{1}{W}",
+      "tipo": "Criatura - Humano Clérigo",
+      "palavras_chave": null,
+      "texto": "As mágicas que seus oponentes conjuram custam {1} a mais para serem conjuradas.",
+      "poder": "2",
+      "resistencia": "2",
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
+    },
+    {
+      "id": "AU-W-063",
+      "nome": "Crônica do Monastério",
+      "aba_origem": "W",
+      "raridade": "R",
+      "cor": "W",
+      "cmc": 3,
+      "custo": "{2}{W}",
+      "tipo": "Encantamento",
+      "palavras_chave": null,
+      "texto": "Toda vez que um oponente conjurar uma mágica, aquele jogador pode pagar {1}. Se ele não o fizer, compre uma carta.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [],
+      "caixa_estendida": false
     }
   ]
 }
