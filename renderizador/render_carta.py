@@ -331,10 +331,10 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
     n_areas = sum(1 for a in (kw, texto, flavor) if a)
     # Extended box: keep the P/T corner clear, like the planeswalker box
     # reserves the loyalty-shield corner (plate starts at y=902).
-    reserva_pt = (y1 - 902) if (estendida and carta.get("poder") is not None) else 0
+    reserva_pt = (y1 - 940) if (estendida and carta.get("poder") is not None) else 0
 
     coube = False
-    for tam in range(31, 15, -1):
+    for tam in range(31, 18, -1):
         t_eff = tam - 1 if n_areas == 3 else tam   # 3 áreas: fonte -1pt
         f = ImageFont.truetype(SANS, t_eff)
         f_fl = ImageFont.truetype(SANS_ITALIC, t_eff - 2)
@@ -358,7 +358,7 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
             break
     if not coube:
         REVISAR_TEXTO.append(carta["id"])
-        print(f"REVISAR_TEXTO {carta['id']} (fonte no piso de 16)")
+        print(f"REVISAR_TEXTO {carta['id']} (fonte no piso de 19)")
     # áreas dinâmicas: habilidades no topo, flavour ancorado embaixo, efeitos no meio
     y = y0 + 13
     if linhas_kw:
@@ -412,12 +412,12 @@ def caixa_planeswalker(card, carta, x0, y0, x1, y1, ids):
     larg = x1 - 12 - xt
     pad, gap = 10, 8
     # Reserva o canto inferior direito para o escudo de lealdade:
-    # o texto termina antes dele (escudo em y=898..960).
+    # o texto termina antes dele (escudo em y=934..996).
     reserva_lealdade = 62 if carta.get("lealdade") is not None else 0
     altura_util = (y1 - y0) - reserva_lealdade
-    tam = 16
+    tam = 19
     escolha = None
-    for t in range(27, 15, -1):
+    for t in range(27, 18, -1):
         f_t = ImageFont.truetype(SANS, t)
         ds_t = int(t * 0.92)
         lins = [quebrar(d, [corpo], f_t, larg, ds_t) for _, corpo in habs]
@@ -464,7 +464,7 @@ def faixa_rodape(card):
     px = band.load()
     for x in range(CARD_W*S):
         t = (2 * x / (CARD_W*S)) - 1
-        topo = int((958 + 22 * (t ** 2)) * S)
+        topo = int((1000 + 16 * (t ** 2)) * S)
         for y in range(topo, CARD_H*S):
             px[x, y] = (5, 5, 5, 238)
     band = band.resize((CARD_W, CARD_H), Image.LANCZOS)
@@ -615,9 +615,9 @@ def render(carta, arte_path, saida, foco_y=None):
     if eh_saga:
         y_tb0, y_tb1, y_tt, y_sol = 890, 934, 912, 890
     else:
-        y_tb0, y_tb1 = (470, 534) if caixa_alta else (636, 700)
-        y_tt = 502 if caixa_alta else 668
-        y_sol = 481 if caixa_alta else 647
+        y_tb0, y_tb1 = (470, 534) if caixa_alta else (579, 633)
+        y_tt = 502 if caixa_alta else 606
+        y_sol = 481 if caixa_alta else 585
     barra(card, y_tb0, y_tb1, ids, alpha=153)
     d = ImageDraw.Draw(card)
     f_tipo = ImageFont.truetype(SANS_BOLD, 31)
@@ -634,25 +634,25 @@ def render(carta, arte_path, saida, foco_y=None):
     if eh_saga:
         caixa_saga(card, carta, ids)
     elif (carta.get("tipo") or "").startswith("Planeswalker"):
-        caixa_planeswalker(card, carta, 26, 542, CARD_W - 26, 940, ids)
+        caixa_planeswalker(card, carta, 26, 542, CARD_W - 26, 968, ids)
     elif caixa_estendida:
-        caixa_texto(card, carta, 26, 542, CARD_W - 26, 940, ids, estendida=True)
+        caixa_texto(card, carta, 26, 542, CARD_W - 26, 968, ids, estendida=True)
     else:
-        caixa_texto(card, carta, 26, 708, CARD_W - 26, 940, ids)
+        caixa_texto(card, carta, 26, 646, CARD_W - 26, 968, ids)
     d = ImageDraw.Draw(card)
     # placa P/T centralizada
     if (carta.get("tipo") or "").startswith("Planeswalker") and carta.get("lealdade") is not None:
-        desenha_escudo(d, CARD_W - 20 - 92, 898, 92, 62, mistura(ids, 0.9), cor_clara(ids, 1.2)[0], 3)
+        desenha_escudo(d, CARD_W - 20 - 92, 934, 92, 62, mistura(ids, 0.9), cor_clara(ids, 1.2)[0], 3)
         f_leal = ImageFont.truetype(SANS_BOLD, 44)
         lv = str(carta["lealdade"])
         bb = d.textbbox((0, 0), lv, font=f_leal)
-        d.text((CARD_W - 20 - 92 + (92 - (bb[2] - bb[0])) / 2 - bb[0], 898 + (56 - (bb[3] - bb[1])) / 2 - bb[1]), lv, font=f_leal, fill=(245, 242, 235, 255))
+        d.text((CARD_W - 20 - 92 + (92 - (bb[2] - bb[0])) / 2 - bb[0], 934 + (56 - (bb[3] - bb[1])) / 2 - bb[1]), lv, font=f_leal, fill=(245, 242, 235, 255))
     elif carta.get("poder") is not None:
         pt = f"{carta['poder']}/{carta['resistencia']}"
         f_pt = ImageFont.truetype(SANS_BOLD, 40)
         bbox = d.textbbox((0, 0), pt, font=f_pt)
         tw = bbox[2] - bbox[0]; th = bbox[3] - bbox[1]
-        x1p, y0p, y1p = CARD_W - 20, 902, 958
+        x1p, y0p, y1p = CARD_W - 20, 940, 996
         x0p = x1p - tw - 40
         d.rounded_rectangle([x0p, y0p, x1p, y1p], radius=12,
                             fill=mistura(ids, 0.35) + (255,), outline=mistura(ids, 0.95) + (255,), width=3)
@@ -663,10 +663,10 @@ def render(carta, arte_path, saida, foco_y=None):
     d = ImageDraw.Draw(card)
     f_rod = ImageFont.truetype(SANS, 22)
     artista = carta.get("artista") or "Falco"
-    d.text((30, 1002), f"Artista: {artista}", font=f_rod, fill=(235, 232, 222, 235))
+    d.text((30, 1016), f"Artista: {artista}", font=f_rod, fill=(235, 232, 222, 235))
     marca = f"{carta['id']} • Aura e Umbra • PT"
     tw = d.textlength(marca, font=f_rod)
-    d.text((CARD_W - 30 - tw, 1002), marca, font=f_rod, fill=(235, 232, 222, 200))
+    d.text((CARD_W - 30 - tw, 1016), marca, font=f_rod, fill=(235, 232, 222, 200))
     # cantos arredondados finais
     mask = Image.new("L", (CARD_W, CARD_H), 0)
     ImageDraw.Draw(mask).rounded_rectangle([0, 0, CARD_W-1, CARD_H-1], radius=36, fill=255)
