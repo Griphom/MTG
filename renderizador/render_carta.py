@@ -493,7 +493,7 @@ def caixa_saga(card, carta, ids):
     caps = parse_capitulos(carta.get("texto") or "")
     if not caps:
         return
-    x0, x1, y0, y1 = 14, 348, 106, 880
+    x0, x1, y0, y1 = 14, 348, 106, 936
     ultimo = caps[-1][0]
     lembrete = (f"(Conforme esta Saga entra e após sua etapa de compra, "
                 f"adicione um marcador de conhecimento. Sacrifique após o {ultimo}.)")
@@ -516,11 +516,11 @@ def caixa_saga(card, carta, ids):
     pad = 18
     larg_txt = x1 - x0 - 2 * pad
     larg_cap = larg_txt - 56
-    # auto-fit: maior fonte que caiba na coluna, piso de legibilidade 16
+    # auto-fit: maior fonte que caiba na coluna, piso de legibilidade 19
     coube = False
-    for t in range(30, 15, -1):
+    for t in range(30, 18, -1):
         f = ImageFont.truetype(SANS, t)
-        t_it = max(16, t - 6)
+        t_it = max(17, t - 6)
         f_it = ImageFont.truetype(SANS_ITALIC, t_it)
         ds = int(t * 0.92)
         alt = t + 9
@@ -542,7 +542,7 @@ def caixa_saga(card, carta, ids):
     if not coube:
         cid = carta.get("id")
         REVISAR_TEXTO.append(cid)
-        print(f"REVISAR_TEXTO {cid} (fonte da Saga no piso de 16)")
+        print(f"REVISAR_TEXTO {cid} (fonte da Saga no piso de 19)")
     # sobra vertical: distribuída nos intervalos entre as seções
     n_gap = len(caps)
     sobra = max(0, (y1 - y0) - 12 - total)
@@ -613,7 +613,7 @@ def render(carta, arte_path, saida, foco_y=None):
     caixa_alta = eh_pw or caixa_estendida
     # Saga: linha de tipo na base (a coluna de capítulos e a arte vão até ela)
     if eh_saga:
-        y_tb0, y_tb1, y_tt, y_sol = 890, 934, 912, 890
+        y_tb0, y_tb1, y_tt, y_sol = 946, 990, 968, 946
     else:
         y_tb0, y_tb1 = (470, 534) if caixa_alta else (579, 633)
         y_tt = 502 if caixa_alta else 606
