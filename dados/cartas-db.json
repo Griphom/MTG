@@ -8840,6 +8840,136 @@
         }
       },
       "fontes": []
+    },
+    {
+      "id": "AU-L-025",
+      "nome": "Planície",
+      "aba_origem": "Terrenos",
+      "raridade": "C",
+      "cor": "W",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno Básico - Planície",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
+    },
+    {
+      "id": "AU-L-026",
+      "nome": "Ilha",
+      "aba_origem": "Terrenos",
+      "raridade": "C",
+      "cor": "U",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno Básico - Ilha",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
+    },
+    {
+      "id": "AU-L-027",
+      "nome": "Pântano",
+      "aba_origem": "Terrenos",
+      "raridade": "C",
+      "cor": "B",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno Básico - Pântano",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
+    },
+    {
+      "id": "AU-L-028",
+      "nome": "Montanha",
+      "aba_origem": "Terrenos",
+      "raridade": "C",
+      "cor": "R",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno Básico - Montanha",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
+    },
+    {
+      "id": "AU-L-029",
+      "nome": "Floresta",
+      "aba_origem": "Terrenos",
+      "raridade": "C",
+      "cor": "G",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno Básico - Floresta",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": null,
+        "status": "sem-arte",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
     }
   ]
 }
