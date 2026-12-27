@@ -448,7 +448,7 @@ def caixa_planeswalker(card, carta, x0, y0, x1, y1, ids):
             d.rounded_rectangle([x0 + 6, y, x1 - 6, y + alt_faixa], radius=10, fill=tuple(max(0, v - 12) for v in fundo) + (255,))
         sw, sh = 64, min(48, alt_faixa - 4)
         sx, sy = x0 + 14, y + (alt_faixa - sh) // 2
-        desenha_escudo(d, sx, sy, sw, sh, mistura(ids, 0.85), (245, 242, 235), 2)
+        desenha_escudo(d, sx, sy, sw, sh, mistura(ids, escurecer), (245, 242, 235), 2)
         tam_c = 30
         f_c = ImageFont.truetype(SANS_BOLD, tam_c)
         while d.textlength(custo, font=f_c) > sw - 10 and tam_c > 18:
@@ -458,7 +458,9 @@ def caixa_planeswalker(card, carta, x0, y0, x1, y1, ids):
         d.text((sx + (sw - (bb[2] - bb[0])) / 2 - bb[0], sy + (sh - 8 - (bb[3] - bb[1])) / 2 - bb[1]), custo, font=f_c, fill=(245, 242, 235, 255))
         desenha_linhas(card, d, linhas, f, xt, y + 3, d.textlength(' ', font=f), alt_linha, ds)
         y += alt_faixa + gap
-def faixa_rodape(card):
+def faixa_rodape(card, ids=None, escurecer=0.85):
+    if ids is None:
+        ids = identidade(card)
     """Preto só no rodapé: curva suave (roundness menor) que some nos
     cantos; desenhada em 2x e reduzida pra borda sair sem serrilhado."""
     S = 2
