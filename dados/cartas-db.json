@@ -369,7 +369,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.44
         }
       },
       "fontes": [
@@ -377,7 +377,8 @@
           "aba": "W",
           "linha": 17
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-013",
@@ -586,7 +587,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.455
         }
       },
       "fontes": [
@@ -594,7 +595,8 @@
           "aba": "W",
           "linha": 24
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-020",
@@ -1082,7 +1084,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.35
+          "y": 0.455
         }
       },
       "fontes": [
@@ -1090,7 +1092,8 @@
           "aba": "W",
           "linha": 40
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-036",
@@ -1098,7 +1101,7 @@
       "aba_origem": "W",
       "raridade": "R",
       "cor": "W",
-      "cmc": 2,
+      "cmc": 4,
       "custo": "{2}{W}{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
@@ -1113,7 +1116,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.35
+          "y": 0.455
         }
       },
       "fontes": [
@@ -1121,7 +1124,8 @@
           "aba": "W",
           "linha": 41
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-037",
@@ -1144,7 +1148,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.56
         }
       },
       "fontes": [
@@ -1152,7 +1156,8 @@
           "aba": "W",
           "linha": 42
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-038",
@@ -1175,7 +1180,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.3
+          "y": 0.46
         }
       },
       "fontes": [
@@ -1183,7 +1188,8 @@
           "aba": "W",
           "linha": 43
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-039",
@@ -1400,7 +1406,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.4
+          "y": 0.555
         }
       },
       "fontes": [
@@ -1408,7 +1414,8 @@
           "aba": "W",
           "linha": 50
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-046",
@@ -1431,7 +1438,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.35
+          "y": 0.495
         }
       },
       "fontes": [
@@ -1439,7 +1446,8 @@
           "aba": "W",
           "linha": 51
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-047",
@@ -1493,7 +1501,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.35
+          "y": 0.57
         }
       },
       "fontes": [
@@ -1501,7 +1509,8 @@
           "aba": "W",
           "linha": 53
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-049",
@@ -1811,7 +1820,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.35
+          "y": 0.485
         }
       },
       "fontes": [
@@ -1823,7 +1832,8 @@
           "aba": "Ciclos",
           "linha": 7
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-001",
@@ -2378,7 +2388,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.4
+          "y": 0.475
         }
       },
       "fontes": [
@@ -2390,7 +2400,8 @@
           "aba": "Ciclos",
           "linha": 8
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-019",
@@ -2444,7 +2455,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.4
+          "y": 0.475
         }
       },
       "fontes": [
@@ -2452,7 +2463,8 @@
           "aba": "U",
           "linha": 25
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-021",
@@ -2475,7 +2487,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.4
+          "y": 0.49
         }
       },
       "fontes": [
@@ -2483,7 +2495,8 @@
           "aba": "U",
           "linha": 26
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-022",
@@ -2692,7 +2705,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.4
+          "y": 0.55
         }
       },
       "fontes": [
@@ -2700,7 +2713,8 @@
           "aba": "U",
           "linha": 33
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-029",
@@ -2785,7 +2799,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.4
+          "y": 0.535
         }
       },
       "fontes": [
@@ -2793,7 +2807,8 @@
           "aba": "U",
           "linha": 36
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-032",
@@ -2816,7 +2831,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.4
+          "y": 0.51
         }
       },
       "fontes": [
@@ -2824,7 +2839,8 @@
           "aba": "U",
           "linha": 37
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-033",
@@ -2878,7 +2894,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.4
+          "y": 0.505
         }
       },
       "fontes": [
@@ -2886,7 +2902,8 @@
           "aba": "U",
           "linha": 39
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-035",
@@ -2940,7 +2957,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.4
+          "y": 0.515
         }
       },
       "fontes": [
@@ -2948,7 +2965,8 @@
           "aba": "U",
           "linha": 41
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-037",
@@ -3034,7 +3052,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.4
+          "y": 0.555
         }
       },
       "fontes": [
@@ -3042,7 +3060,8 @@
           "aba": "U",
           "linha": 44
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-040",
@@ -3096,7 +3115,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.65
+          "y": 0.76
         }
       },
       "fontes": [
@@ -3104,7 +3123,8 @@
           "aba": "U",
           "linha": 46
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-042",
@@ -3127,7 +3147,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.44
         }
       },
       "fontes": [
@@ -3135,7 +3155,8 @@
           "aba": "U",
           "linha": 47
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-043",
@@ -3159,7 +3180,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.765
         }
       },
       "fontes": [
@@ -3167,7 +3188,8 @@
           "aba": "U",
           "linha": 48
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-044",
@@ -3191,7 +3213,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.63
         }
       },
       "fontes": [
@@ -3199,7 +3221,8 @@
           "aba": "U",
           "linha": 49
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-045",
@@ -3223,7 +3246,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.45
         }
       },
       "fontes": [
@@ -3231,7 +3254,8 @@
           "aba": "U",
           "linha": 50
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-046",
@@ -3287,7 +3311,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.455
         }
       },
       "fontes": [
@@ -3295,7 +3319,8 @@
           "aba": "U",
           "linha": 52
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-048",
@@ -3319,7 +3344,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.6
+          "y": 0.71
         }
       },
       "fontes": [
@@ -3327,7 +3352,8 @@
           "aba": "U",
           "linha": 53
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-001",
@@ -3350,7 +3376,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.44
         }
       },
       "fontes": [
@@ -3358,7 +3384,8 @@
           "aba": "B",
           "linha": 6
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-002",
@@ -3381,7 +3408,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.455
         }
       },
       "fontes": [
@@ -3389,7 +3416,8 @@
           "aba": "B",
           "linha": 7
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-003",
@@ -3443,7 +3471,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.555
         }
       },
       "fontes": [
@@ -3451,7 +3479,8 @@
           "aba": "B",
           "linha": 9
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-005",
@@ -3525,7 +3554,7 @@
       "aba_origem": "B",
       "raridade": "M",
       "cor": "B",
-      "cmc": 4,
+      "cmc": 3,
       "custo": "{B}{B}{B}",
       "tipo": "Artefato Lendário",
       "palavras_chave": "Indestrutível",
@@ -3540,7 +3569,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.44
         }
       },
       "fontes": [
@@ -3548,7 +3577,8 @@
           "aba": "B",
           "linha": 12
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-008",
@@ -3633,7 +3663,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.55
         }
       },
       "fontes": [
@@ -3641,7 +3671,8 @@
           "aba": "B",
           "linha": 15
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-011",
@@ -3664,7 +3695,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.57
         }
       },
       "fontes": [
@@ -3696,7 +3727,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.565
         }
       },
       "fontes": [
@@ -3704,7 +3735,8 @@
           "aba": "B",
           "linha": 17
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-013",
@@ -3921,7 +3953,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.555
         }
       },
       "fontes": [
@@ -3929,7 +3961,8 @@
           "aba": "B",
           "linha": 24
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-020",
@@ -4107,7 +4140,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.56
         }
       },
       "fontes": [
@@ -4115,7 +4148,8 @@
           "aba": "B",
           "linha": 30
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-026",
@@ -4169,7 +4203,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.77
         }
       },
       "fontes": [
@@ -4177,7 +4211,8 @@
           "aba": "B",
           "linha": 32
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-028",
@@ -4200,7 +4235,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.565
         }
       },
       "fontes": [
@@ -4208,7 +4243,8 @@
           "aba": "B",
           "linha": 33
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-029",
@@ -4293,7 +4329,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.67
         }
       },
       "fontes": [
@@ -4301,7 +4337,8 @@
           "aba": "B",
           "linha": 36
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-032",
@@ -4324,7 +4361,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.56
         }
       },
       "fontes": [
@@ -4332,7 +4369,8 @@
           "aba": "B",
           "linha": 37
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-033",
@@ -4448,7 +4486,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.535
         }
       },
       "fontes": [
@@ -4456,7 +4494,8 @@
           "aba": "B",
           "linha": 41
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-037",
@@ -4731,7 +4770,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.74
+          "y": 0.835
         }
       },
       "fontes": [
@@ -5403,7 +5442,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.545
         }
       },
       "fontes": [
@@ -7037,14 +7076,18 @@
       "tipo": "Criatura - Paladino Zumbi",
       "palavras_chave": null,
       "texto": "Quando Leif, o renegado, entrar, triture 3 cards.\nVocê pode conjurar cards de seu cemitério como se estivessem em sua mão.",
-      "poder": "5",
-      "resistencia": "6",
+      "poder": 5,
+      "resistencia": 6,
       "lealdade": null,
       "flavor": null,
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-041.jpg",
-        "status": "baixada"
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.475
+        }
       },
       "foco": {
         "x": 0.5,
@@ -7055,7 +7098,8 @@
           "aba": "B",
           "linha": 46
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-042",
@@ -7068,14 +7112,18 @@
       "tipo": "Criatura - Grifo Zumbi",
       "palavras_chave": "Voar, Iniciativa",
       "texto": "Targ, a quimera, pode bloquear qualquer número de criaturas.\nTodas as criaturas aptas a bloquear Targ devem fazê-lo.",
-      "poder": "6",
-      "resistencia": "5",
+      "poder": 6,
+      "resistencia": 5,
       "lealdade": null,
       "flavor": null,
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-042.jpg",
-        "status": "baixada"
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.535
+        }
       },
       "foco": {
         "x": 0.5,
@@ -7086,7 +7134,8 @@
           "aba": "B",
           "linha": 47
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-043",
@@ -7130,14 +7179,18 @@
       "tipo": "Criatura Lendária - Heladrin",
       "palavras_chave": "Defensor, Salvaguarda 3",
       "texto": "{B}, Vire uma criatura que você controla: Veja a mão do jogador alvo e escolha um card. Aquele jogador descarta aquele card ou você compra dois cards.\n\n{B}, Sacrifique uma criatura: O jogador alvo perde 2 pontos de vida e você cria uma ficha de Tesouro.\n\n{B}, Descarte um card: Cause X pontos de dano a qualquer alvo, onde X é a resistência de Aegnor, o regente.\n\n{B} {B} {B}, Vire uma criatura que você controla, Exile uma criatura de seu cemitério, Descarte um card: O jogador alvo tritura X cards, onde X é o número de terrenos em jogo.",
-      "poder": "0",
-      "resistencia": "6",
+      "poder": 0,
+      "resistencia": 6,
       "lealdade": null,
       "flavor": null,
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-044.jpg",
-        "status": "baixada"
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.505
+        }
       },
       "foco": {
         "x": 0.5,
@@ -7189,7 +7242,7 @@
       "raridade": "M",
       "cor": "B",
       "cmc": 0,
-      "custo": null,
+      "custo": "",
       "tipo": "Terreno - Lendário",
       "palavras_chave": null,
       "texto": "{T}, {B}, Perca X pontos de vida: Adicione {X}.\n{T}, {B}, Descarte um card: Adicione X manas {B}, onde X é o custo de mana convertido do card descartado.",
@@ -7200,7 +7253,11 @@
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-046.jpg",
-        "status": "baixada"
+        "status": "baixada",
+        "foco": {
+          "x": 0.5,
+          "y": 0.47
+        }
       },
       "foco": {
         "x": 0.5,
@@ -7211,7 +7268,8 @@
           "aba": "B",
           "linha": 51
         }
-      ]
+      ],
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-047",
@@ -7447,7 +7505,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.42
         }
       },
       "fontes": [],
@@ -7501,7 +7559,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.555
         }
       },
       "fontes": [],
@@ -7798,7 +7856,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.565
         }
       },
       "fontes": [],
@@ -7852,7 +7910,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.58
         }
       },
       "fontes": [],
@@ -7879,7 +7937,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.69
+          "y": 0.75
         }
       },
       "fontes": [],
@@ -8127,7 +8185,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.55
+          "y": 0.675
         }
       },
       "fontes": [],
@@ -8522,6 +8580,266 @@
       "fontes": [],
       "dupla_face": true,
       "par": "AU-BT-003"
+    },
+    {
+      "id": "AU-L-015",
+      "nome": "Ermos Escaldados",
+      "aba_origem": "Terrenos",
+      "raridade": "E",
+      "cor": "BR",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno - Pântano Montanha",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "AU-L-015.jpg",
+        "status": "ok",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
+    },
+    {
+      "id": "AU-L-016",
+      "nome": "Bosque Afogado",
+      "aba_origem": "Terrenos",
+      "raridade": "E",
+      "cor": "BG",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno - Pântano Floresta",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "AU-L-016.jpg",
+        "status": "ok",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
+    },
+    {
+      "id": "AU-L-017",
+      "nome": "Planalto de Ravengard",
+      "aba_origem": "Terrenos",
+      "raridade": "E",
+      "cor": "RW",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno - Montanha Planície",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "AU-L-017.jpg",
+        "status": "ok",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
+    },
+    {
+      "id": "AU-L-018",
+      "nome": "Campina do Vale Sereno",
+      "aba_origem": "Terrenos",
+      "raridade": "E",
+      "cor": "GW",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno - Floresta Planície",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "AU-L-018.jpg",
+        "status": "ok",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
+    },
+    {
+      "id": "AU-L-019",
+      "nome": "Charneca Pálida",
+      "aba_origem": "Terrenos",
+      "raridade": "E",
+      "cor": "WB",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno - Planície Pântano",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "AU-L-019.jpg",
+        "status": "ok",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
+    },
+    {
+      "id": "AU-L-020",
+      "nome": "Pinheiral da Alta Montanha",
+      "aba_origem": "Terrenos",
+      "raridade": "E",
+      "cor": "GR",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno - Montanha Floresta",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "AU-L-020.jpg",
+        "status": "ok",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
+    },
+    {
+      "id": "AU-L-021",
+      "nome": "Ilha Verdejante",
+      "aba_origem": "Terrenos",
+      "raridade": "E",
+      "cor": "UG",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno - Ilha Floresta",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "AU-L-021.jpg",
+        "status": "ok",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
+    },
+    {
+      "id": "AU-L-022",
+      "nome": "Tundra de Borélia",
+      "aba_origem": "Terrenos",
+      "raridade": "E",
+      "cor": "WU",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno - Planície Ilha",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "AU-L-022.jpg",
+        "status": "ok",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
+    },
+    {
+      "id": "AU-L-023",
+      "nome": "Mar Subterrâneo",
+      "aba_origem": "Terrenos",
+      "raridade": "E",
+      "cor": "UB",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno - Ilha Pântano",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "AU-L-023.jpg",
+        "status": "ok",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
+    },
+    {
+      "id": "AU-L-024",
+      "nome": "Ilha Fumegante",
+      "aba_origem": "Terrenos",
+      "raridade": "E",
+      "cor": "UR",
+      "cmc": 0,
+      "custo": null,
+      "tipo": "Terreno - Ilha Montanha",
+      "palavras_chave": null,
+      "texto": null,
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": "Falco",
+      "arte": {
+        "arquivo": "AU-L-024.jpg",
+        "status": "ok",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": []
     }
   ]
 }
