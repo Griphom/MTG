@@ -8858,8 +8858,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-L-025.jpg",
+        "status": "ok",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8884,8 +8884,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-L-026.jpg",
+        "status": "ok",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8910,8 +8910,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-L-027.jpg",
+        "status": "ok",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8936,8 +8936,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-L-028.jpg",
+        "status": "ok",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8962,8 +8962,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-L-029.jpg",
+        "status": "ok",
         "foco": {
           "x": 0.5,
           "y": 0.5
