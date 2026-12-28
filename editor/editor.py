@@ -30,7 +30,12 @@ CAMPOS = ["nome", "custo", "tipo", "raridade", "cor", "palavras_chave",
 _cache_crop = {}
 
 def carregar_db():
-    return json.load(open(DB, encoding="utf-8"))
+    db = json.load(open(DB, encoding="utf-8"))
+    for c in db["cartas"]:
+        # Termômetro do playtest: power lvl 0–10, padrão 5.0 (materializa ao salvar)
+        if c.get("power") is None:
+            c["power"] = 5.0
+    return db
 
 def salvar_db(db):
     BACKUPS.mkdir(parents=True, exist_ok=True)
@@ -171,8 +176,9 @@ class Handler(BaseHTTPRequestHandler):
                 self.wfile.write(corpo)
             elif u.path == "/api/cartas":
                 db = carregar_db()
-                leves = [{**{k: c.get(k) for k in ("id", "nome", "cor", "raridade", "tipo")},
+                leves = [{**{k: c.get(k) for k in ("id", "nome", "cor", "raridade", "tipo", "cmc")},
                           "par": c.get("par"),
+                          "power": c.get("power", 5.0),
                           "arte": (c.get("arte") or {}).get("status")}
                          for c in db["cartas"]]
                 self._json({"cartas": leves, "total": len(leves)})
@@ -237,6 +243,11 @@ class Handler(BaseHTTPRequestHandler):
                             c.pop("moldura", None)
                             continue
                         c[campo] = valor
+                if "power" in corpo:
+                    try:
+                        c["power"] = round(max(0.0, min(10.0, float(corpo["power"]))), 1)
+                    except (TypeError, ValueError):
+                        c["power"] = 5.0
                 if "foco" in corpo:
                     c.setdefault("arte", {})["foco"] = {
                         "x": round(float(corpo["foco"]["x"]), 3),
@@ -287,7 +298,7 @@ class Handler(BaseHTTPRequestHandler):
                         "cmc": 0, "custo": "", "tipo": "",
                         "palavras_chave": None, "texto": None, "poder": None,
                         "resistencia": None, "lealdade": None, "flavor": None,
-                        "artista": "Falco",
+                        "artista": "Falco", "power": 5.0,
                         "arte": {"arquivo": None, "status": "pendente",
                                  "foco": {"x": 0.5, "y": 0.5}},
                         "fontes": []}
@@ -324,6 +335,21 @@ class Handler(BaseHTTPRequestHandler):
                 if corpo.get("apagar", True):
                     origem.unlink()
                 self._json({"ok": True, "destino": str(destino.relative_to(BASE))})
+            elif u.path == "/api/powers":
+                db = carregar_db()
+                ajustes = corpo.get("ajustes", {})
+                n = 0
+                for cid, val in ajustes.items():
+                    c = achar(db, cid)
+                    if c is None:
+                        continue
+                    try:
+                        c["power"] = round(max(0.0, min(10.0, float(val))), 1)
+                        n += 1
+                    except (TypeError, ValueError):
+                        pass
+                salvar_db(db)
+                self._json({"ok": True, "ajustadas": n})
             elif u.path == "/api/folha":
                 self._json(montar_folha(corpo.get("ids", []), corpo.get("arquivo", "")))
             else:
@@ -358,19 +384,32 @@ input[type=text],input[type=number]{width:100%;box-sizing:border-box}
 input[type=range]{width:100%}
 #status{font-size:13px;min-height:18px;color:#9fd49f;white-space:pre-wrap}
 .peq{font-size:12px;opacity:.75}
+table{border-collapse:collapse;width:100%}
+td,th{border-bottom:1px solid #333;padding:4px 6px;font-size:13px;text-align:left}
+tr.grp td{background:#26262f;font-weight:bold;border-top:2px solid #444}
+.resumo{background:#202027;border:1px solid #3a3a44;border-radius:8px;padding:8px 12px;min-width:110px}
+.resumo b{font-size:18px;display:block}
+input.pw{width:72px}
+.barra{display:flex;align-items:center;gap:8px;margin:3px 0;font-size:12px}
+.barra .trilho{flex:1;background:#26262f;border-radius:4px;height:14px;overflow:hidden}
+.barra .enche{height:14px;border-radius:4px}
+.barra .rot{width:110px;text-align:right;opacity:.85}
+.barra .val{width:70px;opacity:.85}
 </style></head><body>
 <header>
-<b>Bancada do Set</b><span class="peq">v1.6</span>
+<b>Bancada do Set</b><span class="peq">v1.7</span>
+<button id="btnVistaEditor" class="principal">Editor</button>
+<button id="btnVistaAnalise">Análise</button>
 <select id="filtroCor"></select>
 <input id="busca" type="search" placeholder="buscar nome ou id..." style="width:200px">
 <span id="contagem" class="peq"></span>
 <span id="status"></span>
 <br>
-<select id="novaSerie"><option>AU-W</option><option>AU-U</option><option>AU-B</option><option selected>AU-R</option><option>AU-G</option><option>AU-L</option><option>AU-Ciclos</option></select>
+<select id="novaSerie"><option>AU-W</option><option>AU-U</option><option>AU-B</option><option selected>AU-R</option><option>AU-G</option><option>AU-L</option><option>AU-I</option><option>AU-BT</option><option>AU-Ciclos</option></select>
 <input id="novaNome" type="text" placeholder="nome da carta nova..." style="width:200px">
 <button id="btnNova">＋ Adicionar carta</button>
 </header>
-<main>
+<main id="vistaEditor">
 <div id="lista"></div>
 <div>
 <img id="preview" class="carta" alt="render" style="visibility:hidden">
@@ -400,8 +439,9 @@ input[type=range]{width:100%}
 <div><label>Poder (número, * ou X)</label><input id="f_poder" type="text"></div>
 <div><label>Resistência (número, * ou X)</label><input id="f_resistencia" type="text"></div>
 </div>
-<div class="linha2">
+<div class="linha">
 <div><label>Lealdade</label><input id="f_lealdade" type="number"></div>
+<div><label>Power lvl (0–10, termômetro)</label><input id="f_power" type="number" min="0" max="10" step="0.5"></div>
 <div><label>Moldura (override)</label><input id="f_moldura" type="text"></div>
 </div>
 <label>Dupla-face: frente/verso (par)</label>
@@ -437,6 +477,24 @@ input[type=range]{width:100%}
 A arte antiga vira reserva-&lt;ID&gt;-&lt;data&gt;.jpg. Commit continua pelo git.</p>
 </div>
 </main>
+<section id="vistaAnalise" style="display:none;padding:14px">
+<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+<b style="font-size:16px">Análise do Set</b>
+<select id="aGrupo"><option value="cor">Agrupar: Cor</option><option value="tipo">Agrupar: Tipo</option><option value="tribo">Agrupar: Tribo</option><option value="raridade">Agrupar: Raridade</option><option value="nenhum">Sem agrupar</option></select>
+<select id="aCor"></select>
+<select id="aTipo"></select>
+<select id="aTribo"></select>
+<input id="aBusca" type="search" placeholder="buscar nome ou id..." style="width:180px">
+<button id="btnSalvarPowers" class="principal">Salvar ajustes de power</button>
+<span id="aStatus" class="peq"></span>
+</div>
+<div id="aResumo" style="display:flex;gap:10px;flex-wrap:wrap;margin:12px 0"></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start">
+<div><h4 style="margin:4px 0">Curva de mana (empilhada por cor)</h4><div id="aCurva"></div><div id="aLegenda" class="peq" style="margin-top:6px"></div></div>
+<div><h4 style="margin:4px 0">Distribuição</h4><div id="aDist"></div></div>
+</div>
+<div id="aTabela" style="margin-top:16px"></div>
+</section>
 <script>
 let cartas=[], atual=null, filtroIds=[];
 const $=id=>document.getElementById(id);
@@ -481,6 +539,7 @@ async function abrir(id){
   $("f_tipo").value=atual.tipo||""; $("f_cor").value=atual.cor||"";
   $("f_poder").value=atual.poder??""; $("f_resistencia").value=atual.resistencia??"";
   $("f_lealdade").value=atual.lealdade??""; $("f_moldura").value=atual.moldura||"";
+  $("f_power").value=atual.power??5;
   $("f_palavras").value=atual.palavras_chave||"";
   $("f_texto").value=atual.texto||""; $("f_flavor").value=atual.flavor||"";
   const f=(atual.arte&&atual.arte.foco)||{x:.5,y:.38};
@@ -511,6 +570,7 @@ function coletar(){
     raridade:$("f_raridade").value, tipo:$("f_tipo").value, cor:$("f_cor").value,
     poder:$("f_poder").value, resistencia:$("f_resistencia").value,
     lealdade:$("f_lealdade").value, moldura:$("f_moldura").value,
+    power:parseFloat($("f_power").value||"5"),
     par:$("f_par").value,
     palavras_chave:$("f_palavras").value.trim()||null,
     texto:$("f_texto").value, flavor:$("f_flavor").value||null,
@@ -564,6 +624,127 @@ $("btnFolha").onclick=async()=>{
   const fl=await api("/api/folhas"); $("selFolha").innerHTML=fl.folhas.map(x=>`<option>${x}</option>`).join("");
   $("selFolha").value=arquivo; $("novaFolha").value="";
   recarregarPreview();
+};
+// ---------- ABA ANÁLISE (v1.7) ----------
+const CORES_NOME={W:"Branco",U:"Azul",B:"Preto",R:"Vermelho",G:"Verde"};
+const CORES_HEX={Branco:"#e8e3c8",Azul:"#4a7fb5",Preto:"#5a5a5a",Vermelho:"#b5503f",Verde:"#4f8f57",Multicolor:"#b58a3f",Incolor:"#8a8378",Terrenos:"#7a6a53"};
+let aPowers={};
+function bucketCor(c){
+  const cor=(c.cor||"").trim();
+  if(cor==="Terreno") return "Terrenos";
+  if(!cor||cor==="I") return "Incolor";
+  const letras=cor.replace(/[^WUBRG]/g,"");
+  if(letras.length>1) return "Multicolor";
+  return CORES_NOME[letras]||"Incolor";
+}
+function rotuloCor(c){
+  const cor=(c.cor||"").trim();
+  if(cor==="Terreno") return "Terrenos";
+  if(!cor||cor==="I") return "Incolor";
+  const letras=cor.replace(/[^WUBRG]/g,"");
+  if(letras.length>1) return "Multicolor ("+letras.split("").join("")+")";
+  return CORES_NOME[letras]||cor;
+}
+function tipoPrincipal(c){
+  const t=c.tipo||"";
+  for(const k of ["Criatura","Planeswalker","Batalha","Encantamento","Mágica Instantânea","Feitiço","Artefato","Terreno"])
+    if(t.includes(k)) return k;
+  return t.split(" - ")[0]||"—";
+}
+function tribo(c){
+  const t=c.tipo||"";
+  const partes=t.split(" - ");
+  if(partes.length>1){ const sub=partes[1].trim().split(/\s+/)[0]; if(sub) return sub; }
+  return tipoPrincipal(c);
+}
+function chaveGrupo(c,modo){
+  if(modo==="cor") return rotuloCor(c);
+  if(modo==="tipo") return tipoPrincipal(c);
+  if(modo==="tribo") return tribo(c);
+  if(modo==="raridade") return c.raridade||"—";
+  return "Todas";
+}
+function aFiltradas(){
+  const cor=$("aCor").value, tp=$("aTipo").value, tr=$("aTribo").value, q=$("aBusca").value.toLowerCase();
+  return cartas.filter(c=>(cor==="Todas"||bucketCor(c)===cor)&&(tp==="Todos"||tipoPrincipal(c)===tp)&&
+    (tr==="Todas"||tribo(c)===tr)&&(!q||c.nome.toLowerCase().includes(q)||c.id.toLowerCase().includes(q)));
+}
+function media(a){ return a.length? a.reduce((s,x)=>s+x,0)/a.length : 0 }
+function barrasHTML(contagens,total,corFixa){
+  const max=Math.max(1,...Object.values(contagens));
+  return Object.entries(contagens).sort((a,b)=>b[1]-a[1]).map(([k,v])=>
+    `<div class="barra"><span class="rot">${k}</span><span class="trilho"><div class="enche" style="width:${(v/max*100).toFixed(1)}%;background:${corFixa||CORES_HEX[k]||"#6a72a0"}"></div></span><span class="val">${v} · ${(v/total*100).toFixed(1)}%</span></div>`).join("");
+}
+function desenharAnalise(){
+  const lista=aFiltradas();
+  const total=lista.length||1;
+  const pm=media(lista.map(c=>parseFloat(c.power??5)));
+  const cm=media(lista.map(c=>c.cmc||0));
+  const porCor={}; lista.forEach(c=>{const b=bucketCor(c); (porCor[b]=porCor[b]||[]).push(parseFloat(c.power??5))});
+  $("aResumo").innerHTML=
+    `<div class="resumo">Cartas<b>${lista.length}</b></div>`+
+    `<div class="resumo">Power médio<b>${pm.toFixed(2)}</b></div>`+
+    `<div class="resumo">CMC médio<b>${cm.toFixed(2)}</b></div>`+
+    Object.entries(porCor).sort((a,b)=>b[1].length-a[1].length).map(([k,v])=>
+      `<div class="resumo">${k} · ${v.length}<b>${media(v).toFixed(2)}</b></div>`).join("");
+  // curva empilhada por cor
+  const buckets=[...Array(8).keys()].map(i=>i).concat(["8+"]);
+  const pilha={}; buckets.forEach(b=>pilha[b]={});
+  let maxPilha=1;
+  lista.forEach(c=>{ const cmc=Math.min(c.cmc||0,8); const b=cmc===8?"8+":cmc; const cor=bucketCor(c);
+    pilha[b][cor]=(pilha[b][cor]||0)+1; });
+  buckets.forEach(b=>{ const s=Object.values(pilha[b]).reduce((x,y)=>x+y,0); if(s>maxPilha) maxPilha=s; });
+  const alt=170, larg=46, gap=16;
+  let svg=`<svg width="${buckets.length*(larg+gap)}" height="${alt+22}">`;
+  buckets.forEach((b,i)=>{ let y=alt; const x=i*(larg+gap);
+    for(const [cor,v] of Object.entries(pilha[b])){ const h=v/maxPilha*(alt-14); y-=h;
+      svg+=`<rect x="${x}" y="${y}" width="${larg}" height="${h}" fill="${CORES_HEX[cor]||"#888"}"><title>${cor}: ${v}</title></rect>`; }
+    const tot=Object.values(pilha[b]).reduce((x,y)=>x+y,0);
+    svg+=`<text x="${x+larg/2}" y="${y-4}" fill="#eee" font-size="12" text-anchor="middle">${tot||""}</text>`;
+    svg+=`<text x="${x+larg/2}" y="${alt+16}" fill="#aaa" font-size="12" text-anchor="middle">${b}</text>`; });
+  svg+="</svg>";
+  $("aCurva").innerHTML=svg;
+  $("aLegenda").innerHTML=Object.keys(CORES_HEX).map(k=>`<span style="color:${CORES_HEX[k]}">■</span> ${k}`).join(" · ");
+  // distribuição: cor, cmc, tipos
+  const cc={}, cm2={}, tp={};
+  lista.forEach(c=>{ cc[bucketCor(c)]=(cc[bucketCor(c)]||0)+1; const k="CMC "+Math.min(c.cmc||0,8)+( (c.cmc||0)>=8?"+":""); cm2[k]=(cm2[k]||0)+1; tp[tipoPrincipal(c)]=(tp[tipoPrincipal(c)]||0)+1; });
+  $("aDist").innerHTML="<div class='peq'>Por cor</div>"+barrasHTML(cc,total)+
+    "<div class='peq' style='margin-top:8px'>Por CMC</div>"+barrasHTML(cm2,total,"#6a72a0")+
+    "<div class='peq' style='margin-top:8px'>Por tipo</div>"+barrasHTML(tp,total,"#7a6a9a");
+  // tabela agrupada com power editável
+  const modo=$("aGrupo").value;
+  const grupos={};
+  lista.forEach(c=>{ const k=chaveGrupo(c,modo); (grupos[k]=grupos[k]||[]).push(c); });
+  const ordem=Object.keys(grupos).sort((a,b)=>grupos[b].length-grupos[a].length);
+  let html="<table><tr><th>ID</th><th>Nome</th><th>Tipo</th><th>CMC</th><th>Power</th></tr>";
+  for(const g of ordem){
+    const gs=grupos[g];
+    html+=`<tr class="grp"><td colspan="3">${g} — ${gs.length} cartas</td><td>cmc médio ${media(gs.map(c=>c.cmc||0)).toFixed(1)}</td><td>power médio ${media(gs.map(c=>parseFloat(c.power??5))).toFixed(2)}</td></tr>`;
+    for(const c of gs.sort((a,b)=>a.id.localeCompare(b.id)))
+      html+=`<tr><td>${c.id.replace("AU-","")}</td><td>${c.nome}</td><td>${c.tipo||""}</td><td>${c.cmc??""}</td><td><input class="pw" type="number" min="0" max="10" step="0.5" data-id="${c.id}" value="${c.power??5}"></td></tr>`;
+  }
+  $("aTabela").innerHTML=html+"</table>";
+  document.querySelectorAll("input.pw").forEach(inp=>inp.onchange=()=>{ aPowers[inp.dataset.id]=parseFloat(inp.value||"5"); $("aStatus").textContent=Object.keys(aPowers).length+" ajuste(s) de power pendente(s)"; });
+}
+function prepararAnalise(){
+  const d=api("/api/cartas");
+  d.then(r=>{ cartas=r.cartas;
+    const encher=(id,vals,def)=>{ $(id).innerHTML=[def,...vals].map(v=>`<option>${v}</option>`).join(""); };
+    encher("aCor",[...new Set(cartas.map(bucketCor))].sort(),"Todas");
+    encher("aTipo",[...new Set(cartas.map(tipoPrincipal))].sort(),"Todos");
+    encher("aTribo",[...new Set(cartas.map(tribo))].sort(),"Todas");
+    desenharAnalise();
+  });
+}
+$("btnVistaEditor").onclick=()=>{ $("vistaEditor").style.display="grid"; $("vistaAnalise").style.display="none"; $("btnVistaEditor").className="principal"; $("btnVistaAnalise").className=""; };
+$("btnVistaAnalise").onclick=()=>{ $("vistaEditor").style.display="none"; $("vistaAnalise").style.display="block"; $("btnVistaAnalise").className="principal"; $("btnVistaEditor").className=""; prepararAnalise(); };
+for(const id of ["aGrupo","aCor","aTipo","aTribo"]) $(id).onchange=desenharAnalise;
+$("aBusca").oninput=desenharAnalise;
+$("btnSalvarPowers").onclick=async()=>{
+  if(!Object.keys(aPowers).length){ $("aStatus").textContent="Nenhum ajuste pendente."; return }
+  const r=await api("/api/powers",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ajustes:aPowers})});
+  $("aStatus").textContent=r.ok?("Power salvo ✓ "+r.ajustadas+" carta(s) ajustada(s)"):"Erro: "+r.erro;
+  if(r.ok){ aPowers={}; prepararAnalise(); }
 };
 iniciar();
 </script></body></html>
