@@ -6414,11 +6414,11 @@
       "custo": "{3} {W} {U} {G}",
       "tipo": "Criatura Lendária - Grifo Aliado",
       "palavras_chave": "Lampejo, Voar, Vínculo com a Vida, Atropelar",
-      "texto": "-----------------------------------------------------------------\nQuando entra, desvire até cinco criaturas.\nToda vez que outro Grifo entrar sob seu controle, coloque um marcador +1/+1 em Falco.\nSeus Paladinos ganham +1/+1 e Vigilância.\n{T}: Uma criatura alvo ganha +X/+0 e Voar até o fim do turno, onde X é o poder de Falco.",
+      "texto": "Quando entra, desvire até cinco criaturas.\nToda vez que outro Grifo entrar sob seu controle, coloque um marcador +1/+1 em Falco.\nSeus Paladinos ganham +1/+1 e Vigilância.\n{T}: Uma criatura alvo ganha +X/+0 e Voar até o fim do turno, onde X é o poder de Falco.",
       "poder": 5,
       "resistencia": 5,
       "lealdade": null,
-      "flavor": "-----------------------------------------------------------------\nQuando ele pousa, o exército se levanta.",
+      "flavor": "Quando ele pousa, o exército se levanta.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-G-021.jpg",
@@ -6435,7 +6435,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": true
+      "caixa_estendida": true,
+      "caixa_alpha": 45
     },
     {
       "id": "AU-G-022",
