@@ -1011,44 +1011,58 @@
     "manual": true,
     "origem": "Limpeza aprovada pelo Michel 24/12"
   },
-    {
-      "id": "AU-U-002",
-      "campo": "texto",
-      "de": "*reescrever",
-      "para": "{U}{T}: Descarte sua mão, compre essa quantidade de cartas mais uma.\n{1}{U}: Crie uma ficha de Pedra de Mana virada.\nSe no final de qualquer turno você possuir 5 ou mais Pedras de Mana, transforme Zoroar, o Mago Resoluto.",
-      "manual": true,
-      "origem": "Textos aprovados pelo Michel 24/12"
-    },
-    {
-      "id": "AU-U-003",
-      "campo": "texto",
-      "de": "*reescrever",
-      "para": "O poder e a resistência de Zoroar são iguais ao número de terrenos em jogo.\nVocê não tem limite máximo de tamanho de mão.\n{X}{W}: O jogador alvo ganha X pontos de vida.\n{X}{U}: Compre X cards.\n{X}{B}, {T}: Devolva o card de criatura alvo do exílio ou de qualquer cemitério ao campo de batalha sob seu controle.\n{X}{R}, {T}: Cause X pontos de dano a qualquer alvo.\n{X}{G}: A criatura alvo ganha +X/+X até o final do turno.\nNo início da etapa final, se Zoroar estiver virado, exile-o e devolva-o transformado.",
-      "manual": true,
-      "origem": "Textos aprovados pelo Michel 24/12"
-    },
-    {
-      "id": "AU-U-004",
-      "campo": "texto",
-      "de": "*reescrever",
-      "para": "Quando entra, investigue.\nSuas mágicas e habilidades ativadas custam {1} a menos para cada Pedra de Mana que você controla.\n{U}, {T}: Crie uma Pedra de Mana.",
-      "manual": true,
-      "origem": "Textos aprovados pelo Michel 24/12"
-    },
-    {
-      "id": "AU-U-005",
-      "campo": "texto",
-      "de": "*reescrever",
-      "para": "{1}, {T}: Exile um card de sua mão sob a Bolsa de Zoroar. Compre um card.\n{U}, {T}: Descarte um card. Devolva à sua mão um dos cards exilados sob a Bolsa de Zoroar.",
-      "manual": true,
-      "origem": "Textos aprovados pelo Michel 24/12"
-    },
-    {
-      "id": "AU-U-006",
-      "campo": "texto",
-      "de": "*reescrever",
-      "para": "A criatura equipada tem Salvaguarda 2.\nA criatura equipada tem “{T}: A mágica instantânea alvo ganha Rajada.”",
-      "manual": true,
-      "origem": "Textos aprovados pelo Michel 24/12"
-    }
+  {
+    "id": "AU-U-002",
+    "campo": "texto",
+    "de": "*reescrever",
+    "para": "{U}{T}: Descarte sua mão, compre essa quantidade de cartas mais uma.\n{1}{U}: Crie uma ficha de Pedra de Mana virada.\nSe no final de qualquer turno você possuir 5 ou mais Pedras de Mana, transforme Zoroar, o Mago Resoluto.",
+    "manual": true,
+    "origem": "Textos aprovados pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-003",
+    "campo": "texto",
+    "de": "*reescrever",
+    "para": "O poder e a resistência de Zoroar são iguais ao número de terrenos em jogo.\nVocê não tem limite máximo de tamanho de mão.\n{X}{W}: O jogador alvo ganha X pontos de vida.\n{X}{U}: Compre X cards.\n{X}{B}, {T}: Devolva o card de criatura alvo do exílio ou de qualquer cemitério ao campo de batalha sob seu controle.\n{X}{R}, {T}: Cause X pontos de dano a qualquer alvo.\n{X}{G}: A criatura alvo ganha +X/+X até o final do turno.\nNo início da etapa final, se Zoroar estiver virado, exile-o e devolva-o transformado.",
+    "manual": true,
+    "origem": "Textos aprovados pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-004",
+    "campo": "texto",
+    "de": "*reescrever",
+    "para": "Quando entra, investigue.\nSuas mágicas e habilidades ativadas custam {1} a menos para cada Pedra de Mana que você controla.\n{U}, {T}: Crie uma Pedra de Mana.",
+    "manual": true,
+    "origem": "Textos aprovados pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-005",
+    "campo": "texto",
+    "de": "*reescrever",
+    "para": "{1}, {T}: Exile um card de sua mão sob a Bolsa de Zoroar. Compre um card.\n{U}, {T}: Descarte um card. Devolva à sua mão um dos cards exilados sob a Bolsa de Zoroar.",
+    "manual": true,
+    "origem": "Textos aprovados pelo Michel 24/12"
+  },
+  {
+    "id": "AU-U-006",
+    "campo": "texto",
+    "de": "*reescrever",
+    "para": "A criatura equipada tem Salvaguarda 2.\nA criatura equipada tem “{T}: A mágica instantânea alvo ganha Rajada.”",
+    "manual": true,
+    "origem": "Textos aprovados pelo Michel 24/12"
+  },
+  {
+    "id": "AU-G-001",
+    "campo": "texto",
+    "de": "{T} : Coloque um marcador +1/+1 nas outras criaturas que você controla. Criaturas com marcadores +1/+1 tem vigilância. Se Valkyria, a herdeira da floresta for alvo de mágicas ou habilidades, você pode virar uma criatura que você controla, se fizer isso, devolva Valkyria, a herdeira da floresta para sua mão. Investida {1}{G} -( Você pode conjurar uma criatura com investida - [custo] pagando o custo indicado na habilidade em vez de pagar o custo de mana. Se fizer isso, essa criatura ganha ímpeto ao entrar no campo de batalha. Além disso, no início da etapa final desse turno, devolva essa criatura para a sua mão. Isto é uma habilidade desencadeada criada pela investida.)",
+    "para": "Investida {1}{G} (Você pode conjurar esta criatura pagando seu custo de investida em vez de seu custo de mana. Se fizer isso, ela ganha Ímpeto e é devolvida do campo de batalha para a mão de seu dono no início da próxima etapa final.)\n{T}: Coloque um marcador +1/+1 em cada outra criatura que você controla.\nAs criaturas que você controla com marcadores +1/+1 têm Vigilância.\nQuando Valkyria, a herdeira da Floresta, for alvo de uma mágica ou habilidade, você pode virar uma criatura que você controla. Se fizer isso, devolva Valkyria para a mão de seu dono.",
+    "origem": "Verde aprovado pelo Michel 27/12 (Investida so dela; nosso Ragavan)"
+  },
+  {
+    "id": "AU-G-001",
+    "campo": "flavor",
+    "de": null,
+    "para": "A floresta não tem dona. Tem herdeira.",
+    "origem": "Flavour do Falco aprovado pelo Michel 27/12"
+  }
 ]
