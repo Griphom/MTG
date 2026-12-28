@@ -318,7 +318,7 @@ def desenha_linhas(card, d, linhas, f, x0, y, largura_espaco, alt_linha, ds, f_r
             else:
                 if x > x0 and not (anterior == "sym" and val.strip(".,;:!?") == "" and val):
                     x += esp
-                d.text((x, y + dy), val, font=fu, fill=(250, 248, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 120))
+                d.text((x, y + dy), val, font=fu, fill=(250, 248, 240, 255), stroke_width=2, stroke_fill=(0, 0, 0, 200))
                 x += w
             anterior = tipo
         y += alt_linha
@@ -339,6 +339,11 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
         except (TypeError, ValueError):
             pass
     c_ini, c_fim, _ = tinta(ids)
+    if len(ids) >= 3:
+        # dourado do veu desce pra bronze: branco sobre dourado vivo nao tem
+        # contraste nem opaco (diagnostico do Michel, 28/12). Barras intactas.
+        c_ini = tuple(int(v * 0.55) for v in c_ini)
+        c_fim = tuple(int(v * 0.55) for v in c_fim)
     for xx in range(x1-x0):
         t = xx / max(1, (x1-x0)-1)
         cor = tuple(int(c_ini[k] + (c_fim[k] - c_ini[k]) * t) for k in range(3))
