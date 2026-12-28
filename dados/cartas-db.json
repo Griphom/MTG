@@ -5539,11 +5539,11 @@
       "custo": "{G}",
       "tipo": "Criatura Lendária - Cidadão Ladino",
       "palavras_chave": "Salvaguarda 1",
-      "texto": "{T} : Coloque um marcador +1/+1 nas outras criaturas que você controla. Criaturas com marcadores +1/+1 tem vigilância. Se Valkyria, a herdeira da floresta for alvo de mágicas ou habilidades, você pode virar uma criatura que você controla, se fizer isso, devolva Valkyria, a herdeira da floresta para sua mão. Investida {1}{G} -( Você pode conjurar uma criatura com investida - [custo] pagando o custo indicado na habilidade em vez de pagar o custo de mana. Se fizer isso, essa criatura ganha ímpeto ao entrar no campo de batalha. Além disso, no início da etapa final desse turno, devolva essa criatura para a sua mão. Isto é uma habilidade desencadeada criada pela investida.)",
+      "texto": "Investida {1}{G} (Você pode conjurar esta criatura pagando seu custo de investida em vez de seu custo de mana. Se fizer isso, ela ganha Ímpeto e é devolvida do campo de batalha para a mão de seu dono no início da próxima etapa final.)\n{T}: Coloque um marcador +1/+1 em cada outra criatura que você controla.\nAs criaturas que você controla com marcadores +1/+1 têm Vigilância.\nQuando Valkyria, a herdeira da Floresta, for alvo de uma mágica ou habilidade, você pode virar uma criatura que você controla. Se fizer isso, devolva Valkyria para a mão de seu dono.",
       "poder": 0,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "A floresta não tem dona. Tem herdeira.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5570,11 +5570,11 @@
       "custo": "{2} {G}",
       "tipo": "Criatura Lendária - Cidadão Ladino",
       "palavras_chave": "Salvaguarda 2",
-      "texto": "Toda vez que uma criatura que você controla entra, se ela tiver poder menor que Luiz, o protetor, coloque um marcador +1/+1 nela. {G}, {T} : Devolva uma criatura para sua mão. Coloque um marcador +1/+1 em Luiz, o protetor.",
+      "texto": "Toda vez que uma criatura entrar no campo de batalha sob seu controle, se o poder dela for menor que o de Luiz, o protetor, coloque um marcador +1/+1 nela.\n{G}, {T}: Devolva uma criatura que você controla para a sua mão. Coloque um marcador +1/+1 em Luiz, o protetor.",
       "poder": 3,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ele não guarda a floresta. Guarda quem vive nela.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5600,12 +5600,12 @@
       "cmc": 3,
       "custo": "{W} {U} {G}",
       "tipo": "Criatura Lendária - Ladino Aliado",
-      "palavras_chave": "Salvaguarda Descarte uma carta",
-      "texto": "Aterragem: Descarte uma carta, compre uma carta. Toda vez que um jogador descarta uma carta, crie uma ficha de tesouro. {1} Obter Indícios 1 : Desvire uma criatura. {1} Obter Indícios 2: Vidência 2, compre uma carta. {1} Obter indícios 3: Todas as criaturas que você controla ganham +1/+1 e Vigilância até o final do turno.",
+      "palavras_chave": "Salvaguarda — Descarte um card",
+      "texto": "Aterragem — Toda vez que um terreno entrar no campo de batalha sob seu controle, descarte um card e compre um card.\nToda vez que um jogador descartar um card, crie uma ficha de Tesouro.\n{1}, Obter Indícios 1: Desvire a criatura alvo.\n{1}, Obter Indícios 2: Vidência 2. Compre um card.\n{1}, Obter Indícios 3: As criaturas que você controla ganham +1/+1 e Vigilância até o fim do turno.",
       "poder": 1,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Nada se perde na floresta. Tudo muda de dono.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5632,11 +5632,11 @@
       "custo": "{1} {G}",
       "tipo": "Criatura - Ladino",
       "palavras_chave": null,
-      "texto": "Quando entra, crie uma ficha de tesouro.",
+      "texto": "Quando esta criatura entrar, crie uma ficha de Tesouro.",
       "poder": 1,
       "resistencia": 1,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ele não rouba. Só adianta a herança.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5655,7 +5655,7 @@
     },
     {
       "id": "AU-G-005",
-      "nome": "Ladrão da matas",
+      "nome": "Ladrão das Matas",
       "aba_origem": "G",
       "raridade": "C",
       "cor": "G",
@@ -5663,11 +5663,11 @@
       "custo": "{G}",
       "tipo": "Criatura - Ladino",
       "palavras_chave": null,
-      "texto": "{T} : Adicione {G} a sua reserva de mana.",
+      "texto": "{T}: Adicione {G}.",
       "poder": 1,
       "resistencia": 1,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Conhece cada trilha — e cada bolso no caminho.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5686,7 +5686,7 @@
     },
     {
       "id": "AU-G-006",
-      "nome": "Lider do bando",
+      "nome": "Líder do Bando",
       "aba_origem": "G",
       "raridade": "I",
       "cor": "G",
@@ -5694,11 +5694,11 @@
       "custo": "{1} {G}",
       "tipo": "Criatura - Ladino",
       "palavras_chave": null,
-      "texto": "{T} : Adicione {G} a sua reserva de mana para cada ladino que você controla.",
+      "texto": "{T}: Adicione {G} para cada Ladino que você controla.",
       "poder": 1,
       "resistencia": 1,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "O bando é o cofre. Ele só abre a porta.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5717,7 +5717,7 @@
     },
     {
       "id": "AU-G-007",
-      "nome": "Sequestrador da Foresta",
+      "nome": "Sequestrador da Floresta",
       "aba_origem": "G",
       "raridade": "I",
       "cor": "G",
@@ -5725,11 +5725,11 @@
       "custo": "{2} {G}",
       "tipo": "Criatura - Ladino",
       "palavras_chave": null,
-      "texto": "Quando entra, exile uma criatura alvo de poder 3 ou menos até que Sequestrador da floresta deixe o campo de batalha.",
+      "texto": "Quando esta criatura entrar, exile a criatura alvo que um oponente controla com poder igual ou inferior a 3 até que esta criatura deixe o campo de batalha.",
       "poder": 2,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "O resgate custa o dobro. Ele fica com a metade.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5748,7 +5748,7 @@
     },
     {
       "id": "AU-G-008",
-      "nome": "Assaltante das estradas",
+      "nome": "Assaltante das Estradas",
       "aba_origem": "G",
       "raridade": "I",
       "cor": "G",
@@ -5756,11 +5756,11 @@
       "custo": "{2} {G}",
       "tipo": "Criatura - Ladino",
       "palavras_chave": null,
-      "texto": "Criaturas do tipo Cidadão que seus oponentes controlam entram no campo de batalha viradas. Toda vez que uma criatura que um oponente controla entra, se ela entrar virada, crie uma ficha de tesouro, se não Assaltante das estradas luta com ela.",
+      "texto": "As criaturas Cidadão que seus oponentes controlam entram no campo de batalha viradas.\nToda vez que uma criatura entrar no campo de batalha sob o controle de um oponente, se ela entrou virada, crie uma ficha de Tesouro. Caso contrário, Assaltante das Estradas luta com ela.",
       "poder": 3,
       "resistencia": 1,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Pedágio simples: entre devagar e pague, ou entre correndo e brigue.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5784,14 +5784,14 @@
       "raridade": "R",
       "cor": "G",
       "cmc": 4,
-      "custo": "{3} {1}",
+      "custo": "{3} {G}",
       "tipo": "Criatura Lendária - Ladino",
       "palavras_chave": "Ímpeto",
-      "texto": "Quando entra crie uma ficha de tesouro. Toda vez que um oponente baixar uma criatura ou artefato você pode virar uma criatura que você controla, se o fizer crie uma ficha de tesouro. Os Ladinos que você controla tem Salvaguarda 2",
+      "texto": "Quando esta criatura entrar, crie uma ficha de Tesouro.\nToda vez que um oponente conjurar uma mágica de criatura ou de artefato, você pode virar uma criatura que você controla. Se fizer isso, crie uma ficha de Tesouro.\nOs Ladinos que você controla têm Salvaguarda 2.",
       "poder": 4,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Rodin nunca fugiu de uma briga. Só cobrou pra entrar nela.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5810,7 +5810,7 @@
     },
     {
       "id": "AU-G-010",
-      "nome": "Tuque, o esquilo",
+      "nome": "Tuque, o Esquilo",
       "aba_origem": "G",
       "raridade": "R",
       "cor": "G",
@@ -5818,11 +5818,11 @@
       "custo": "{2} {G}",
       "tipo": "Criatura Lendária - Esquilo Ladino",
       "palavras_chave": "Ímpeto",
-      "texto": "{T}: Coloque no campo de batalha X fichas de esquilo 1/1 com ímpeto, onde X é o número de artefatos em jogo. No final da fase de combate de qualquer turno devolva para a mão de seu dono todos os esquilos que não atacaram nesse turno.",
+      "texto": "{T}: Crie X fichas de criatura Esquilo verde 1/1 com Ímpeto, onde X é o número de artefatos no campo de batalha.\nNo início da etapa final de combate de cada turno, devolva para a mão de seus donos todos os Esquilos que não atacaram neste turno.",
       "poder": 1,
       "resistencia": 1,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Tuque não guarda nozes. Guarda exércitos.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5853,7 +5853,7 @@
       "poder": 1,
       "resistencia": 1,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ele não mora na colina. Só passa por ela há vinte anos.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5884,7 +5884,7 @@
       "poder": 1,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "A flecha dele chega antes do nome.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5911,11 +5911,11 @@
       "custo": "{1} {G}",
       "tipo": "Criatura - Cidadão Nômade",
       "palavras_chave": null,
-      "texto": "Quando um cidadão entra em jogo, você pode revelar uma carta de artefato de sua mão, se o fizer, crie uma ficha de tesouro.",
+      "texto": "Toda vez que um Cidadão entrar no campo de batalha sob seu controle, você pode revelar um card de artefato de sua mão. Se fizer isso, crie uma ficha de Tesouro.",
       "poder": 2,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ele vende de tudo. Principalmente o que não é dele.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5942,11 +5942,11 @@
       "custo": "{1} {G}",
       "tipo": "Criatura - Cavaleiro Nômade",
       "palavras_chave": "Flanquear",
-      "texto": "Quando Cavaleiro nômade ataca, você pode virar uma criatura que você controla, se o fizer Cavaleiro nômade causa 1 ponto de dano a criatura alvo que um oponente controla.",
+      "texto": "Toda vez que Cavaleiro Nômade atacar, você pode virar uma criatura que você controla. Se fizer isso, Cavaleiro Nômade causa 1 ponto de dano à criatura alvo que um oponente controla.",
       "poder": 2,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Um nômade sozinho é um alvo. Dois são uma emboscada.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -5973,11 +5973,11 @@
       "custo": "{2} {G}",
       "tipo": "Criatura - Cavaleiro Nômade",
       "palavras_chave": "Iniciativa",
-      "texto": "Quando capitão dos nômades atacar todos os nômades e cavaleiros que você controla só podem ser bloqueados por apenas uma criatura. {1} {T} Sacrifique um tesouro - Todos os seus nômades ganham +1/+0 até o final do turno",
+      "texto": "Toda vez que Capitão dos Nômades atacar, os Nômades e Cavaleiros que você controla não podem ser bloqueados por mais de uma criatura neste turno.\n{1}, {T}, Sacrifique um Tesouro: Os Nômades que você controla ganham +1/+0 até o fim do turno.",
       "poder": 3,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ele não manda ninguém ficar. Por isso todos ficam.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6004,11 +6004,11 @@
       "custo": "{2} {G}",
       "tipo": "Criatura - Cidadão Nômade",
       "palavras_chave": null,
-      "texto": "{T} Sacrifique um artefato: Coloque um marcador +1/+1 em uma criatura que você controla que não seja Preta.",
+      "texto": "{T}, Sacrifique um artefato: Coloque um marcador +1/+1 na criatura alvo que você controla que não seja preta.",
       "poder": 2,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ele cura qualquer um. Menos o que já escolheu a morte.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6027,7 +6027,7 @@
     },
     {
       "id": "AU-G-017",
-      "nome": "Antônio, Fiel escudeiro",
+      "nome": "Antônio, Fiel Escudeiro",
       "aba_origem": "G",
       "raridade": "R",
       "cor": "G",
@@ -6035,11 +6035,11 @@
       "custo": "{3} {G}",
       "tipo": "Criatura Lendária - Cavaleiro Nômade",
       "palavras_chave": "Atropelar",
-      "texto": "Quando atacar se o jogador defensor controlar um pântano, os Cavaleiros e Nômades que você controla ganham +1/+1 e atropelar.",
+      "texto": "Toda vez que Antônio atacar, se o jogador defensor controlar um Pântano, os Cavaleiros e Nômades que você controla ganham +1/+1 e Atropelar até o fim do turno.",
       "poder": 4,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Onde o pântano apodrece a estrada, Antônio abre caminho.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6058,7 +6058,7 @@
     },
     {
       "id": "AU-G-018",
-      "nome": "Xamã dos nômades",
+      "nome": "Xamã dos Nômades",
       "aba_origem": "G",
       "raridade": "R",
       "cor": "G",
@@ -6066,11 +6066,11 @@
       "custo": "{3} {G}",
       "tipo": "Criatura - Nômade Xamã",
       "palavras_chave": null,
-      "texto": "{1} {T} Sacrifique um artefato: O terreno alvo se torna do tipo de terreno a sua escolha até o final do turno. {1} {T} Sacrifique um artefato: A criatura alvo que você controla ganha +1/+1 e proteção contra o preto até o final do turno.",
+      "texto": "{1}, {T}, Sacrifique um artefato: O terreno alvo se torna um tipo de terreno básico à sua escolha até o fim do turno.\n{1}, {T}, Sacrifique um artefato: A criatura alvo que você controla ganha +1/+1 e proteção contra o preto até o fim do turno.",
       "poder": 1,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "O metal morre. O espírito fica.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6097,11 +6097,11 @@
       "custo": "{3} {G} {G}",
       "tipo": "Criatura Lendária - Cavaleiro Nômade",
       "palavras_chave": "Alcance, Vigilância",
-      "texto": "Quando atacar você pode pagar {G} se fizer: suas criaturas com poder 2 ou menos não podem ser bloqueadas até o final do turno. {1} {T} André, o Leal ganha proteção contra o preto e luta com uma criatura que um oponente controla. Se a criatura alvo morrer desta forma, coloque um marcador +1/+1 em André, o Leal",
+      "texto": "Toda vez que André, o Leal, atacar, você pode pagar {G}. Se fizer isso, as criaturas que você controla com poder igual ou inferior a 2 não podem ser bloqueadas neste turno.\n{1}, {T}: André, o Leal ganha proteção contra o preto até o fim do turno. Ele luta com a criatura alvo que um oponente controla. Se aquela criatura morrer desta forma, coloque um marcador +1/+1 em André, o Leal.",
       "poder": 3,
       "resistencia": 5,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Antônio abre caminho. André garante que ninguém fica pra trás.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6120,7 +6120,7 @@
     },
     {
       "id": "AU-G-020",
-      "nome": "Gael, o sábio heremita",
+      "nome": "Gael, o Sábio Heremita",
       "aba_origem": "G",
       "raridade": "R",
       "cor": "G",
@@ -6128,11 +6128,11 @@
       "custo": "{4} {G}",
       "tipo": "Criatura Lendária - Nômade Aliado",
       "palavras_chave": null,
-      "texto": "{T} : Escolha um Grifo atacante que você controla : Todas as criaturas criaturas aptas a bloquear devem bloquear o Grifo escolhido desta forma. {W}: A criatura alvo que você controla ganha indestrutível até o final do turno. {G} : A criatura alvo que você controla ganha +1/+1 até o final do turno. Os Grifos que você controla custam {1} a menos para serem jogados.",
+      "texto": "{T}: Escolha um Grifo atacante que você controla. Todas as criaturas aptas a bloquear aquele Grifo devem fazê-lo neste turno.\n{W}: A criatura alvo que você controla ganha Indestrutível até o fim do turno.\n{G}: A criatura alvo que você controla ganha +1/+1 até o fim do turno.\nAs mágicas de Grifo que você conjura custam {1} a menos para serem conjuradas.",
       "poder": 1,
       "resistencia": 5,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ele se retirou do mundo. O mundo é que não se retirou dele.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6159,11 +6159,11 @@
       "custo": "{3} {W} {U} {G}",
       "tipo": "Criatura Lendária - Grifo Aliado",
       "palavras_chave": "Lampejo, Voar, Vínculo com a Vida, Atropelar",
-      "texto": "Quando entra desvire até 5 criaturas que você controla. Os paladinos que você controla tem +1/+1 e Vigilância. Toda vez que outro grifo entra no campo de batalha, coloque um marcador +1/+1 em Falco, o defensor da príncia. {T} A criatura alvo que você controla ganha +X/+0 e voar até o final do turno, onde X é o poder de Falco, o defensor da Príncia.",
+      "texto": "Quando esta criatura entrar, desvire até cinco criaturas que você controla.\nOs Paladinos que você controla ganham +1/+1 e Vigilância.\nToda vez que outro Grifo entrar no campo de batalha sob seu controle, coloque um marcador +1/+1 em Falco, o defensor da Príncia.\n{T}: A criatura alvo que você controla ganha +X/+0 e Voar até o fim do turno, onde X é o poder de Falco, o defensor da Príncia.",
       "poder": 5,
       "resistencia": 5,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Quando ele pousa, o exército se levanta.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6190,11 +6190,11 @@
       "custo": "{3} {G}",
       "tipo": "Criatura - Grifo Aliado",
       "palavras_chave": "Voar",
-      "texto": "{W} {T} : Procure por uma carta de floresta ou planicie em seu grimório, coloque no campo de batalha, depois embaralhe seu grimório.",
+      "texto": "{W}, {T}: Procure em seu grimório por um card de Floresta ou Planície, coloque-o no campo de batalha e depois embaralhe.",
       "poder": 3,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Do alto, ele escolhe onde a próxima terra nasce.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6217,7 +6217,7 @@
     },
     {
       "id": "AU-G-023",
-      "nome": "Grifo da Planicie",
+      "nome": "Grifo da Planície",
       "aba_origem": "G",
       "raridade": "C",
       "cor": "W",
@@ -6225,11 +6225,11 @@
       "custo": "{3} {W}",
       "tipo": "Criatura - Grifo Aliado",
       "palavras_chave": "Voar",
-      "texto": "{W} {T}: A criatura alvo que você controla ganha voar e +1/+1 até o final do turno",
+      "texto": "{W}, {T}: A criatura alvo que você controla ganha Voar e +1/+1 até o fim do turno.",
       "poder": 3,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ele empresta o céu a quem só sabe andar.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6260,11 +6260,11 @@
       "custo": "{3} {U}",
       "tipo": "Criatura - Grifo Aliado",
       "palavras_chave": "Voar",
-      "texto": "Quando entra use Vidência 1, depois compre uma carta. {W} {T} : Vidência 1",
+      "texto": "Quando esta criatura entrar, use Vidência 1 e depois compre um card.\n{W}, {T}: Vidência 1.",
       "poder": 3,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Do alto do porto, ele lê o que vem antes de ancorar.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6295,11 +6295,11 @@
       "custo": "{4}",
       "tipo": "Criatura - Grifo Aliado",
       "palavras_chave": "Voar",
-      "texto": "Quando um grifo que você controla entrar no campo de batalha, todas as suas criaturas com voar ganham +1/+1 até o final do turno. Todos os grifos que você controla tem Formar Bando",
+      "texto": "Toda vez que um Grifo entrar no campo de batalha sob seu controle, as criaturas que você controla com Voar ganham +1/+1 até o fim do turno.\nOs Grifos que você controla têm Formar Bando.",
       "poder": 3,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Sozinho, um grifo é uma águia grande. Em bando, é uma sentença.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6330,11 +6330,11 @@
       "custo": "{2} {W} {U}",
       "tipo": "Criatura - Grifo Aliado",
       "palavras_chave": "Voar, Iniciativa, Lampejo",
-      "texto": "Quando Grifo da neve entra, ele Acoberta.",
+      "texto": "Quando esta criatura entrar, ela acoberta. (Compre um card e depois descarte um card. Se você descartar um card que não seja um terreno, coloque um marcador +1/+1 nesta criatura.)",
       "poder": 3,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Na neve de Borélia, o branco de cima e o branco de baixo são o mesmo grifo.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6365,11 +6365,11 @@
       "custo": "{2} {W} {G}",
       "tipo": "Criatura - Grifo Aliado",
       "palavras_chave": "Voar, Vigilância, Atropelar",
-      "texto": "Quando Grifo da Selva entra, você pode colocar um terreno de sua mão no campo de batalha.",
+      "texto": "Quando esta criatura entrar, você pode colocar um card de terreno de sua mão no campo de batalha.",
       "poder": 3,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ele não pousa na selva. A selva se abre pra ele pousar.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6400,11 +6400,11 @@
       "custo": "{2} {U} {G}",
       "tipo": "Criatura - Grifo Aliado",
       "palavras_chave": "Voar, Lampejo, Atropelar",
-      "texto": "Quando Grifo da selva entra, você pode comprar um card para cada grifo que você controla.",
+      "texto": "Quando esta criatura entrar, você pode comprar um card para cada Grifo que você controla.",
       "poder": 3,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Da serra, ele conta o bando inteiro — e chama cada um pelo nome.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6434,12 +6434,12 @@
       "cmc": 4,
       "custo": "{2} {W} {R}",
       "tipo": "Criatura - Grifo Aliado",
-      "palavras_chave": "Voar, Vigilância, Ìmpeto",
-      "texto": "Quando grifo da montanha entra, compre dois cards depois descarte um card.",
+      "palavras_chave": "Voar, Vigilância, Ímpeto",
+      "texto": "Quando esta criatura entrar, compre dois cards e depois descarte um card.",
       "poder": 3,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ele desce da montanha voando baixo e sem bagagem: o que pesa, fica pelo caminho.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6470,11 +6470,11 @@
       "custo": "{2} {U} {R}",
       "tipo": "Criatura - Grifo Aliado",
       "palavras_chave": "Voar, Lampejo, Ímpeto",
-      "texto": "Quando grifo do Penhasco entra, use vidência 1, depois compre um card e descarte um card.",
+      "texto": "Quando esta criatura entrar, use Vidência 1. Depois, compre um card e descarte um card.",
       "poder": 3,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ele mora onde o vento decide quem voa.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6505,11 +6505,11 @@
       "custo": "{2} {R} {G}",
       "tipo": "Criatura - Grifo Aliado",
       "palavras_chave": "Voar, Ímpeto, Atropelar",
-      "texto": "Guando grifo da ravina entra, ele luta com uma criatura que o oponente alvo controla.",
+      "texto": "Quando esta criatura entrar, ela luta com a criatura alvo que um oponente controla.",
       "poder": 3,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Na ravina, ele não pede passagem. Ele abre.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -6532,7 +6532,7 @@
     },
     {
       "id": "AU-G-032",
-      "nome": "Canion dos Grifos",
+      "nome": "Cânion dos Grifos",
       "aba_origem": "G",
       "raridade": "R",
       "cor": "Terreno",
@@ -6540,11 +6540,11 @@
       "custo": "0",
       "tipo": "Terreno",
       "palavras_chave": null,
-      "texto": "{T} Adiciona {1} a sua reserva de mana. {T} Desvire um grifo que você controla, ele ganha +1/+1 até o final do turno.",
+      "texto": "{T}: Adicione {C}.\n{T}: Desvire um Grifo alvo. Ele ganha +1/+1 até o fim do turno.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Cada parede do cânion é um ninho. Cada ninho, um sentinela.",
       "artista": null,
       "arte": {
         "arquivo": null,
@@ -8970,6 +8970,847 @@
         }
       },
       "fontes": []
+    },
+    {
+      "id": "AU-G-033",
+      "nome": "Veneno",
+      "aba_origem": "G",
+      "raridade": "C",
+      "cor": "G",
+      "cmc": 3,
+      "custo": "{1}{G}{G}",
+      "tipo": "Encantamento - Aura",
+      "palavras_chave": null,
+      "texto": "Encantar criatura\nToda vez que a criatura encantada bloquear ou for bloqueada por uma criatura que não seja uma Barreira, destrua a outra criatura no final do combate.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-034",
+      "nome": "Isca",
+      "aba_origem": "G",
+      "raridade": "I",
+      "cor": "G",
+      "cmc": 3,
+      "custo": "{1}{G}{G}",
+      "tipo": "Encantamento - Aura",
+      "palavras_chave": null,
+      "texto": "Encantar criatura\nTodas as criaturas aptas a bloquear a criatura encantada o fazem.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-035",
+      "nome": "Crescimento Virente",
+      "aba_origem": "G",
+      "raridade": "C",
+      "cor": "G",
+      "cmc": 1,
+      "custo": "{G}",
+      "tipo": "Encantamento - Aura",
+      "palavras_chave": null,
+      "texto": "Encantar terreno\nToda vez que o terreno encantado for virado para gerar mana, seu controlador adiciona um {G} adicional.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-036",
+      "nome": "Crescimento Exuberante",
+      "aba_origem": "G",
+      "raridade": "C",
+      "cor": "G",
+      "cmc": 2,
+      "custo": "{1}{G}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "Procure em seu grimório por um card de terreno básico, coloque-o no campo de batalha virado e depois embaralhe.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-037",
+      "nome": "Neblina",
+      "aba_origem": "G",
+      "raridade": "C",
+      "cor": "G",
+      "cmc": 1,
+      "custo": "{G}",
+      "tipo": "Mágica Instantânea",
+      "palavras_chave": null,
+      "texto": "Previna todo o dano de combate que seria causado neste turno.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-038",
+      "nome": "Regenerar",
+      "aba_origem": "G",
+      "raridade": "C",
+      "cor": "G",
+      "cmc": 2,
+      "custo": "{1}{G}",
+      "tipo": "Mágica Instantânea",
+      "palavras_chave": null,
+      "texto": "Regenere a criatura alvo.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-039",
+      "nome": "Tranquilidade",
+      "aba_origem": "G",
+      "raridade": "C",
+      "cor": "G",
+      "cmc": 3,
+      "custo": "{2}{G}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "Destrua todos os encantamentos.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-040",
+      "nome": "Tsunami",
+      "aba_origem": "G",
+      "raridade": "I",
+      "cor": "G",
+      "cmc": 4,
+      "custo": "{3}{G}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "Destrua todas as Ilhas.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-041",
+      "nome": "Grimório Silvestre",
+      "aba_origem": "G",
+      "raridade": "R",
+      "cor": "G",
+      "cmc": 2,
+      "custo": "{1}{G}",
+      "tipo": "Encantamento",
+      "palavras_chave": null,
+      "texto": "No início de sua etapa de compra, você pode comprar dois cards adicionais. Se fizer isso, escolha dois cards em sua mão comprados neste turno. Para cada um daqueles cards, pague 4 pontos de vida ou coloque aquele card no topo de seu grimório.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-042",
+      "nome": "Berço de Géia",
+      "aba_origem": "G",
+      "raridade": "R",
+      "cor": "G",
+      "cmc": 0,
+      "custo": "",
+      "tipo": "Terreno Lendário",
+      "palavras_chave": null,
+      "texto": "{T}: Adicione {G} para cada criatura que você controla.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-043",
+      "nome": "Fortitude",
+      "aba_origem": "G",
+      "raridade": "C",
+      "cor": "G",
+      "cmc": 2,
+      "custo": "{1}{G}",
+      "tipo": "Encantamento - Aura",
+      "palavras_chave": null,
+      "texto": "Encantar criatura\nSacrifique uma Floresta: Regenere a criatura encantada.\nQuando esta Aura for colocada em um cemitério vinda do campo de batalha, devolva-a para a mão de seu dono.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-044",
+      "nome": "Armadura de Blanchwood",
+      "aba_origem": "G",
+      "raridade": "I",
+      "cor": "G",
+      "cmc": 3,
+      "custo": "{2}{G}",
+      "tipo": "Encantamento - Aura",
+      "palavras_chave": null,
+      "texto": "Encantar criatura\nA criatura encantada ganha +1/+1 para cada Floresta que você controla.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-045",
+      "nome": "Abundância",
+      "aba_origem": "G",
+      "raridade": "R",
+      "cor": "G",
+      "cmc": 4,
+      "custo": "{2}{G}{G}",
+      "tipo": "Encantamento",
+      "palavras_chave": null,
+      "texto": "Se você compraria um card, em vez disso, você pode escolher terreno ou não terreno e revelar cards do topo de seu grimório até revelar um card do tipo escolhido. Coloque aquele card em sua mão e coloque todos os outros cards revelados desta forma no fundo de seu grimório em qualquer ordem.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-046",
+      "nome": "Prêmio de Géia",
+      "aba_origem": "G",
+      "raridade": "C",
+      "cor": "G",
+      "cmc": 3,
+      "custo": "{2}{G}",
+      "tipo": "Feitiço",
+      "palavras_chave": null,
+      "texto": "Procure em seu grimório por até dois cards de Floresta, revele-os, coloque-os em sua mão e depois embaralhe.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-047",
+      "nome": "Calmaria",
+      "aba_origem": "G",
+      "raridade": "C",
+      "cor": "G",
+      "cmc": 2,
+      "custo": "{1}{G}",
+      "tipo": "Mágica Instantânea",
+      "palavras_chave": "Reciclar {2}",
+      "texto": "Previna todo o dano de combate que seria causado neste turno.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-048",
+      "nome": "Retaliação",
+      "aba_origem": "G",
+      "raridade": "I",
+      "cor": "G",
+      "cmc": 3,
+      "custo": "{2}{G}",
+      "tipo": "Encantamento",
+      "palavras_chave": null,
+      "texto": "As criaturas que você controla têm \"Toda vez que esta criatura for bloqueada por uma criatura, ela ganha +1/+1 até o fim do turno.\"",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "reprint-oracle"
+        }
+      ]
+    },
+    {
+      "id": "AU-L-030",
+      "nome": "Command Tower",
+      "aba_origem": "L",
+      "raridade": "C",
+      "cor": "Terreno",
+      "cmc": 0,
+      "custo": "",
+      "tipo": "Terreno",
+      "palavras_chave": null,
+      "texto": "{T}: Adicione um mana de qualquer cor da identidade de cor de seu comandante.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "L",
+          "linha": "pacote-27/12"
+        }
+      ]
+    },
+    {
+      "id": "AU-I-001",
+      "nome": "Sol Ring",
+      "aba_origem": "I",
+      "raridade": "I",
+      "cor": "I",
+      "cmc": 1,
+      "custo": "{1}",
+      "tipo": "Artefato",
+      "palavras_chave": null,
+      "texto": "{T}: Adicione {C}{C}.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "I",
+          "linha": "pacote-27/12"
+        }
+      ]
+    },
+    {
+      "id": "AU-I-002",
+      "nome": "Arcane Signet",
+      "aba_origem": "I",
+      "raridade": "C",
+      "cor": "I",
+      "cmc": 2,
+      "custo": "{2}",
+      "tipo": "Artefato",
+      "palavras_chave": null,
+      "texto": "{T}: Adicione um mana de qualquer cor da identidade de cor de seu comandante.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "I",
+          "linha": "pacote-27/12"
+        }
+      ]
+    },
+    {
+      "id": "AU-I-003",
+      "nome": "Pedra Mental",
+      "aba_origem": "I",
+      "raridade": "I",
+      "cor": "I",
+      "cmc": 2,
+      "custo": "{2}",
+      "tipo": "Artefato",
+      "palavras_chave": null,
+      "texto": "{T}: Adicione {C}.\n{1}, {T}, Sacrifique Pedra Mental: Compre um card.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "I",
+          "linha": "pacote-27/12"
+        }
+      ]
+    },
+    {
+      "id": "AU-I-004",
+      "nome": "Pedra Fellwar",
+      "aba_origem": "I",
+      "raridade": "I",
+      "cor": "I",
+      "cmc": 2,
+      "custo": "{2}",
+      "tipo": "Artefato",
+      "palavras_chave": null,
+      "texto": "{T}: Adicione um mana de qualquer cor que um terreno que um oponente controla possa produzir.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "I",
+          "linha": "pacote-27/12"
+        }
+      ]
+    },
+    {
+      "id": "AU-I-005",
+      "nome": "Mapa da Expedição",
+      "aba_origem": "I",
+      "raridade": "C",
+      "cor": "I",
+      "cmc": 1,
+      "custo": "{1}",
+      "tipo": "Artefato",
+      "palavras_chave": null,
+      "texto": "{2}, {T}, Sacrifique Mapa da Expedição: Procure em seu grimório por um card de terreno, revele-o, coloque-o em sua mão e depois embaralhe.",
+      "poder": null,
+      "resistencia": null,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "I",
+          "linha": "pacote-27/12"
+        }
+      ]
+    },
+    {
+      "id": "AU-I-006",
+      "nome": "Uma Coisa na Lua",
+      "aba_origem": "I",
+      "raridade": "E",
+      "cor": "I",
+      "cmc": 2,
+      "custo": "{2}",
+      "tipo": "Criatura - Horror",
+      "palavras_chave": "Defensor",
+      "texto": "Uma Coisa na Lua entra com quatro marcadores de selo.\nToda vez que você conjurar uma mágica instantânea ou um feitiço, remova um marcador de selo de Uma Coisa na Lua. Então, se ela não tiver marcadores de selo, transforme-a.",
+      "poder": 0,
+      "resistencia": 4,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "I",
+          "linha": "pacote-27/12"
+        }
+      ],
+      "dupla_face": true,
+      "par": "AU-I-007"
+    },
+    {
+      "id": "AU-I-007",
+      "nome": "Celene, a Niling Desperta",
+      "aba_origem": "I",
+      "raridade": "E",
+      "cor": "I",
+      "cmc": 0,
+      "custo": "",
+      "tipo": "Criatura Lendária - Niling",
+      "palavras_chave": "Voar, Indestrutível",
+      "texto": "Quando esta criatura se transformar em Celene, a Niling Desperta, devolva todas as criaturas que não sejam Niling para as mãos de seus donos.",
+      "poder": 20,
+      "resistencia": 20,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "I",
+          "linha": "pacote-27/12"
+        }
+      ],
+      "dupla_face": true,
+      "par": "AU-I-006"
+    },
+    {
+      "id": "AU-I-008",
+      "nome": "Gaia, o Niling do Mundo",
+      "aba_origem": "I",
+      "raridade": "E",
+      "cor": "I",
+      "cmc": 8,
+      "custo": "{8}",
+      "tipo": "Criatura Lendária - Niling",
+      "palavras_chave": "Atropelar",
+      "texto": "Gaia, o Niling do Mundo, não pode ser anulado.\nOs terrenos que você controla têm \"{T}: Adicione um mana de qualquer cor.\"\nToda vez que um Nephiling entrar no campo de batalha sob seu controle, compre um card.",
+      "poder": 8,
+      "resistencia": 8,
+      "lealdade": null,
+      "flavor": null,
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "I",
+          "linha": "pacote-27/12"
+        }
+      ]
+    },
+    {
+      "id": "AU-B-053",
+      "nome": "Noztermu, a Morte Primordial",
+      "aba_origem": "B",
+      "raridade": "M",
+      "cor": "B",
+      "cmc": 6,
+      "custo": "{4}{B}{B}",
+      "tipo": "Criatura Lendária - Nephiling",
+      "palavras_chave": "Voar, Toque Mortífero",
+      "texto": "Toda vez que uma criatura morrer, coloque um marcador de alma em Noztermu.\nVocê pode conjurar cartas de criatura a partir de qualquer cemitério. Elas custam {1} a menos para cada marcador de alma em Noztermu.",
+      "poder": 6,
+      "resistencia": 6,
+      "lealdade": null,
+      "flavor": "O primeiro nome da morte não se pronuncia. Sussurra-se.",
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "B",
+          "linha": "pacote-27/12"
+        }
+      ]
+    },
+    {
+      "id": "AU-G-049",
+      "nome": "Cedric, o Guardião da Luz",
+      "aba_origem": "G",
+      "raridade": "M",
+      "cor": "WUG",
+      "cmc": 5,
+      "custo": "{2}{W}{U}{G}",
+      "tipo": "Criatura Lendária - Humano Cavaleiro",
+      "palavras_chave": "Iniciativa, Vigilância",
+      "texto": "Toda vez que Cedric, o Guardião da Luz, atacar, desvire cada outra criatura que você controla que esteja atacando. As criaturas atacantes que você controla ganham +1/+1 até o fim do turno para cada criatura que você controla.\nToda vez que Cedric, o Guardião da Luz, causar dano de combate a um jogador, compre um card.",
+      "poder": 4,
+      "resistencia": 5,
+      "lealdade": null,
+      "flavor": "Quando ele levanta a espada, a Príncia inteira se levanta com ele.",
+      "artista": null,
+      "arte": {
+        "arquivo": null,
+        "status": "pendente",
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "fontes": [
+        {
+          "aba": "G",
+          "linha": "pacote-27/12"
+        }
+      ]
     }
   ]
 }

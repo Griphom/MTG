@@ -838,7 +838,7 @@ def render(carta, arte_path, saida, foco_y=None):
         d.text(((x0p + x1p)/2 - tw/2 - bbox[0], (y0p + y1p)/2 - th/2 - bbox[1]), pt,
                font=f_pt, fill=(255, 252, 240, 255))
     # rodapé preto curvo + créditos
-    faixa_rodape(card)
+    faixa_rodape(card, identidade(carta))
     d = ImageDraw.Draw(card)
     f_rod = ImageFont.truetype(SANS, 22)
     artista = carta.get("artista") or "Falco"
