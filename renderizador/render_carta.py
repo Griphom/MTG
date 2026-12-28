@@ -333,6 +333,11 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
     # reforcada ~193, solida ~236 — legibilidade sobre artes claras/vitrais
     alfa_base = {"normal": 132, "reforcada": 185, "solida": 228}.get(
         str(carta.get("caixa") or "normal").lower(), 132)
+    if carta.get("caixa_alpha") is not None:
+        try:  # opacidade manual 0-100 da Bancada vence o degrau
+            alfa_base = max(0, min(239, int(round(float(carta["caixa_alpha"]) * 2.55)) - 8))
+        except (TypeError, ValueError):
+            pass
     c_ini, c_fim, _ = tinta(ids)
     for xx in range(x1-x0):
         t = xx / max(1, (x1-x0)-1)
