@@ -1,0 +1,65 @@
+[
+  {
+    "id": "AU-W-023",
+    "campo": "texto",
+    "de": "Exile todas as criaturas, todos os artefatos e todos os encantamentos no campo de batalha.\nDepois, cada jogador coloca 3 fichas de Cidadão 1/1 no campo de batalha.",
+    "para": "Exile todas as criaturas, todos os artefatos e todos os encantamentos no campo de batalha.\nDepois, cada jogador coloca 3 fichas de criatura Cidadão branca 1/1 no campo de batalha.",
+    "motivo": "Cidadao branco 1/1 (ele reeditou a carta; entrada que faltou do patch de tokens)"
+  },
+  {
+    "id": "AU-U-037",
+    "campo": "texto",
+    "de": "A criatura equipada tem Proteção contra o Vermelho e +X/+X, onde X é o número de Elementais que você controla.\n{W}{R}, {T}: No início da etapa de combate deste turno, crie uma ficha de Elemental de Lava incolor 3/1 com Ímpeto.\nEquipar {5}\nEquipar Aliado {2}",
+    "para": "A criatura equipada tem Proteção contra o Vermelho e +X/+X, onde X é o número de Elementais que você controla.\n{W}{R}, {T}: No início da etapa de combate deste turno, crie uma ficha de Elemental de Lava incolor 1/1 com Ímpeto.\nEquipar {5}\nEquipar Aliado {2}",
+    "motivo": "Elemental padronizado 1/1 (decisao 28/12)"
+  },
+  {
+    "id": "AU-R-003",
+    "campo": "texto",
+    "de": "Quando entra, crie 2 fichas de Elemental incolor 3/1 com Ímpeto.\nQuando ataca, desvire 3 criaturas que você controla.\n{W}, {T}, Sacrifique um artefato: Procure em seu grimório por uma carta de equipamento, coloque em sua mão, depois embaralhe seu grimório.",
+    "para": "Quando entra, crie 2 fichas de Elemental incolor 1/1 com Ímpeto.\nQuando ataca, desvire 3 criaturas que você controla.\n{W}, {T}, Sacrifique um artefato: Procure em seu grimório por uma carta de equipamento, coloque em sua mão, depois embaralhe seu grimório.",
+    "motivo": "Elemental padronizado 1/1 (decisao 28/12)"
+  },
+  {
+    "id": "AU-R-004",
+    "campo": "texto",
+    "de": "A criatura equipada tem +X/+X, onde X é o número de Elementais que você controla.\n\nQuando a criatura equipada ataca, crie 3 fichas de Elemental incolor 3/1 com Ímpeto.\n\nEquipar {5}\n\nEquipar Guerreiro Rúnico {0}",
+    "para": "A criatura equipada tem +X/+X, onde X é o número de Elementais que você controla.\n\nQuando a criatura equipada ataca, crie 3 fichas de Elemental incolor 1/1 com Ímpeto.\n\nEquipar {5}\n\nEquipar Guerreiro Rúnico {0}",
+    "motivo": "Elemental padronizado 1/1 (decisao 28/12)"
+  },
+  {
+    "id": "AU-R-020",
+    "campo": "texto",
+    "de": "Quando entra, coloque X marcadores +1/+1 em Zekko, o preferido de Xander, onde X é o número de Elementais que você controla.\n{R}, {T}, Remova um marcador +1/+1 de Zekko, o preferido de Xander, Sacrifique um Goblin: Crie uma ficha de Elemental de Lava incolor 3/1 com Ímpeto.",
+    "para": "Quando entra, coloque X marcadores +1/+1 em Zekko, o preferido de Xander, onde X é o número de Elementais que você controla.\n{R}, {T}, Remova um marcador +1/+1 de Zekko, o preferido de Xander, Sacrifique um Goblin: Crie uma ficha de Elemental de Lava incolor 1/1 com Ímpeto.",
+    "motivo": "Elemental padronizado 1/1 (decisao 28/12)"
+  },
+  {
+    "id": "AU-R-025",
+    "campo": "texto",
+    "de": "Sacrifique uma Montanha: Erupção causa X pontos de dano a um jogador ou criatura alvo, onde X é o número de terrenos em todos os cemitérios. Escolha um —\n• Crie 2 fichas de criatura Elemental incolor 3/1 com Ímpeto.\n• Destrua um terreno alvo que um oponente controla.\n• Cause 5 pontos de dano a todas as criaturas sem Voar.\nSe ao final de qualquer turno você não controlar nenhum terreno, sacrifique Erupção.",
+    "para": "Sacrifique uma Montanha: Erupção causa X pontos de dano a um jogador ou criatura alvo, onde X é o número de terrenos em todos os cemitérios. Escolha um —\n• Crie 2 fichas de criatura Elemental incolor 1/1 com Ímpeto.\n• Destrua um terreno alvo que um oponente controla.\n• Cause 5 pontos de dano a todas as criaturas sem Voar.\nSe ao final de qualquer turno você não controlar nenhum terreno, sacrifique Erupção.",
+    "motivo": "Elemental padronizado 1/1 (decisao 28/12)"
+  },
+  {
+    "id": "AU-R-058",
+    "campo": "texto",
+    "de": "A Montanha Desperta causa 4 pontos de dano a cada criatura sem voar.\nCrie duas fichas de criatura Elemental incolor 3/1 com Atropelar e Ímpeto. Exile-as no início da próxima etapa final.",
+    "para": "A Montanha Desperta causa 4 pontos de dano a cada criatura sem voar.\nCrie duas fichas de criatura Elemental incolor 1/1 com Atropelar e Ímpeto. Exile-as no início da próxima etapa final.",
+    "motivo": "Elemental padronizado 1/1 (decisao 28/12)"
+  },
+  {
+    "id": "AU-B-011",
+    "campo": "flavor",
+    "de": "\"É apenas um receptáculo\" — Giliath.",
+    "para": "\"É apenas um receptáculo\" — Gilliat.",
+    "motivo": "Grafia do canone: Gilliat (autorizado 28/12)"
+  },
+  {
+    "id": "AU-B-014",
+    "campo": "nome",
+    "de": "Amon, O ceifador sinistro",
+    "para": "Amon, o ceifador sinistro",
+    "motivo": "Padronizar epiteto com minuscula (autorizado 28/12)"
+  }
+]

@@ -419,6 +419,7 @@ def desenha_escudo(d, x, y, w, h, fill, outline, largura=2):
     d.polygon(pts, fill=fill + (255,))
     d.line(pts + [pts[0]], fill=outline + (255,), width=largura, joint='curve')
 def caixa_planeswalker(card, carta, x0, y0, x1, y1, ids):
+    escurecer = 0.85  # fator do escudo de lealdade (mesmo padrao da faixa_rodape)
     d = ImageDraw.Draw(card)
     claro = cor_clara(ids, 1.0)[0]
     fundo = tuple(min(255, int(v * 0.45 + 140)) for v in claro)
