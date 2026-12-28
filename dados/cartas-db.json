@@ -6436,7 +6436,7 @@
       ],
       "power": 5.0,
       "caixa_estendida": true,
-      "caixa": "reforcada"
+      "caixa_alpha": 88
     },
     {
       "id": "AU-G-022",
