@@ -259,48 +259,66 @@ def barra(card, y0, y1, ids, alpha=242, lendaria=False, x0=14, x1=CARD_W-14):
 def tokenizar(texto):
     partes = re.split(r"(\{[^}]*\})", texto or "")
     toks = []
+    prof = 0  # profundidade de parênteses: trecho entre parênteses = texto de lembrete
     for p in partes:
         if p.startswith("{") and p.endswith("}"):
-            toks.append(("sym", p[1:-1]))
+            toks.append(("sym", p[1:-1], prof > 0))
         else:
             for w in p.split(" "):
                 if w:
-                    toks.append(("txt", w))
+                    rem = prof > 0 or w.startswith("(")
+                    toks.append(("txt", w, rem))
+                    prof = max(0, prof + w.count("(") - w.count(")"))
     return toks
 
-def quebrar(d, paragrafos, f, largura_max, ds):
-    """Retorna lista de linhas; cada linha é lista de tokens (tipo, valor, largura); None = quebra de parágrafo."""
+def quebrar(d, paragrafos, f, largura_max, ds, f_rem=None, ds_rem=None):
+    """Retorna lista de linhas; cada linha é lista de tokens (tipo, valor, largura, lembrete); None = quebra de parágrafo."""
+    if f_rem is None:
+        f_rem = f
+    if ds_rem is None:
+        ds_rem = ds
     linhas = []
     for pi, par in enumerate(paragrafos):
         linha = []; lw = 0
-        for tipo, val in tokenizar(par):
-            w = ds if tipo == "sym" else d.textlength(val, font=f)
-            esp = 0 if lw == 0 else d.textlength(" ", font=f)
+        for tipo, val, rem in tokenizar(par):
+            fu = f_rem if rem else f
+            w = (ds_rem if rem else ds) if tipo == "sym" else d.textlength(val, font=fu)
+            esp = 0 if lw == 0 else d.textlength(" ", font=fu)
             if lw > 0 and lw + esp + w > largura_max:
                 linhas.append(linha); linha = []; lw = 0; esp = 0
-            linha.append((tipo, val, w)); lw += esp + w
+            linha.append((tipo, val, w, rem)); lw += esp + w
         if linha:
             linhas.append(linha)
         if pi < len(paragrafos) - 1:
             linhas.append(None)
     return linhas
 
-def desenha_linhas(card, d, linhas, f, x0, y, largura_espaco, alt_linha, ds):
+def desenha_linhas(card, d, linhas, f, x0, y, largura_espaco, alt_linha, ds, f_rem=None, ds_rem=None):
+    # Texto de lembrete (entre parênteses): itálico 2pt menor, na mesma linha —
+    # pedido do Michel, 28/12: não confundir explicação de regra com o texto da carta.
+    if f_rem is None:
+        f_rem = f
+    if ds_rem is None:
+        ds_rem = ds
     for item in linhas:
         if item is None:
             y += 0; continue
         x = x0
         anterior = None
-        for tipo, val, w in item:
+        for tipo, val, w, rem in item:
+            fu = f_rem if rem else f
+            dsu = ds_rem if rem else ds
+            dy = 2 if rem else 0
+            esp = d.textlength(" ", font=fu)
             if tipo == "sym":
                 if x > x0:
-                    x += largura_espaco
-                card.alpha_composite(disco(val, ds), (int(x), int(y + (alt_linha - ds) / 2 - 3)))
-                x += ds
+                    x += esp
+                card.alpha_composite(disco(val, dsu), (int(x), int(y + (alt_linha - dsu) / 2 - 3 + dy)))
+                x += dsu
             else:
                 if x > x0 and not (anterior == "sym" and val.strip(".,;:!?") == "" and val):
-                    x += largura_espaco
-                d.text((x, y), val, font=f, fill=(250, 248, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 120))
+                    x += esp
+                d.text((x, y + dy), val, font=fu, fill=(250, 248, 240, 255), stroke_width=1, stroke_fill=(0, 0, 0, 120))
                 x += w
             anterior = tipo
         y += alt_linha
@@ -338,11 +356,13 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
         t_eff = tam - 1 if n_areas == 3 else tam   # 3 áreas: fonte -1pt
         f = ImageFont.truetype(SANS, t_eff)
         f_fl = ImageFont.truetype(SANS_ITALIC, t_eff - 2)
+        f_rem = f_fl
         ds = int(t_eff * 0.92)
+        ds_rem = int((t_eff - 2) * 0.92)
         alt = t_eff + 9
         largura_max = (x1 - x0) - 36
-        linhas_kw = quebrar(d, [kw], f, largura_max, ds) if kw else []
-        linhas_tx = quebrar(d, texto.split("\n"), f, largura_max, ds) if texto else []
+        linhas_kw = quebrar(d, [kw], f, largura_max, ds, f_rem, ds_rem) if kw else []
+        linhas_tx = quebrar(d, texto.split("\n"), f, largura_max, ds, f_rem, ds_rem) if texto else []
         if estendida and None in linhas_tx:
             linhas_tx.remove(None)  # compact top: no gap between the first two text paragraphs
         linhas_fl = quebrar(d, flavor.split(chr(10)), f_fl, largura_max, ds) if flavor else []
@@ -364,11 +384,11 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
     # carta de uma linha lê no meio, não no topo.
     y = y0 + max(13, ((y1 - y0) - total) / 2)
     if linhas_kw:
-        y = desenha_linhas(card, d, linhas_kw, f, x0 + 18, y, d.textlength(" ", font=f), alt, ds)
+        y = desenha_linhas(card, d, linhas_kw, f, x0 + 18, y, d.textlength(" ", font=f), alt, ds, f_rem, ds_rem)
         if linhas_tx and not estendida:
             y += 12
     if linhas_tx:
-        y = desenha_linhas(card, d, linhas_tx, f, x0 + 18, y, d.textlength(" ", font=f), alt, ds)
+        y = desenha_linhas(card, d, linhas_tx, f, x0 + 18, y, d.textlength(" ", font=f), alt, ds, f_rem, ds_rem)
     if linhas_fl and not linhas_kw and not linhas_tx:
         # vanilla: flavour sozinho, itálico e CENTRALIZADO na caixa
         h_fl = sum((alt - 2) if l is not None else 0 for l in linhas_fl)
@@ -377,9 +397,9 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
         for item in linhas_fl:
             if item is None:
                 y_fl += 0; continue
-            lw = sum(w for _, _, w in item) + esp * (len(item) - 1)
+            lw = sum(w for _, _, w, _r in item) + esp * (len(item) - 1)
             x = x0 + ((x1 - x0) - lw) / 2
-            for tipo, val, w in item:
+            for tipo, val, w, _rem in item:
                 if tipo == "sym":
                     card.alpha_composite(disco(val, ds), (int(x), int(y_fl + (alt - 2 - ds) / 2 - 3)))
                     x += ds + esp
