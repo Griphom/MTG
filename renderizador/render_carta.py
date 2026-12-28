@@ -329,12 +329,16 @@ def caixa_texto(card, carta, x0, y0, x1, y1, ids, estendida=False):
     # transparência (pedido do Michel, 23/12: alpha ~140)
     veil = Image.new("RGBA", (x1-x0, y1-y0), (0, 0, 0, 0))
     px = veil.load()
+    # degrau de opacidade por carta (campo "caixa" na Bancada): normal ~140,
+    # reforcada ~193, solida ~236 — legibilidade sobre artes claras/vitrais
+    alfa_base = {"normal": 132, "reforcada": 185, "solida": 228}.get(
+        str(carta.get("caixa") or "normal").lower(), 132)
     c_ini, c_fim, _ = tinta(ids)
     for xx in range(x1-x0):
         t = xx / max(1, (x1-x0)-1)
         cor = tuple(int(c_ini[k] + (c_fim[k] - c_ini[k]) * t) for k in range(3))
         for yy in range(y1-y0):
-            px[xx, yy] = cor + (int(132 + 16 * (yy / max(1, (y1-y0)-1))),)
+            px[xx, yy] = cor + (int(alfa_base + 16 * (yy / max(1, (y1-y0)-1))),)
     m = Image.new("L", veil.size, 0)
     ImageDraw.Draw(m).rounded_rectangle([0, 0, veil.size[0]-1, veil.size[1]-1], radius=14, fill=255)
     from PIL import ImageChops

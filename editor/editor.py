@@ -25,7 +25,7 @@ DOWNLOADS = Path.home() / "Downloads"
 CARD_W, CARD_H = 750, 1050
 CAMPOS = ["nome", "custo", "tipo", "raridade", "cor", "palavras_chave",
           "texto", "flavor", "poder", "resistencia", "lealdade",
-          "caixa_estendida", "moldura"]
+          "caixa_estendida", "moldura", "caixa"]
 
 _cache_crop = {}
 
@@ -242,6 +242,12 @@ class Handler(BaseHTTPRequestHandler):
                         if campo == "moldura" and valor == "":
                             c.pop("moldura", None)
                             continue
+                        if campo == "caixa":
+                            if valor not in ("reforcada", "solida"):
+                                c.pop("caixa", None)
+                                continue
+                            c["caixa"] = valor
+                            continue
                         c[campo] = valor
                 if "power" in corpo:
                     try:
@@ -397,7 +403,7 @@ input.pw{width:72px}
 .barra .val{width:70px;opacity:.85}
 </style></head><body>
 <header>
-<b>Bancada do Set</b><span class="peq">v1.7</span>
+<b>Bancada do Set</b><span class="peq">v1.8</span>
 <button id="btnVistaEditor" class="principal">Editor</button>
 <button id="btnVistaAnalise">Análise</button>
 <select id="filtroCor"></select>
@@ -463,6 +469,7 @@ input.pw{width:72px}
 </div>
 <label style="display:flex;gap:8px;align-items:center;margin-top:12px">
 <input id="f_bigbox" type="checkbox" style="width:auto"> Caixa estendida (bigbox)</label>
+<label>Caixa de texto <select id="f_caixa"><option value="">Normal</option><option value="reforcada">Reforçada</option><option value="solida">Sólida</option></select></label>
 <div class="linha2" style="margin-top:12px">
 <button id="btnSalvar" class="principal">Salvar</button>
 <button id="btnSalvarRender" class="principal">Salvar e regenerar</button>
@@ -553,6 +560,7 @@ async function abrir(id){
   $("f_fantasma2").value=(atual.arte&&atual.arte.fantasma2)||1;
   $("vfan").textContent=$("f_fantasma").value; $("vfan2").textContent=$("f_fantasma2").value;
   $("f_bigbox").checked=!!atual.caixa_estendida;
+  $("f_caixa").value=atual.caixa||"";
   $("f_par").innerHTML=`<option value="">— sem par (uma face só) —</option>`+
     cartas.filter(x=>x.id!==atual.id).map(x=>`<option value="${x.id}" ${atual.par===x.id?"selected":""}>${x.id.replace("AU-","")} · ${x.nome}</option>`).join("");
   desenharLista(); atualizarCorte(); recarregarPreview(); atualizarDownloads();
@@ -575,6 +583,7 @@ function coletar(){
     palavras_chave:$("f_palavras").value.trim()||null,
     texto:$("f_texto").value, flavor:$("f_flavor").value||null,
     caixa_estendida:$("f_bigbox").checked,
+    caixa:$("f_caixa").value,
     fantasma:($("f_tipo").value||"").startsWith("Terreno")?parseFloat($("f_fantasma").value):null,
     fantasma2:($("boxFantasma2").style.display!=="none")?parseFloat($("f_fantasma2").value):null,
     foco:{x:parseFloat($("f_fx").value), y:parseFloat($("f_fy").value)}};
@@ -625,7 +634,7 @@ $("btnFolha").onclick=async()=>{
   $("selFolha").value=arquivo; $("novaFolha").value="";
   recarregarPreview();
 };
-// ---------- ABA ANÁLISE (v1.7) ----------
+// ---------- ABA ANÁLISE (v1.8) ----------
 const CORES_NOME={W:"Branco",U:"Azul",B:"Preto",R:"Vermelho",G:"Verde"};
 const CORES_HEX={Branco:"#e8e3c8",Azul:"#4a7fb5",Preto:"#5a5a5a",Vermelho:"#b5503f",Verde:"#4f8f57",Multicolor:"#b58a3f",Incolor:"#8a8378",Terrenos:"#7a6a53"};
 let aPowers={};
