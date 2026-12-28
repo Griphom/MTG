@@ -599,20 +599,26 @@ def render_terreno(carta, arte_path, saida):
     cx = int(art.size[0] * fx - CARD_W/2); cy = int(art.size[1] * fy - CARD_H/2)
     cx = max(0, min(art.size[0]-CARD_W, cx)); cy = max(0, min(art.size[1]-CARD_H, cy))
     card.paste(art.crop((cx, cy, cx+CARD_W, cy+CARD_H)), (0, 0))
-    # simbolos fantasma sobre a arte (tamanho ajustavel por carta na
-    # Bancada: arte.fantasma = escala, padrao 1.0 — pedido do Michel 27/12)
+    # simbolos fantasma sobre a arte — normalizados pela ALTURA, nao pela
+    # largura: os glifos tem proporcoes diferentes na fonte (a gota e alta
+    # e estreita, o sol e redondo); por largura a gota estourava nas duais
+    # (Michel mostrou na Tundra, 27/12). Escala individual por simbolo,
+    # ajustavel na Bancada: arte.fantasma e arte.fantasma2.
     letras = letras_basicas(carta)
-    escala_f = (carta.get("arte", {}).get("fantasma") or 1.0)
+    esc1 = (carta.get("arte", {}).get("fantasma") or 1.0)
+    esc2 = (carta.get("arte", {}).get("fantasma2") or 1.0)
     if len(letras) == 1:
-        pos = [(375, 500, int(430 * escala_f))]
+        alvos = [(375, 500, 460, esc1)]
     else:
-        pos = [(252, 500, int(320 * escala_f)), (498, 500, int(320 * escala_f))][:len(letras)]
-    for letra, (gx, gy, tam_g) in zip(letras, pos):
+        alvos = [(252, 500, 360, esc1), (498, 500, 360, esc2)][:len(letras)]
+    for letra, (gx, gy, alt, esc) in zip(letras, alvos):
+        glifo0 = silhouette(VETOR / f"{letra}.png", (12, 10, 8), 118)
+        f = (alt * esc) / glifo0.size[1]
+        tam = (max(1, int(glifo0.size[0] * f)), max(1, int(glifo0.size[1] * f)))
         halo = silhouette(VETOR / f"{letra}.png", (255, 250, 230), 55)
-        halo = halo.resize((tam_g + 14, int((tam_g + 14) * halo.size[1] / halo.size[0])), Image.LANCZOS)
+        halo = halo.resize((tam[0] + 16, tam[1] + 16), Image.LANCZOS)
         card.alpha_composite(halo, (gx - halo.size[0]//2, gy - halo.size[1]//2 + 4))
-        glifo = silhouette(VETOR / f"{letra}.png", (12, 10, 8), 118)
-        glifo = glifo.resize((tam_g, int(tam_g * glifo.size[1] / glifo.size[0])), Image.LANCZOS)
+        glifo = glifo0.resize(tam, Image.LANCZOS)
         card.alpha_composite(glifo, (gx - glifo.size[0]//2, gy - glifo.size[1]//2))
     # barra de nome (sem custo: terreno nao se conjura) — translucida e
     # nas cores que o terreno GERA (os tipos basicos), como as caixas das
