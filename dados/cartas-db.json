@@ -21,7 +21,7 @@
       "poder": 1,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "O vazio não apagará o que a luz forjou na hora mais escura.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-001.jpg",
@@ -36,7 +36,9 @@
           "aba": "W",
           "linha": 6
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-002",
@@ -52,7 +54,7 @@
       "poder": 2,
       "resistencia": 1,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Os amigos não são medidos por palavras, são considerados apenas por suas ações.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-002.jpg",
@@ -67,7 +69,9 @@
           "aba": "W",
           "linha": 7
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-003",
@@ -83,7 +87,7 @@
       "poder": 1,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Na dificuldade é que se vê a real liderança!",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-003.jpg",
@@ -98,7 +102,9 @@
           "aba": "W",
           "linha": 8
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-004",
@@ -114,7 +120,7 @@
       "poder": 1,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Espero não decepcionar. - Alaric",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-004.jpg",
@@ -129,7 +135,9 @@
           "aba": "W",
           "linha": 9
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-005",
@@ -160,7 +168,8 @@
           "aba": "W",
           "linha": 10
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-006",
@@ -191,7 +200,8 @@
           "aba": "W",
           "linha": 11
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-007",
@@ -222,7 +232,8 @@
           "aba": "W",
           "linha": 12
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-008",
@@ -253,7 +264,8 @@
           "aba": "W",
           "linha": 13
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-009",
@@ -284,7 +296,8 @@
           "aba": "W",
           "linha": 14
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-010",
@@ -315,7 +328,8 @@
           "aba": "W",
           "linha": 15
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-011",
@@ -346,7 +360,8 @@
           "aba": "W",
           "linha": 16
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-012",
@@ -378,7 +393,8 @@
           "linha": 17
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-013",
@@ -409,7 +425,8 @@
           "aba": "W",
           "linha": 18
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-014",
@@ -425,7 +442,7 @@
       "poder": 1,
       "resistencia": 5,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Elyria e Theon, vocês são o futuro da ordem. - Velmar Lotherin",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-014.jpg",
@@ -440,7 +457,9 @@
           "aba": "W",
           "linha": 19
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-015",
@@ -471,7 +490,8 @@
           "aba": "W",
           "linha": 20
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-016",
@@ -479,7 +499,7 @@
       "aba_origem": "W",
       "raridade": "M",
       "cor": "W",
-      "cmc": 4,
+      "cmc": 3,
       "custo": "{W}{W}{W}",
       "tipo": "Artefato Lendário",
       "palavras_chave": "Indestrutível, Refúgio 10 (Quando entrar, olhe os 10 cards do topo do seu grimório. Exile um deles voltado para baixo e coloque o resto no fundo do seu grimório em ordem aleatória.)",
@@ -502,7 +522,9 @@
           "aba": "W",
           "linha": 21
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": true
     },
     {
       "id": "AU-W-017",
@@ -514,7 +536,7 @@
       "custo": "{1}{W}",
       "tipo": "Artefato Lendário - Equipamento",
       "palavras_chave": "Indestrutível",
-      "texto": "A criatura equipada ganha +0/+3 e Vigilância. {W}{W}{W}: Exile Bengala de Velmar. Procure um card de artefato em seu grimório, coloque-o em sua mão e embaralhe. Equipar {2}",
+      "texto": "A criatura equipada ganha +0/+3 e Vigilância. {W}{W}{W}: Exile Bengala de Velmar. Procure um card de artefato em seu grimório, coloque-o em sua mão e embaralhe. \nEquipar {2}",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -533,7 +555,9 @@
           "aba": "W",
           "linha": 22
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-018",
@@ -564,7 +588,8 @@
           "aba": "W",
           "linha": 23
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-019",
@@ -576,7 +601,7 @@
       "custo": "{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "Escolha um — • Você ganha 2 de vida; ou • Ilumine causa 3 de dano à criatura alvo atacante ou bloqueadora.",
+      "texto": "Escolha um:\n• Você ganha 2 de vida.\n• Ilumine causa 3 de dano à criatura alvo atacante ou bloqueadora.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -596,7 +621,8 @@
           "linha": 24
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-020",
@@ -608,7 +634,7 @@
       "custo": "{W}{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "Escolha um — • Você ganha 3 de vida; ou • Exile a criatura alvo Preta.",
+      "texto": "Escolha um:\n• Você ganha 3 pontos de vida.\n• Exile a criatura alvo Preta.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -627,7 +653,9 @@
           "aba": "W",
           "linha": 25
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-021",
@@ -639,7 +667,7 @@
       "custo": "{1}{W}{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "Escolha um — • As criaturas atacantes que você controla ganham +X/+0 até o final do turno, onde X é a maior resistência entre as criaturas que você controla; ou • As criaturas atacantes que seus oponentes controlam ganham -0/-X até o final do turno, onde X é o maior poder entre as criaturas que você controla.",
+      "texto": "Escolha um: \n• As criaturas atacantes que você controla ganham +X/+0 até o final do turno, onde X é a maior resistência entre as criaturas que você controla.\n• As criaturas atacantes que seus oponentes controlam ganham -0/-X até o final do turno, onde X é o maior poder entre as criaturas que você controla.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -658,7 +686,9 @@
           "aba": "W",
           "linha": 26
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": true
     },
     {
       "id": "AU-W-022",
@@ -689,7 +719,8 @@
           "aba": "W",
           "linha": 27
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-023",
@@ -701,7 +732,7 @@
       "custo": "{2}{W}{W}",
       "tipo": "Feitiço",
       "palavras_chave": null,
-      "texto": "Destrua todas as criaturas, todos os artefatos, todos os encantamentos. Depois cada jogador coloca 3 fichas de cidadão 1/1 em jogo.",
+      "texto": "Exile todas as criaturas, todos os artefatos e todos os encantamentos em jogo. \nDepois cada jogador coloca 3 fichas de cidadão 1/1 em jogo.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -720,7 +751,9 @@
           "aba": "W",
           "linha": 28
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-024",
@@ -732,7 +765,7 @@
       "custo": "{1}{W}{W}",
       "tipo": "Encantamento",
       "palavras_chave": null,
-      "texto": "Todas as criaturas que você controla ganham Salvaguarda 1 e +0/+1 enquanto Proteção da Luz estiver em jogo e você controlar dois ou mais artefatos. No início de sua manutenção, ganhe um ponto de vida.",
+      "texto": "Todas as criaturas que você controla ganham Salvaguarda 1 e +0/+1 enquanto Proteção da Luz estiver em jogo e você controlar dois ou mais artefatos. \nNo início de sua manutenção, ganhe um ponto de vida.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -751,7 +784,9 @@
           "aba": "W",
           "linha": 29
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-025",
@@ -763,11 +798,11 @@
       "custo": "{1}{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "Desvire uma criatura. Ela ganha +1/+2 até o final do turno.",
+      "texto": "Desvire uma criatura. \nEla ganha +1/+2 até o final do turno.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "\"Pela Luz!\" - Grito de guerra dos \nGuardiões da Luz.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-025.jpg",
@@ -782,7 +817,9 @@
           "aba": "W",
           "linha": 30
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-026",
@@ -813,7 +850,8 @@
           "aba": "W",
           "linha": 31
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-027",
@@ -844,7 +882,8 @@
           "aba": "W",
           "linha": 32
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-028",
@@ -856,7 +895,7 @@
       "custo": "{1}{W}",
       "tipo": "Feitiço",
       "palavras_chave": null,
-      "texto": "Escolha um — • Destrói a criatura com resistência 4 ou mais; ou • Destrói o encantamento alvo.",
+      "texto": "Escolha um: \n• Destrói a criatura com resistência 4 ou mais\n• Destrói o encantamento alvo.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -875,7 +914,9 @@
           "aba": "W",
           "linha": 33
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-029",
@@ -906,7 +947,8 @@
           "aba": "W",
           "linha": 34
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-030",
@@ -937,7 +979,8 @@
           "aba": "W",
           "linha": 35
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-031",
@@ -968,7 +1011,8 @@
           "aba": "W",
           "linha": 36
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-032",
@@ -980,7 +1024,7 @@
       "custo": "{W}{W}{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "Exile um artefato alvo que você controla. A criatura alvo ganha indestrutível e pode bloquear qualquer número de criaturas atacantes até o final do turno. Compre um card. Ganhe 3 pontos de vida.",
+      "texto": "Como parte do custo para conjurar essa magica, exile um artefato alvo que você controla. \nA criatura alvo ganha indestrutível e pode bloquear qualquer número de criaturas atacantes até o final do turno. \nCompre um card. \nGanhe 3 pontos de vida.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -999,7 +1043,9 @@
           "aba": "W",
           "linha": 37
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-033",
@@ -1011,7 +1057,7 @@
       "custo": "{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "Exile a criatura alvo que você controla, depois devolva-a ao campo de batalha sob o controle de seu dono. Rebote (Se você conjurar esta mágica da sua mão, exile-a conforme ela for resolvida. No início de sua próxima manutenção, você poderá conjurar este card do exílio sem pagar seu custo de mana.)",
+      "texto": "Exile a criatura alvo que você controla, depois devolva-a ao campo de batalha sob o controle de seu dono. \nRebote (Se você conjurar esta mágica da sua mão, exile-a conforme ela for resolvida. No início de sua próxima manutenção, você poderá conjurar este card do exílio sem pagar seu custo de mana.)",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -1030,7 +1076,9 @@
           "aba": "W",
           "linha": 38
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-034",
@@ -1042,7 +1090,7 @@
       "custo": "{1}{W}",
       "tipo": "Feitiço",
       "palavras_chave": null,
-      "texto": "Escolha um tipo de criatura. Coloque um marcador +1/+1 em cada criatura que você controla do tipo escolhido. Vidência 1.",
+      "texto": "Escolha um tipo de criatura. Coloque um marcador +1/+1 em cada criatura que você controla do tipo escolhido. \nVidência 1.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -1061,7 +1109,9 @@
           "aba": "W",
           "linha": 39
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-035",
@@ -1093,7 +1143,8 @@
           "linha": 40
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-036",
@@ -1105,7 +1156,7 @@
       "custo": "{2}{W}{W}",
       "tipo": "Magica Instantânea",
       "palavras_chave": null,
-      "texto": "Todas as criaturas que você controla ganham um marcador de escudo. Compre uma carta.",
+      "texto": "Todas as criaturas que você controla ganham um marcador de escudo. \nCompre uma carta.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -1125,7 +1176,8 @@
           "linha": 41
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-037",
@@ -1157,7 +1209,8 @@
           "linha": 42
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-038",
@@ -1173,7 +1226,7 @@
       "poder": 4,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "O caçador da imensidão.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-038.jpg",
@@ -1189,7 +1242,8 @@
           "linha": 43
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-039",
@@ -1201,7 +1255,7 @@
       "custo": "{3}{W}{W}",
       "tipo": "Criatura Lendária - Clérigo Aliado",
       "palavras_chave": "Apoio 2, Salvaguarda 3",
-      "texto": "Heróico - Toda vez que você conjura uma mágica em que o alvo é Íria Smidson, você ganha 2 pontos de vida e compra um card. No início de sua manutenção, se você tiver 21 ou mais pontos de vida, transforme Íria Smidson.",
+      "texto": "Heróico - Toda vez que você conjura uma mágica em que o alvo é Íria Smidson, você ganha 2 pontos de vida e compra um card. \nNo início de sua manutenção, se você tiver 21 ou mais pontos de vida, transforme Íria Smidson.",
       "poder": 4,
       "resistencia": 4,
       "lealdade": null,
@@ -1222,7 +1276,9 @@
         }
       ],
       "dupla_face": true,
-      "par": "AU-W-040"
+      "par": "AU-W-040",
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-040",
@@ -1230,11 +1286,11 @@
       "aba_origem": "W",
       "raridade": "R",
       "cor": "W",
-      "cmc": "VERSO",
-      "custo": null,
+      "cmc": 0,
+      "custo": "",
       "tipo": "Criatura Lendária - Clérigo",
       "palavras_chave": "Salvaguarda descarte um card",
-      "texto": "Quando Íria, a inquisidora da luz for transformada, Investigue. {W}, Vire uma criatura que você controla com poder X: Vire X criaturas alvo que seu oponente controla. {W}, {T}: Olhe o card do topo de seu grimório. Se for um card de artefato ou encantamento, você pode revelá-lo e colocá-lo em sua mão. Do contrário, você pode colocar aquele card no fundo de seu grimório.",
+      "texto": "Quando Íria, a inquisidora da luz for transformada, Investigue. \n{W}, Vire uma criatura que você controla com poder X: Vire X criaturas alvo que seu oponente controla. \n{W}, {T}: Olhe o card do topo de seu grimório. Se for um card de artefato ou encantamento, você pode revelá-lo e colocá-lo em sua mão. Do contrário, você pode colocar aquele card no fundo de seu grimório.",
       "poder": 5,
       "resistencia": 4,
       "lealdade": null,
@@ -1255,7 +1311,9 @@
         }
       ],
       "dupla_face": true,
-      "par": "AU-W-039"
+      "par": "AU-W-039",
+      "power": 5.0,
+      "caixa_estendida": true
     },
     {
       "id": "AU-W-041",
@@ -1267,7 +1325,7 @@
       "custo": "{3}{W}{W}",
       "tipo": "Criatura Lendária - Heladrin Clérigo Aliado",
       "palavras_chave": "Indestrutível, Vigilância",
-      "texto": "Quando entra escolha um tipo de criatura. Coloque um marcador +1/+1 em todas as criaturas do tipo escolhido que você controla. A primeira vez a cada turno que uma criatura que você controla morrer, olhe a carta do topo do seu grimório. Você pode conjurar magicas de criatura do topo do seu grimório se elas forem do tipo escolhido.",
+      "texto": "Quando entra escolha um tipo de criatura. Coloque um marcador +1/+1 em todas as criaturas do tipo escolhido que você controla. \nA primeira vez a cada turno que uma criatura que você controla morrer, olhe a carta do topo do seu grimório. \nVocê pode conjurar magicas de criatura do topo do seu grimório se elas forem do tipo escolhido.",
       "poder": 4,
       "resistencia": 4,
       "lealdade": null,
@@ -1286,7 +1344,9 @@
           "aba": "W",
           "linha": 46
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-042",
@@ -1297,8 +1357,8 @@
       "cmc": 10,
       "custo": "{7}{W}{W}{W}",
       "tipo": "Criatura Lendária - Heladrin Clérigo",
-      "palavras_chave": "Afinidade por artefatos, Indestrutível, Voar, Vigilância, Atropelar",
-      "texto": "Quando entra desvire todas as criaturas que você controla, coloque X marcadores +1/+1 em Íria, a energia radiante sendo X o numero de criaturas que você controla. Milagre {3}{W}{W} - Você pode conjurar Íria, a energia radiante se ela for a primeira carta que você comprar neste turno.",
+      "palavras_chave": "Afinidade por artefatos, Indestrutível, Vigilância",
+      "texto": "Quando entra desvire todas as criaturas que você controla, coloque X marcadores +1/+1 em Íria, a energia radiante sendo X o numero de criaturas que você controla. \nMilagre {1}{W}{W} - Você pode conjurar Íria, a energia radiante se ela for a primeira carta que você comprar neste turno.",
       "poder": 3,
       "resistencia": 4,
       "lealdade": null,
@@ -1317,7 +1377,9 @@
           "aba": "W",
           "linha": 47
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-043",
@@ -1350,7 +1412,8 @@
         }
       ],
       "dupla_face": true,
-      "par": "AU-W-044"
+      "par": "AU-W-044",
+      "power": 5.0
     },
     {
       "id": "AU-W-044",
@@ -1358,11 +1421,11 @@
       "aba_origem": "W",
       "raridade": "M",
       "cor": "B",
-      "cmc": null,
+      "cmc": 0,
       "custo": "Verso  Transformada",
       "tipo": "Criatura Lendária - Zumbi Clérigo",
       "palavras_chave": "Sombra, Salvaguarda Sacrifique uma criatura",
-      "texto": "Quando é transformada, descarte sua mão, depois, exile todos os cemitérios.O Poder e resistência de Elyria o Avatar do Vazio é igual ao Custo convertido de Mana de todos os cards exilados dessa maneira.",
+      "texto": "Quando é transformada, descarte sua mão, depois, exile todos os cemitérios.\nO Poder e resistência de Elyria o Avatar do Vazio é igual ao custo convertido de Mana de todos os cards exilados dessa maneira.",
       "poder": "*",
       "resistencia": "*",
       "lealdade": null,
@@ -1383,7 +1446,9 @@
         }
       ],
       "dupla_face": true,
-      "par": "AU-W-043"
+      "par": "AU-W-043",
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-045",
@@ -1395,7 +1460,7 @@
       "custo": "{1}{W}",
       "tipo": "Feitiço",
       "palavras_chave": null,
-      "texto": "Arregimente Aliados 2, Ganhe 2 pontos de vida.",
+      "texto": "Arregimente Aliados 2 \nGanhe 2 pontos de vida.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -1415,7 +1480,8 @@
           "linha": 50
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-046",
@@ -1447,7 +1513,8 @@
           "linha": 51
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-047",
@@ -1459,7 +1526,7 @@
       "custo": "{3}{W}{W}",
       "tipo": "Criatura Lendária - Paladino Aliado",
       "palavras_chave": "Vigilância",
-      "texto": "Quando entrar crie duas ficha de Clérigo Aliado 1/1. {W}, {t} Arregimente Aliados 2.",
+      "texto": "Quando entrar Arregimente Aliados 2. \n{W}, {t} Arregimente Aliados 1.",
       "poder": 2,
       "resistencia": 3,
       "lealdade": null,
@@ -1478,7 +1545,9 @@
           "aba": "W",
           "linha": 52
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-048",
@@ -1494,7 +1563,7 @@
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "\"Que a Luz nos acompanhe\" - Altimar Falcamar, fundador dos Guerreiros da Luz",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-048.jpg",
@@ -1510,7 +1579,8 @@
           "linha": 53
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-049",
@@ -1522,7 +1592,7 @@
       "custo": "{1}{W}",
       "tipo": "Encantamento",
       "palavras_chave": null,
-      "texto": "{W} :Previna todo o dano proveniente de uma fonte branca que seria causado a você. {2} Reciclar (Descarte essa carta, compre uma carta)",
+      "texto": "{W} :Previna todo o dano proveniente de uma fonte branca que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -1541,7 +1611,9 @@
           "aba": "W",
           "linha": 54
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-050",
@@ -1553,7 +1625,7 @@
       "custo": "{1}{W}",
       "tipo": "Encantamento",
       "palavras_chave": null,
-      "texto": "{W} :Previna todo o dano proveniente de uma fonte azul que seria causado a você. {2} Reciclar (Descarte essa carta, compre uma carta)",
+      "texto": "{W} :Previna todo o dano proveniente de uma fonte azul que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -1572,7 +1644,9 @@
           "aba": "W",
           "linha": 55
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-051",
@@ -1584,7 +1658,7 @@
       "custo": "{1}{W}",
       "tipo": "Encantamento",
       "palavras_chave": null,
-      "texto": "{W} :Previna todo o dano proveniente de uma fonte preta que seria causado a você. {2} Reciclar (Descarte essa carta, compre uma carta)",
+      "texto": "{W} :Previna todo o dano proveniente de uma fonte preta que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -1603,7 +1677,9 @@
           "aba": "W",
           "linha": 56
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-052",
@@ -1615,7 +1691,7 @@
       "custo": "{1}{W}",
       "tipo": "Encantamento",
       "palavras_chave": null,
-      "texto": "{W} :Previna todo o dano proveniente de uma fonte vermelha que seria causado a você. {2} Reciclar (Descarte essa carta, compre uma carta)",
+      "texto": "{W} :Previna todo o dano proveniente de uma fonte vermelha que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -1634,7 +1710,9 @@
           "aba": "W",
           "linha": 57
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-053",
@@ -1646,7 +1724,7 @@
       "custo": "{1}{W}",
       "tipo": "Encantamento",
       "palavras_chave": null,
-      "texto": "{W} :Previna todo o dano proveniente de uma fonte verde que seria causado a você. {2} Reciclar (Descarte essa carta, compre uma carta)",
+      "texto": "{W} :Previna todo o dano proveniente de uma fonte verde que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -1665,7 +1743,9 @@
           "aba": "W",
           "linha": 58
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-054",
@@ -1677,7 +1757,7 @@
       "custo": "{1}{W}",
       "tipo": "Encantamento",
       "palavras_chave": null,
-      "texto": "{W} :Previna todo o dano proveniente de um artefato que seria causado a você. {2} Reciclar (Descarte essa carta, compre uma carta)",
+      "texto": "{W} :Previna todo o dano proveniente de um artefato que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -1696,7 +1776,9 @@
           "aba": "W",
           "linha": 59
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-055",
@@ -1708,7 +1790,7 @@
       "custo": "{1}{W}",
       "tipo": "Encantamento",
       "palavras_chave": null,
-      "texto": "{W} :Previna todo o dano proveniente de um terreno que seria causado a você. {2} Reciclar (Descarte essa carta, compre uma carta)",
+      "texto": "{W} :Previna todo o dano proveniente de um terreno que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -1727,7 +1809,9 @@
           "aba": "W",
           "linha": 60
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-056",
@@ -1743,7 +1827,7 @@
       "poder": 2,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Cobras não são as únicas ameaças no rio escuro. - Ditado da Vila Rocha Verde",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-056.jpg",
@@ -1762,7 +1846,9 @@
           "aba": "Ciclos",
           "linha": 5
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-W-057",
@@ -1797,7 +1883,8 @@
           "aba": "Ciclos",
           "linha": 6
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-W-058",
@@ -1813,7 +1900,7 @@
       "poder": 2,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Roubar, as vezes é a única opção de alguns!",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-W-058.jpg",
@@ -1833,7 +1920,8 @@
           "linha": 7
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-001",
@@ -1864,7 +1952,8 @@
           "aba": "U",
           "linha": 6
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-002",
@@ -1897,7 +1986,8 @@
         }
       ],
       "dupla_face": true,
-      "par": "AU-U-003"
+      "par": "AU-U-003",
+      "power": 5.0
     },
     {
       "id": "AU-U-003",
@@ -1906,11 +1996,11 @@
       "aba_origem": "U",
       "raridade": "M",
       "cor": "WUBRG",
-      "cmc": "NA",
+      "cmc": 0,
       "custo": "Verso Transformado",
       "tipo": "Criatura Lendária - Avatar",
       "palavras_chave": "Ímpeto, Indestrutível, Salvaguarda descarte 3 cards",
-      "texto": "O poder e a resistência de Zoroar são iguais ao número de terrenos em jogo.\nVocê não tem limite máximo de tamanho de mão.\n{X}{W}: O jogador alvo ganha X pontos de vida.\n{X}{U}: Compre X cards.\n{X}{B}, {T}: Devolva o card de criatura alvo do exílio ou de qualquer cemitério ao campo de batalha sob seu controle.\n{X}{R}, {T}: Cause X pontos de dano a qualquer alvo.\n{X}{G}: A criatura alvo ganha +X/+X até o final do turno.\nNo início da etapa final, se Zoroar estiver virado, exile-o e devolva-o transformado.",
+      "texto": "O poder e a resistência de Zoroar são iguais ao número de terrenos em jogo.\nVocê não tem limite máximo de tamanho de mão.\n\n{X}{W}: O jogador alvo ganha X pontos de vida.\n{X}{U}: Compre X cards.\n{X}{B}, {T}: Devolva o card de criatura alvo do exílio ou de qualquer cemitério ao campo de batalha sob seu controle.\n{X}{R}, {T}: Cause X pontos de dano a qualquer alvo.\n{X}{G}: A criatura alvo ganha +X/+X até o final do turno.\nNo início da etapa final, se Zoroar estiver virado, exile-o e devolva-o transformado.",
       "poder": "*",
       "resistencia": "*",
       "lealdade": null,
@@ -1931,7 +2021,8 @@
         }
       ],
       "dupla_face": true,
-      "par": "AU-U-002"
+      "par": "AU-U-002",
+      "power": 5.0
     },
     {
       "id": "AU-U-004",
@@ -1962,7 +2053,8 @@
           "aba": "U",
           "linha": 9
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-005",
@@ -1993,7 +2085,8 @@
           "aba": "U",
           "linha": 10
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-006",
@@ -2024,7 +2117,8 @@
           "aba": "U",
           "linha": 11
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-007",
@@ -2055,7 +2149,8 @@
           "aba": "U",
           "linha": 12
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-008",
@@ -2086,7 +2181,8 @@
           "aba": "U",
           "linha": 13
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-009",
@@ -2102,7 +2198,7 @@
       "poder": 1,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Soltar as amarras, içar velas, navegar com o vento!",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-009.jpg",
@@ -2117,7 +2213,9 @@
           "aba": "U",
           "linha": 14
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-010",
@@ -2129,11 +2227,11 @@
       "custo": "{1}{U}",
       "tipo": "Criatura - Cidadão",
       "palavras_chave": null,
-      "texto": "Esta criatura tripula Veículos como se seu poder fosse 1 a mais. {U}{T} Coloque um marcador +1/+1 em um Cidadão alvo.",
+      "texto": "Esta criatura tripula Veículos como se seu poder fosse 1 a mais. \n{U}{T} Coloque um marcador +1/+1 em um Cidadão alvo.",
       "poder": 1,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "A experiência só se adquire ao navegar!",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-010.jpg",
@@ -2148,7 +2246,9 @@
           "aba": "U",
           "linha": 15
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-011",
@@ -2179,7 +2279,8 @@
           "aba": "U",
           "linha": 16
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-012",
@@ -2210,7 +2311,8 @@
           "aba": "U",
           "linha": 17
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-013",
@@ -2226,7 +2328,7 @@
       "poder": 2,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Alguns pescadores, são melhores que os outros. ",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-013.jpg",
@@ -2241,7 +2343,9 @@
           "aba": "U",
           "linha": 18
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-014",
@@ -2257,7 +2361,7 @@
       "poder": 3,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Guardar o porto das runas, vigiar os pescadores, sempre rendem boas refeições.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-014.jpg",
@@ -2272,7 +2376,9 @@
           "aba": "U",
           "linha": 19
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-015",
@@ -2288,7 +2394,7 @@
       "poder": 8,
       "resistencia": 8,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Uma vez eu pesquei um do tamanho de um barco! - Zoroar, o pescador exagerado.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-015.jpg",
@@ -2303,7 +2409,9 @@
           "aba": "U",
           "linha": 20
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-016",
@@ -2319,7 +2427,7 @@
       "poder": 5,
       "resistencia": 5,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Melhor passar longe deste recife aqui! - Capitão Rosário, cartografo do Porto das Runas.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-016.jpg",
@@ -2334,7 +2442,9 @@
           "aba": "U",
           "linha": 21
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-017",
@@ -2350,7 +2460,7 @@
       "poder": 4,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ele nunca pega alguém que está seco! Com raras exceções.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-017.jpg",
@@ -2365,7 +2475,9 @@
           "aba": "U",
           "linha": 22
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-018",
@@ -2381,7 +2493,7 @@
       "poder": 1,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "A Príncia tem lugares turísticos que é melhor deixar para visitar outro dia.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-018.jpg",
@@ -2401,7 +2513,8 @@
           "linha": 8
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-019",
@@ -2417,7 +2530,7 @@
       "poder": 3,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ninguém vai dar falta desse peixe aqui, ou talvez, desse barco!",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-019.jpg",
@@ -2432,7 +2545,9 @@
           "aba": "U",
           "linha": 24
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-020",
@@ -2443,8 +2558,8 @@
       "cmc": 4,
       "custo": "{2}{U}{G}",
       "tipo": "Criatura - Cidadão Ladino",
-      "palavras_chave": null,
-      "texto": "Quando entra Luiz, o Regenerado Luta com uma criatura alvo que você não controla. {U}{T} Desvire outra criatura que você controla.",
+      "palavras_chave": "Atropelar",
+      "texto": "Quando entra Luiz, o Regenerado Luta com uma criatura alvo que você não controla. \n{U}{T} Desvire outra criatura que você controla.",
       "poder": 3,
       "resistencia": 4,
       "lealdade": null,
@@ -2464,7 +2579,8 @@
           "linha": 25
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-021",
@@ -2480,7 +2596,7 @@
       "poder": 3,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "O defensor da Príncia, o vigia do Pico Agudo. - Meleys, a matriarca.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-021.jpg",
@@ -2496,7 +2612,8 @@
           "linha": 26
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-022",
@@ -2527,7 +2644,8 @@
           "aba": "U",
           "linha": 27
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-023",
@@ -2539,11 +2657,11 @@
       "custo": "{U}",
       "tipo": "Mágica Instantânea",
       "palavras_chave": null,
-      "texto": "Vidência 1. Compre um card.",
+      "texto": "Vidência 1. \nCompre um card.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Muitos caminhos levam para os mesmos lugares, poucas escolhas realmente importam, especialmente se o destino é incerto.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-023.jpg",
@@ -2558,7 +2676,9 @@
           "aba": "U",
           "linha": 28
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-024",
@@ -2589,7 +2709,8 @@
           "aba": "U",
           "linha": 29
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-025",
@@ -2597,11 +2718,11 @@
       "aba_origem": "U",
       "raridade": "R",
       "cor": "U",
-      "cmc": "X+1",
+      "cmc": 1,
       "custo": "{X}{U}",
       "tipo": "Mágica Instantânea",
       "palavras_chave": null,
-      "texto": "Anule a mágica alvo a menos que seu controlador pague {X}. Se aquele jogador não o fizer, ele vira todos os terrenos com habilidades de mana que controla e perde toda a mana não gasta.",
+      "texto": "Anule a mágica alvo a menos que seu controlador pague {X}. \nSe aquele jogador não o fizer, ele vira todos os terrenos com habilidades de mana que controla e perde toda a mana não gasta.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -2620,7 +2741,9 @@
           "aba": "U",
           "linha": 30
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-026",
@@ -2651,7 +2774,8 @@
           "aba": "U",
           "linha": 31
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-027",
@@ -2682,7 +2806,8 @@
           "aba": "U",
           "linha": 32
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-028",
@@ -2714,7 +2839,8 @@
           "linha": 33
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-029",
@@ -2745,7 +2871,8 @@
           "aba": "U",
           "linha": 34
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-030",
@@ -2776,7 +2903,8 @@
           "aba": "U",
           "linha": 35
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-031",
@@ -2792,7 +2920,7 @@
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Nunca saia de casa sem saber essa mágica, especialmente em Parlac Taz! - Ima, mãe de Zoroar.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-031.jpg",
@@ -2808,7 +2936,8 @@
           "linha": 36
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-032",
@@ -2840,7 +2969,8 @@
           "linha": 37
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-033",
@@ -2871,7 +3001,8 @@
           "aba": "U",
           "linha": 38
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-034",
@@ -2883,7 +3014,7 @@
       "custo": "{1}{U}",
       "tipo": "Mágica Instantânea",
       "palavras_chave": null,
-      "texto": "Devolva a permanente alvo que você não controla e que não seja terreno para a mão de seu dono. Sobrecarga {6}{U} (Você pode conjurar esta mágica pagando seu custo de sobrecarga. Se fizer isso, substitua “a permanente alvo” em seu texto por “cada permanente”.)",
+      "texto": "Devolva a permanente alvo que você não controla e que não seja terreno para a mão de seu dono. \nSobrecarga {6}{U} (Você pode conjurar esta mágica pagando seu custo de sobrecarga. Se fizer isso, substitua “a permanente alvo” em seu texto por “cada permanente”.)",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -2903,7 +3034,8 @@
           "linha": 39
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-035",
@@ -2934,7 +3066,8 @@
           "aba": "U",
           "linha": 40
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-036",
@@ -2966,7 +3099,8 @@
           "linha": 41
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-037",
@@ -2977,8 +3111,8 @@
       "cmc": 0,
       "custo": "FICHA",
       "tipo": "Artefato Lendário - Equipamento",
-      "palavras_chave": "Equipar (5); Equipar Aliado (2)",
-      "texto": "A criatura equipada tem Proteção contra o Vermelho e +X/+X, onde X é o número de Elementais que você controla. {W}{R}, {T}: No início da etapa de combate deste turno, crie uma ficha de Elemental de Lava incolor 3/1 com Ímpeto.",
+      "palavras_chave": null,
+      "texto": "A criatura equipada tem Proteção contra o Vermelho e +X/+X, onde X é o número de Elementais que você controla. \n{W}{R}, {T}: No início da etapa de combate deste turno, crie uma ficha de Elemental de Lava incolor 3/1 com Ímpeto.\nEquipar {5}\nEquipar Aliado {2}",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -2998,7 +3132,8 @@
           "linha": 42
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-038",
@@ -3009,8 +3144,8 @@
       "cmc": 3,
       "custo": "{1}{U}{R}",
       "tipo": "Feitiço",
-      "palavras_chave": "Sacrifique X Pedras de Mana.",
-      "texto": "Cada jogador escolhe uma criatura, um artefato, um encantamento. Devolva todas as demais criaturas, artefatos e encantamentos para o topo do grimório de seus donos. Depois, cada jogador pode comprar até X cards.",
+      "palavras_chave": "Como parte do custo para conjurar Quebra de Mana sacrifique 1 Pedra de Mana.",
+      "texto": "Cada jogador escolhe uma criatura ou um artefato ou um encantamento. \nDevolva todas as demais criaturas, artefatos e encantamentos para o topo do grimório de seus donos.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -3029,7 +3164,9 @@
           "aba": "U",
           "linha": 43
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-039",
@@ -3040,8 +3177,8 @@
       "cmc": 4,
       "custo": "{2}{U}{U}",
       "tipo": "Encantamento",
-      "palavras_chave": null,
-      "texto": "Você não tem limites de cards na mão.\nVocê pode olhar a carta do topo de seu grimório a qualquer momento.\nSacrifique uma Pedra de Mana: Até o final do turno, você pode jogar um card do topo de seu grimório.",
+      "palavras_chave": "Você não tem limites de cards na mão.",
+      "texto": "Você pode olhar a carta do topo de seu grimório a qualquer momento.\n{U} Sacrifique uma Pedra de Mana: Até o final do turno, você pode jogar um card do topo de seu grimório.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -3061,7 +3198,8 @@
           "linha": 44
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-040",
@@ -3077,7 +3215,7 @@
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Novecentos, mil, dois mil anos, quem esta contando? - Zoroar, o aniversariante.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-040.jpg",
@@ -3092,7 +3230,9 @@
           "aba": "U",
           "linha": 45
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-U-041",
@@ -3108,7 +3248,7 @@
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Ele foi treinar com o maior mestre de todos os tempos, eu! - Zoroar, o modesto.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-041.jpg",
@@ -3124,7 +3264,8 @@
           "linha": 46
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-042",
@@ -3140,7 +3281,7 @@
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Esta aqui em algum lugar! Achei, se tivesse perdido esse cachimbo, não sei o que seria. - Zoroar, o acumulador.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-042.jpg",
@@ -3156,7 +3297,8 @@
           "linha": 47
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-043",
@@ -3173,7 +3315,7 @@
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "A Luz e o Vazio, \no bem e o mal, \na batalha de morte, \no confronto final. - Cancioneiro da Príncia",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-U-043.jpg",
@@ -3189,7 +3331,8 @@
           "linha": 48
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-044",
@@ -3222,7 +3365,8 @@
           "linha": 49
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-045",
@@ -3255,7 +3399,8 @@
           "linha": 50
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-046",
@@ -3287,7 +3432,8 @@
           "aba": "U",
           "linha": 51
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-U-047",
@@ -3320,7 +3466,8 @@
           "linha": 52
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-U-048",
@@ -3353,7 +3500,8 @@
           "linha": 53
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-001",
@@ -3365,7 +3513,7 @@
       "custo": "{1}{B}{B}",
       "tipo": "Criatura Lendaria - Espectro Bruxo",
       "palavras_chave": "Voar",
-      "texto": "{1} {B}, {T} Devolva para sua mão uma carta de criatura de seu cemitério.\n{B}, {T}, Sacrifique uma criatura: Olhe a mão do oponente alvo. Você pode escolher um card de artefato ou encantamento da mão dele. Aquele jogador descarta aquele card. Se você não o fizer, compre um card.\n{B} {B} Devolva Amon, o serviçal Amaldiçoado para a mão de seu dono.",
+      "texto": "{1} {B}, {T} Devolva para sua mão uma carta de criatura de seu cemitério.\n{B}, {T}, Sacrifique uma criatura: Olhe a mão do oponente alvo. Você pode escolher um card de artefato ou encantamento da mão dele. Aquele jogador pode descartar aquele card. Se ele não o fizer, você compra um card.\n{B} {B} Devolva Amon, o serviçal Amaldiçoado para a mão de seu dono.",
       "poder": 0,
       "resistencia": 5,
       "lealdade": null,
@@ -3376,7 +3524,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.44
+          "y": 0.485
         }
       },
       "fontes": [
@@ -3385,7 +3533,8 @@
           "linha": 6
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": true,
+      "power": 5.0
     },
     {
       "id": "AU-B-002",
@@ -3396,12 +3545,12 @@
       "cmc": 4,
       "custo": "{2}{B}{B}",
       "tipo": "Criatura Lendária - Heladrin Zumbi",
-      "palavras_chave": "Indestrutível",
-      "texto": "{B}, {T}: Adicione {B} {B} {B} à sua reserva de mana.\n{B}, {T}, Exile Príncipe Felipe, a profanação: Adicione {B} {B} {B} {B} {B} à sua reserva de mana. Ative esta habilidade somente como feitiço.\n{B}, {T}, Exile Príncipe Felipe, a profanação, Sacrifique cinco outras criaturas: Adicione dez manas {B} à sua reserva de mana. Ative esta habilidade como feitiço.",
+      "palavras_chave": "Resistência a Magia",
+      "texto": "{B}, {T}: Adicione {B} {B} {B}\n{B}, {T}, Sacrifique uma criatura: \nAdicione {B} {B} {B} {B} {B}.\n{B}, {T}, Sacrifique Príncipe Felipe, a profanação: \nAdicione {B} {B} {B} {B} {B} {B} {B} {B} {B} {B}.",
       "poder": 0,
       "resistencia": 1,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Enganar todos vocês, foi fácil! - Amon, o espectro de Ulgaz.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-002.jpg",
@@ -3417,19 +3566,20 @@
           "linha": 7
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-003",
       "nome": "Amon, o espectro de Ulgaz",
       "aba_origem": "B",
-      "raridade": "M",
+      "raridade": "R",
       "cor": "B",
       "cmc": 5,
       "custo": "{3}{B}{B}",
       "tipo": "Criatura Lendaria - Espectro Bruxo",
-      "palavras_chave": "Lampejo, Indestrutível, Voar, Toque Mortífero",
-      "texto": "Quando Amon, o espectro de Ulgaz, entrar no campo de batalha, descarte sua mão.\n{B}, {T}, Pague 2 pontos de vida: Compre três cards.\n{B}, {T}, Pague 3 pontos de vida: Devolva um card de artefato alvo de seu cemitério para sua mão.\n{B}, Pague 5 pontos de vida: Devolva Amon para a mão de seu dono.",
+      "palavras_chave": "Lampejo, Voar",
+      "texto": "Quando entra descarte sua mão.\nPague 2 pontos de vida: Compre três cards.\nPague 3 pontos de vida: Devolva um card de criatura ou artefato alvo de seu cemitério para sua mão.\nPague 5 pontos de vida: Devolva Amon para a mão de seu dono.",
       "poder": 5,
       "resistencia": 5,
       "lealdade": null,
@@ -3448,19 +3598,21 @@
           "aba": "B",
           "linha": 8
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-004",
       "nome": "O Filactério de Ulgaz",
       "aba_origem": "B",
-      "raridade": "M",
+      "raridade": "R",
       "cor": "B",
       "cmc": 3,
       "custo": "{B}{B}{B}",
       "tipo": "Artefato Lendário",
-      "palavras_chave": "Indestrutível",
-      "texto": "{B}, {T}, Sacrifique uma criatura: O jogador alvo sacrifica uma criatura.\n{B}, {T}, Sacrifique um artefato: O jogador alvo sacrifica um artefato.\n{B}, {T}, Exile o Filactério de Ulgaz: Exile todos os cemitérios. Até o final do turno, você pode conjurar qualquer uma das criaturas exiladas dessa maneira e pagar {B} para pagar por qualquer custo de mana. Criaturas conjuradas dessa maneira ganham Espectro além de seus outros tipos.",
+      "palavras_chave": null,
+      "texto": "{B}, {T}: Cada jogador sacrifica uma criatura.\n{B}, {T}: Cada jogador sacrifica um artefato.\n{B} {B} {B}, {T}, Exile o Filactério de Ulgaz e todos os cemitérios: Coloque no campo de batalha sob seu controle uma criatura ou artefato exilada desta maneira.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -3480,7 +3632,8 @@
           "linha": 9
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-005",
@@ -3513,7 +3666,8 @@
         }
       ],
       "dupla_face": true,
-      "par": "AU-B-006"
+      "par": "AU-B-006",
+      "power": 5.0
     },
     {
       "id": "AU-B-006",
@@ -3521,15 +3675,15 @@
       "aba_origem": "B",
       "raridade": "M",
       "cor": "B",
-      "cmc": null,
+      "cmc": 0,
       "custo": "VERSO",
       "tipo": "Terreno Artefato - Lendário",
       "palavras_chave": "Indestrutível",
-      "texto": "{T}: Adicione {B} {B} {B} a sua reserva de mana.\n{T}, Sacrifique uma criatura: Adiciona X manas {B} a sua reserva de mana onde X é igual ao Custo convertido de mana daquela criatura.",
+      "texto": "{B} {T}: Adicione {B} {B} {B}\n{B} {T}, Sacrifique uma criatura: \nAdiciona {B} {B} {B} {B} {B}",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "O Vazio se alimenta da dor e do sofrimento, da falta de esperança e da morte. - Gael Nurvir, o ancião eremita.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-006.jpg",
@@ -3537,7 +3691,8 @@
         "foco": {
           "x": 0.5,
           "y": 0.5
-        }
+        },
+        "fantasma": 1.0
       },
       "fontes": [
         {
@@ -3546,7 +3701,9 @@
         }
       ],
       "dupla_face": true,
-      "par": "AU-B-005"
+      "par": "AU-B-005",
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-007",
@@ -3557,8 +3714,8 @@
       "cmc": 3,
       "custo": "{B}{B}{B}",
       "tipo": "Artefato Lendário",
-      "palavras_chave": "Indestrutível",
-      "texto": "Quando O Caduceu Corrompido entrar, procure em seu grimório um card de criatura ou artefato e exile-o sob ele. Depois, embaralhe seu grimório.\nNo início de sua manutenção, perca 1 ponto de vida.\nSe sua vida for igual ou menor que 5, exile O Caduceu Corrompido e você pode jogar o card exilado sem pagar seu custo de mana.",
+      "palavras_chave": "Manutenção Cumulativa 1 ponto de vida.",
+      "texto": "Quando entra, triture 10 cartas, então exile uma criatura ou artefato de seu cemitério sob O Caduceu Corrompido.\nA qualquer momento em seu turno se sua vida for igual ou menor que 5, exile O Caduceu Corrompido: Coloque no campo de batalha sob seu controle a carta exilada sob O Caduceu Corrompido.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -3578,23 +3735,24 @@
           "linha": 12
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-008",
       "nome": "Ulgaz, o necromante",
       "aba_origem": "B",
-      "raridade": "M",
+      "raridade": "R",
       "cor": "B",
       "cmc": 10,
       "custo": "{7}{B}{B}{B}",
       "tipo": "Criatura Lendária - Nephiling",
       "palavras_chave": "Indestrutível",
-      "texto": "Ulgaz, o necromante, não desvira durante sua etapa de desvirar.\nQuando Ulgaz entrar, coloque os 10 cards do topo de seu grimório em seu cemitério.\nVocê pode jogar cards de seu cemitério como se estivessem em sua mão.\n{B}, Sacrifique uma criatura: Desvire Ulgaz, o necromante.\n{B}, Pague 10 pontos de vida: Embaralhe Ulgaz de volta em seu grimório.",
+      "texto": "Quando entra triture 10 cartas.\nVocê pode jogar cards de seu cemitério como se estivessem em sua mão.\n{B}, Sacrifique uma criatura: Desvire Ulgaz, o necromante.\n{B}, {T}: Cause 3 pontos de dano a uma criatura alvo.",
       "poder": 10,
       "resistencia": 10,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "O Rei do Vazio retornou! Regozigem-se! - Amon, o enlouquecido.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-008.jpg",
@@ -3609,7 +3767,9 @@
           "aba": "B",
           "linha": 13
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-009",
@@ -3620,12 +3780,12 @@
       "cmc": 5,
       "custo": "{3}{B}{B}",
       "tipo": "Artefato Lendário - Equipamento",
-      "palavras_chave": "Indestrutível",
-      "texto": "A criatura equipada tem Golpe Duplo e todas as criaturas aptas a bloquear a criatura equipada o fazem.\nA criatura equipada tem Sombra se o jogador defensor não controlar nenhum Paladino ou Clérigo.\nEquipar: Sacrifique uma criatura.\nEquipar Nephiling {0}.",
+      "palavras_chave": null,
+      "texto": "A criatura equipada tem Golpe Duplo.\n{B} {B}: A criatura equipada tem Sombra até o final do turno.\n{X} {B}: Todos os jogadores descartam X cartas.\nEquipar: Sacrifique uma criatura.\n",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Mestre? mestre, me ajude... mestre não! - Amon, o espectro consumido pelo vazio.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-009.jpg",
@@ -3640,19 +3800,21 @@
           "aba": "B",
           "linha": 14
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-010",
       "nome": "O Filactério de Aziel",
       "aba_origem": "B",
-      "raridade": "R",
+      "raridade": "M",
       "cor": "B",
       "cmc": 3,
-      "custo": "{2}{B}",
+      "custo": "{1}{B}{R}",
       "tipo": "Artefato Lendário",
-      "palavras_chave": "Indestrutível",
-      "texto": "{T}: Escolha uma criatura com o maior poder entre as criaturas que você controla e uma criatura que você não controla, Essas criaturas saem de fase enquanto o Filactério de Aziel estiver virado. Você pode optar por não desvirar o Filactério de Aziel durante sua fase de desvirar.",
+      "palavras_chave": "Resistência a magia",
+      "texto": "{B},{T}, Escolha uma criatura não ficha de cada jogador: \nEssas criaturas saem de fase enquanto o Filactério de Aziel estiver virado. \nVocê pode optar por não desvirar o Filactério de Aziel durante sua fase de desvirar.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -3672,7 +3834,8 @@
           "linha": 15
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-011",
@@ -3681,14 +3844,14 @@
       "raridade": "R",
       "cor": "WUBRG",
       "cmc": 5,
-      "custo": "{W}{U}{B}{R}{G}",
+      "custo": "{5}",
       "tipo": "Artefato Lendário - Equipamento",
-      "palavras_chave": "Indestrutível, Equipar {3}",
-      "texto": "A criatura equipada tem Vínculo com a Vida e:\n{W}, {T}: Ganhe X pontos de vida, onde X é igual à resistência da criatura equipada.\n{U}, {T}: Desvire uma criatura.\n{B}, {T}, Sacrifique uma criatura: O jogador alvo sacrifica uma criatura.\n{R}, {T}, Perca X pontos de vida: Cause X pontos de dano a qualquer alvo, onde X é o poder da criatura equipada.\n{G}, {T}: Adicione {X}, onde X é igual ao custo de mana convertido da criatura equipada.",
+      "palavras_chave": null,
+      "texto": "A criatura equipada tem Vínculo com a Vida e:\n{W}, {T}: Ganhe 2 pontos de vida.\n{U}, {T}: Vidência 2, Compre uma carta.\n{B}, {T}, Cada jogador sacrifica um artefato.\n{R}, {T}, Cause 2 pontos de dano a qualquer alvo.\n{G}, {T}: Adicione {W}{W} ou {U}{U} ou {R}{R}.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "É apenas um receptáculo - Giliath",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-011.jpg",
@@ -3704,7 +3867,8 @@
           "linha": 16
         }
       ],
-      "caixa_estendida": true
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-012",
@@ -3716,7 +3880,7 @@
       "custo": "{2}{B}",
       "tipo": "Artefato Lendário",
       "palavras_chave": null,
-      "texto": "{T} , Sacrifique uma criatura: Coloque X cartas do topo de seu grimório em seu cemitério, onde X é o poder da criatura sacrificada.",
+      "texto": "{B} {T} , Sacrifique uma criatura: Triture 3 cartas.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -3736,7 +3900,8 @@
           "linha": 17
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-013",
@@ -3748,11 +3913,11 @@
       "custo": "{2}{B}{B}",
       "tipo": "Artefato Lendário",
       "palavras_chave": null,
-      "texto": "{B}, {T}: Procure em seu grimório um card de artefato e exile-o sob O Sarcófago Profano.\n{B}, {T}, Sacrifique O  Sarcófago Profano: Cause X pontos de dano a um jogador ou criatura alvo, onde X é o custo de mana convertido do artefato exilado. Depois, coloque em sua mão o artefato exilado sob O Sarcófago Profano.",
+      "texto": "{X} {B} {T}, Sacrifique uma criatura: Cause X ponto de dano a todas as criaturas.\n{B} {T}, Sacrifique o Sarcófago Profano: Procure em seu grimório um card, revele-o e coloque em sua mão depois embaralhe.\n",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "A aura necrótica se espalha ao redor dele. - Gustavo, o Paladino perdido.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-013.jpg",
@@ -3767,23 +3932,25 @@
           "aba": "B",
           "linha": 18
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-014",
       "nome": "Amon, O ceifador sinistro",
       "aba_origem": "B",
-      "raridade": "I",
+      "raridade": "R",
       "cor": "B",
-      "cmc": 3,
-      "custo": "{1}{B}{B}",
+      "cmc": 2,
+      "custo": "{B}{B}",
       "tipo": "Criatura - Espectro Bruxo Zumbi",
-      "palavras_chave": "Toque Mortífero, Iniciativa enquanto ataca",
-      "texto": "Toda vez que Amon, o ceifador sinistro causa dano de combate, você pode pagar {B} se o fizer, crie uma ficha de Zumbi 2/2",
+      "palavras_chave": "Toque Mortífero, Iniciativa",
+      "texto": "Toda vez que uma criatura morrer, crie uma ficha de Zumbi 1/1 com Decomposto.\n{B}{B}: Coloque Amon, O ceifador sinistro no topo de seu grimório.",
       "poder": 1,
-      "resistencia": 3,
+      "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "A Gênese do vazio, não pode ser impedida! - Amon, o serviçal amaldiçoado.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-014.jpg",
@@ -3798,7 +3965,9 @@
           "aba": "B",
           "linha": 19
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-015",
@@ -3810,7 +3979,7 @@
       "custo": "{1}{B}",
       "tipo": "Criatura - Cidadão",
       "palavras_chave": null,
-      "texto": "Quando Cidadão da Capital morrer, crie uma ficha de Zumbi 2/2 com Decomposto.",
+      "texto": "Quando Cidadão da Capital morrer, crie uma ficha de Zumbi 1/1 com Decomposto.",
       "poder": 1,
       "resistencia": 1,
       "lealdade": null,
@@ -3829,7 +3998,9 @@
           "aba": "B",
           "linha": 20
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-016",
@@ -3845,7 +4016,7 @@
       "poder": 2,
       "resistencia": 1,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Bem vindos a Capital da Príncia.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-016.jpg",
@@ -3860,7 +4031,9 @@
           "aba": "B",
           "linha": 21
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-017",
@@ -3876,7 +4049,7 @@
       "poder": 1,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Viver nos esgotos não é para todos, mas existem alguns que aproveitam suas sombras.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-017.jpg",
@@ -3895,7 +4068,9 @@
           "aba": "Ciclos",
           "linha": 10
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-018",
@@ -3911,7 +4086,7 @@
       "poder": 2,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Nunca ande sozinho pela Capital à noite.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-018.jpg",
@@ -3930,23 +4105,25 @@
           "aba": "Ciclos",
           "linha": 11
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-019",
-      "nome": "Luiz, Ladrão e Assassino",
+      "nome": "Luiz, Líder dos Ladrões",
       "aba_origem": "B",
-      "raridade": "I",
+      "raridade": "R",
       "cor": "B",
       "cmc": 4,
       "custo": "{2}{B}{G}",
       "tipo": "Criatura - Cidadão Ladino",
       "palavras_chave": null,
-      "texto": "Quando Luiz, Ladrão e Assassino, for virado para atacar, você pode pagar {B}. Se o fizer, ele ganha Toque Mortífero até o final do turno.\n{G}, {T}: Luiz, Ladrão e Assassino, luta com uma criatura que você não controla.\n{B} {G}, {T}: Luiz causa dano a uma criatura que você não controla igual à soma do poder de todos os Ladinos que você controla.",
+      "texto": "{B}: O Ladino alvo que você controla ganha Toque Mortífero até o final do turno.\n{G}: O Ladino alvo que você controla ganha +1/+0 até o final do turno.\n{B} {G} {T}: O Ladino alvo que você controla, luta com uma criatura que você não controla.\n",
       "poder": 3,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Vamos nos divertir um pouco? - Luiz, Líder dos Ladrões.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-019.jpg",
@@ -3962,7 +4139,8 @@
           "linha": 24
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-020",
@@ -3978,7 +4156,7 @@
       "poder": 1,
       "resistencia": 2,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "A hospedagem mais barata de toda a Príncia!",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-020.jpg",
@@ -3993,7 +4171,9 @@
           "aba": "B",
           "linha": 25
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-021",
@@ -4005,11 +4185,11 @@
       "custo": "{B}",
       "tipo": "Criatura - Cidadão Cavaleiro",
       "palavras_chave": null,
-      "texto": "Toda Vez que um Cavaleiro Morre, você pode pagar {B} se o fizer coloque um marcador +1/-1 em Recruta da Guarda Real. Recruta da Guarda real não pode atacar sozinho",
+      "texto": "Toda Vez que uma criatura morre, você pode colocar um marcador +1/-1 em Recruta da Guarda Real. \nRecruta da Guarda real não pode atacar sozinho",
       "poder": 1,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Aqui na Capital, ensinamos pelo exemplo! - Sargento da Guarda Real",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-021.jpg",
@@ -4024,7 +4204,9 @@
           "aba": "B",
           "linha": 26
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-022",
@@ -4036,11 +4218,11 @@
       "custo": "{1}{B}",
       "tipo": "Criatura - Cidadão Cavaleiro",
       "palavras_chave": null,
-      "texto": "{T}, Sacrifique uma criatura: Procure em seu grimório ou cemitério um card de Marginal da Capital, coloque-o em sua mão e depois embaralhe.",
+      "texto": "{T}, Sacrifique uma criatura: Procure em seu grimório um card de Marginal da Capital, coloque-o em sua mão e depois embaralhe.",
       "poder": 2,
       "resistencia": 1,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Alguns irmãos querem se juntar e proteger os interesses da capital!",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-022.jpg",
@@ -4055,7 +4237,9 @@
           "aba": "B",
           "linha": 27
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-023",
@@ -4067,11 +4251,11 @@
       "custo": "{2}{B}",
       "tipo": "Criatura - Cidadão Cavaleiro",
       "palavras_chave": null,
-      "texto": "Toda vez que um Cavaleiro morrer, você pode pagar {B}. Se o fizer, procure em seu grimório ou cemitério um card de Recruta da Guarda Real, coloque-o em sua mão e depois embaralhe.",
+      "texto": "Toda vez que uma criatura morrer, procure em seu grimório um card de Recruta da Guarda Real, coloque-o em sua mão e depois embaralhe.\n\n{B} {T}: Desvire um outro Cavaleiro que você controla.",
       "poder": 2,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Apresente-se ao Serviço, Imediatamente.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-023.jpg",
@@ -4086,23 +4270,25 @@
           "aba": "B",
           "linha": 28
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-024",
       "nome": "Gustavo, o guia improvável",
       "aba_origem": "B",
-      "raridade": "R",
+      "raridade": "I",
       "cor": "WB",
       "cmc": 3,
       "custo": "{1}{W}{B}",
       "tipo": "Criatura - Cidadão",
       "palavras_chave": "Defensor",
-      "texto": "Quando entra, Investigue.{B} {T} A criatura alvo não pode ser bloqueada neste turno. {W} {T} Você pode transformar uma ficha de tesouro em uma ficha de comida.",
+      "texto": "Quando entra, Investigue.\n{B} {T}: A criatura alvo não pode ser bloqueada neste turno. \n{W} {T}: Você pode transformar uma ficha de tesouro em uma ficha de comida.",
       "poder": 1,
       "resistencia": 4,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Aprendi muitas coisas por aqui Cedric, algumas delas não me orgulho. - Gustavo, o Paladino perdido.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-024.jpg",
@@ -4117,7 +4303,9 @@
           "aba": "B",
           "linha": 29
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-025",
@@ -4129,7 +4317,7 @@
       "custo": "{1}{B}",
       "tipo": "Criatura - Cidadão Bruxo",
       "palavras_chave": null,
-      "texto": "{B} {T} descarte uma carta: Crie uma ficha de zumbi 2/2 com decomposto.",
+      "texto": "{B} {T}, Descarte uma carta: Crie uma ficha de Zumbi 1/1 com decomposto.\n{T}, Sacrifique uma criatura: \nAdicione {B} {B} {B}.\n{T}, Sacrifique Cultista de Amon: \nAdicione {B} {B} {B} {B} {B}.",
       "poder": 2,
       "resistencia": 2,
       "lealdade": null,
@@ -4149,7 +4337,8 @@
           "linha": 30
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-026",
@@ -4157,15 +4346,15 @@
       "aba_origem": "B",
       "raridade": "R",
       "cor": "WB",
-      "cmc": 4,
-      "custo": "{2}{W}{B}",
+      "cmc": 3,
+      "custo": "{1}{B}{B}",
       "tipo": "Criatura - Paladino",
-      "palavras_chave": null,
-      "texto": "Suas mágicas de artefato e encantamento têm Loucura {B}.\n{B}, Sacrifique um artefato: O jogador alvo sacrifica um artefato.",
-      "poder": 3,
+      "palavras_chave": "Loucura {B}{B}",
+      "texto": "{B} {B} {T}: Todas as suas mágicas ganham \nLoucura {B}{B} até o final do turno.\n{B} {T}: Todos os jogadores sacrificam um artefato.\n{B} {T}: Todos os jogadores descartam uma carta.\n{B} {T}: Todos os jogadores sacrificam uma criatura.",
+      "poder": 1,
       "resistencia": 3,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "O Vazio me consome! E eu acho lindo! - Amon, enlouquecido pelo vazio",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-026.jpg",
@@ -4180,7 +4369,9 @@
           "aba": "B",
           "linha": 31
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-027",
@@ -4192,7 +4383,7 @@
       "custo": "{B}",
       "tipo": "Mágica Instantânea",
       "palavras_chave": null,
-      "texto": "Como custo adicional para conjurar esta mágica, sacrifique uma criatura.\nAdicione {B} {B} {B}.\nCrie uma ficha de Zumbi 2/2 com Decomposto.",
+      "texto": "Como custo adicional para conjurar esta mágica, sacrifique uma criatura não ficha.\nAdicione {B} {B} {B} {B} {B}.\nCrie uma ficha de Zumbi 1/1 com Decomposto.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -4212,7 +4403,8 @@
           "linha": 32
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-028",
@@ -4224,11 +4416,11 @@
       "custo": "{1}{B}",
       "tipo": "Mágica Instantânea",
       "palavras_chave": null,
-      "texto": "Como custo adicional para conjurar esta mágica, sacrifique um artefato ou uma criatura.Compre dois cards e crie uma ficha de Tesouro. (Ela é um artefato com “{T}, sacrifique este artefato: Adicione um mana de qualquer cor”.)",
+      "texto": "Como custo adicional para conjurar esta mágica, sacrifique um artefato ou uma criatura.\nCompre dois cards e crie uma ficha de Tesouro.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "Quem pode por um preço em uma vida? Somente a morte tem esse direito.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-028.jpg",
@@ -4244,7 +4436,8 @@
           "linha": 33
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-029",
@@ -4275,7 +4468,8 @@
           "aba": "B",
           "linha": 34
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-030",
@@ -4306,7 +4500,8 @@
           "aba": "B",
           "linha": 35
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-031",
@@ -4338,7 +4533,8 @@
           "linha": 36
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-032",
@@ -4370,7 +4566,8 @@
           "linha": 37
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-033",
@@ -4382,7 +4579,7 @@
       "custo": "{2}{B}",
       "tipo": "Encantamento - Aura",
       "palavras_chave": null,
-      "texto": "A criatura encantada ganha Murchar (Se uma fonte com murchar causar dano em uma criatura, em vez de marcar o dano nela, coloque aquela quantidade de marcadores -1/-1 nessa criatura.). Toda vez que uma criatura que você controla morre, se alguma criatura possuir marcadores de -1/-1 em jogo. Ganhe X pontos de vida, onde X é o número de marcadores -1/-1 em jogo.",
+      "texto": "A criatura encantada ganha Murchar (Se uma fonte com murchar causar dano em uma criatura, em vez de marcar o dano nela, coloque aquela quantidade de marcadores -1/-1 nessa criatura.) \nToda vez que uma criatura que você controla morre, ganhe X pontos de vida, onde X é o número de marcadores -1/-1 em jogo.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -4401,7 +4598,9 @@
           "aba": "B",
           "linha": 38
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-034",
@@ -4432,7 +4631,8 @@
           "aba": "B",
           "linha": 39
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-035",
@@ -4463,7 +4663,9 @@
           "aba": "B",
           "linha": 40
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-036",
@@ -4495,7 +4697,8 @@
           "linha": 41
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-037",
@@ -4526,7 +4729,8 @@
           "aba": "B",
           "linha": 42
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-038",
@@ -4557,7 +4761,8 @@
           "aba": "B",
           "linha": 43
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-039",
@@ -4588,7 +4793,8 @@
           "aba": "B",
           "linha": 44
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-040",
@@ -4619,7 +4825,8 @@
           "aba": "B",
           "linha": 45
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-R-001",
@@ -4651,7 +4858,8 @@
           "linha": 6
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-002",
@@ -4683,7 +4891,8 @@
           "linha": 7
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-003",
@@ -4715,7 +4924,8 @@
           "linha": 8
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-004",
@@ -4738,7 +4948,7 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.54
+          "y": 0.415
         }
       },
       "fontes": [
@@ -4747,7 +4957,8 @@
           "linha": 9
         }
       ],
-      "caixa_estendida": true
+      "caixa_estendida": true,
+      "power": 5.0
     },
     {
       "id": "AU-R-005",
@@ -4779,7 +4990,8 @@
           "linha": 10
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-006",
@@ -4811,7 +5023,8 @@
           "linha": 11
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-007",
@@ -4843,7 +5056,8 @@
           "linha": 12
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-008",
@@ -4875,7 +5089,8 @@
           "linha": 13
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-009",
@@ -4907,7 +5122,8 @@
           "linha": 14
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-010",
@@ -4939,7 +5155,8 @@
           "linha": 15
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-011",
@@ -4971,7 +5188,8 @@
           "linha": 16
         }
       ],
-      "caixa_estendida": true
+      "caixa_estendida": true,
+      "power": 5.0
     },
     {
       "id": "AU-R-012",
@@ -5003,7 +5221,8 @@
           "linha": 17
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-013",
@@ -5035,7 +5254,8 @@
           "linha": 18
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-014",
@@ -5067,7 +5287,8 @@
           "linha": 19
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-015",
@@ -5099,7 +5320,8 @@
           "linha": 20
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-016",
@@ -5131,7 +5353,8 @@
           "linha": 21
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-017",
@@ -5163,7 +5386,8 @@
           "linha": 22
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-018",
@@ -5195,7 +5419,8 @@
           "linha": 23
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-019",
@@ -5227,7 +5452,8 @@
           "linha": 24
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-020",
@@ -5259,7 +5485,8 @@
           "linha": 25
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-021",
@@ -5291,7 +5518,8 @@
           "linha": 26
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-022",
@@ -5323,7 +5551,8 @@
           "linha": 27
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-023",
@@ -5355,7 +5584,8 @@
           "linha": 28
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-024",
@@ -5387,7 +5617,8 @@
           "linha": 29
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-025",
@@ -5419,7 +5650,8 @@
           "linha": 30
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-026",
@@ -5455,7 +5687,8 @@
           "linha": 12
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-027",
@@ -5491,7 +5724,8 @@
           "linha": 13
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-028",
@@ -5527,7 +5761,8 @@
           "linha": 14
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-G-001",
@@ -5558,7 +5793,8 @@
           "aba": "G",
           "linha": 5
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-002",
@@ -5589,7 +5825,8 @@
           "aba": "G",
           "linha": 6
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-003",
@@ -5620,7 +5857,8 @@
           "aba": "G",
           "linha": 7
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-004",
@@ -5651,7 +5889,8 @@
           "aba": "G",
           "linha": 8
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-005",
@@ -5682,7 +5921,8 @@
           "aba": "G",
           "linha": 9
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-006",
@@ -5713,7 +5953,8 @@
           "aba": "G",
           "linha": 10
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-007",
@@ -5744,7 +5985,8 @@
           "aba": "G",
           "linha": 11
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-008",
@@ -5775,7 +6017,8 @@
           "aba": "G",
           "linha": 12
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-009",
@@ -5806,7 +6049,8 @@
           "aba": "G",
           "linha": 13
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-010",
@@ -5837,7 +6081,8 @@
           "aba": "G",
           "linha": 14
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-011",
@@ -5868,7 +6113,8 @@
           "aba": "G",
           "linha": 15
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-012",
@@ -5899,7 +6145,8 @@
           "aba": "G",
           "linha": 16
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-013",
@@ -5930,7 +6177,8 @@
           "aba": "G",
           "linha": 17
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-014",
@@ -5961,7 +6209,8 @@
           "aba": "G",
           "linha": 18
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-015",
@@ -5992,7 +6241,8 @@
           "aba": "G",
           "linha": 19
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-016",
@@ -6023,7 +6273,8 @@
           "aba": "G",
           "linha": 20
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-017",
@@ -6054,7 +6305,8 @@
           "aba": "G",
           "linha": 21
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-018",
@@ -6085,7 +6337,8 @@
           "aba": "G",
           "linha": 22
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-019",
@@ -6116,7 +6369,8 @@
           "aba": "G",
           "linha": 23
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-020",
@@ -6147,7 +6401,8 @@
           "aba": "G",
           "linha": 24
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-021",
@@ -6166,11 +6421,11 @@
       "flavor": "Quando ele pousa, o exército se levanta.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-021.jpg",
+        "status": "baixada",
         "foco": {
-          "x": 0.5,
-          "y": 0.5
+          "x": 0.37,
+          "y": 0.43
         }
       },
       "fontes": [
@@ -6178,7 +6433,9 @@
           "aba": "G",
           "linha": 25
         }
-      ]
+      ],
+      "power": 5.0,
+      "caixa_estendida": true
     },
     {
       "id": "AU-G-022",
@@ -6213,7 +6470,8 @@
           "aba": "Ciclos",
           "linha": 22
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-023",
@@ -6248,7 +6506,8 @@
           "aba": "Ciclos",
           "linha": 23
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-024",
@@ -6283,7 +6542,8 @@
           "aba": "Ciclos",
           "linha": 24
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-025",
@@ -6318,7 +6578,8 @@
           "aba": "Ciclos",
           "linha": 25
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-026",
@@ -6353,7 +6614,8 @@
           "aba": "Ciclos",
           "linha": 26
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-027",
@@ -6388,7 +6650,8 @@
           "aba": "Ciclos",
           "linha": 27
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-028",
@@ -6423,7 +6686,8 @@
           "aba": "Ciclos",
           "linha": 28
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-029",
@@ -6458,7 +6722,8 @@
           "aba": "Ciclos",
           "linha": 29
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-030",
@@ -6493,7 +6758,8 @@
           "aba": "Ciclos",
           "linha": 30
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-031",
@@ -6528,7 +6794,8 @@
           "aba": "Ciclos",
           "linha": 31
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-032",
@@ -6567,7 +6834,8 @@
           "aba": "Ciclos",
           "linha": 32
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-001",
@@ -6598,7 +6866,8 @@
           "aba": "L",
           "linha": 6
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-002",
@@ -6629,7 +6898,8 @@
           "aba": "L",
           "linha": 7
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-003",
@@ -6660,7 +6930,8 @@
           "aba": "L",
           "linha": 8
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-004",
@@ -6691,7 +6962,8 @@
           "aba": "L",
           "linha": 9
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-005",
@@ -6722,7 +6994,8 @@
           "aba": "L",
           "linha": 10
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-006",
@@ -6753,7 +7026,8 @@
           "aba": "L",
           "linha": 11
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-007",
@@ -6784,7 +7058,8 @@
           "aba": "L",
           "linha": 12
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-008",
@@ -6815,7 +7090,8 @@
           "aba": "L",
           "linha": 13
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-009",
@@ -6846,7 +7122,8 @@
           "aba": "L",
           "linha": 14
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-010",
@@ -6877,7 +7154,8 @@
           "aba": "L",
           "linha": 15
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-011",
@@ -6908,7 +7186,8 @@
           "aba": "L",
           "linha": 16
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-012",
@@ -6939,7 +7218,8 @@
           "aba": "L",
           "linha": 17
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-013",
@@ -6970,7 +7250,8 @@
           "aba": "L",
           "linha": 18
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-014",
@@ -7001,7 +7282,8 @@
           "aba": "L",
           "linha": 19
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-Ciclos-001",
@@ -7032,7 +7314,8 @@
           "aba": "Ciclos",
           "linha": 9
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-Ciclos-002",
@@ -7063,7 +7346,8 @@
           "aba": "Ciclos",
           "linha": 15
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-041",
@@ -7099,7 +7383,8 @@
           "linha": 46
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-042",
@@ -7135,7 +7420,8 @@
           "linha": 47
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-043",
@@ -7166,7 +7452,8 @@
           "aba": "B",
           "linha": 48
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-044",
@@ -7202,7 +7489,8 @@
           "linha": 49
         }
       ],
-      "caixa_estendida": true
+      "caixa_estendida": true,
+      "power": 5.0
     },
     {
       "id": "AU-B-045",
@@ -7233,7 +7521,8 @@
           "aba": "B",
           "linha": 50
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-046",
@@ -7269,7 +7558,8 @@
           "linha": 51
         }
       ],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-B-047",
@@ -7300,7 +7590,8 @@
           "aba": "B",
           "linha": 52
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-048",
@@ -7331,7 +7622,8 @@
           "aba": "B",
           "linha": 53
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-049",
@@ -7362,7 +7654,8 @@
           "aba": "B",
           "linha": 54
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-050",
@@ -7393,7 +7686,8 @@
           "aba": "B",
           "linha": 55
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-051",
@@ -7424,7 +7718,8 @@
           "aba": "B",
           "linha": 56
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-052",
@@ -7455,7 +7750,8 @@
           "aba": "B",
           "linha": 57
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-R-029",
@@ -7482,7 +7778,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-030",
@@ -7509,7 +7806,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-031",
@@ -7536,7 +7834,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-032",
@@ -7563,7 +7862,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-033",
@@ -7590,7 +7890,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-034",
@@ -7617,7 +7918,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-035",
@@ -7644,7 +7946,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-036",
@@ -7671,7 +7974,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-037",
@@ -7698,7 +8002,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-038",
@@ -7725,7 +8030,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-039",
@@ -7752,7 +8058,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-040",
@@ -7779,7 +8086,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-041",
@@ -7806,7 +8114,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-042",
@@ -7833,7 +8142,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-043",
@@ -7860,7 +8170,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-044",
@@ -7887,7 +8198,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-045",
@@ -7914,7 +8226,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-046",
@@ -7941,7 +8254,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-047",
@@ -7968,7 +8282,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-048",
@@ -7995,7 +8310,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-049",
@@ -8022,7 +8338,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-050",
@@ -8051,7 +8368,8 @@
       "fontes": [],
       "caixa_estendida": false,
       "dupla_face": true,
-      "par": "AU-R-051"
+      "par": "AU-R-051",
+      "power": 5.0
     },
     {
       "id": "AU-R-051",
@@ -8074,14 +8392,15 @@
         "status": "baixada",
         "foco": {
           "x": 0.5,
-          "y": 0.5
+          "y": 0.695
         }
       },
       "fontes": [],
       "caixa_estendida": false,
       "dupla_face": true,
       "par": "AU-R-050",
-      "moldura": "R"
+      "moldura": "R",
+      "power": 5.0
     },
     {
       "id": "AU-R-052",
@@ -8108,7 +8427,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-053",
@@ -8135,7 +8455,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-054",
@@ -8162,7 +8483,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-055",
@@ -8189,7 +8511,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-056",
@@ -8216,7 +8539,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-057",
@@ -8243,7 +8567,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-R-058",
@@ -8270,7 +8595,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-059",
@@ -8297,7 +8623,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-060",
@@ -8324,7 +8651,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-061",
@@ -8351,7 +8679,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-062",
@@ -8378,7 +8707,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-W-063",
@@ -8405,7 +8735,8 @@
         }
       },
       "fontes": [],
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "power": 5.0
     },
     {
       "id": "AU-BT-001",
@@ -8434,7 +8765,8 @@
       },
       "fontes": [],
       "dupla_face": true,
-      "par": "AU-BT-004"
+      "par": "AU-BT-004",
+      "power": 5.0
     },
     {
       "id": "AU-BT-004",
@@ -8463,7 +8795,8 @@
       },
       "fontes": [],
       "dupla_face": true,
-      "par": "AU-BT-001"
+      "par": "AU-BT-001",
+      "power": 5.0
     },
     {
       "id": "AU-BT-002",
@@ -8492,7 +8825,8 @@
       },
       "fontes": [],
       "dupla_face": true,
-      "par": "AU-BT-005"
+      "par": "AU-BT-005",
+      "power": 5.0
     },
     {
       "id": "AU-BT-005",
@@ -8521,7 +8855,8 @@
       },
       "fontes": [],
       "dupla_face": true,
-      "par": "AU-BT-002"
+      "par": "AU-BT-002",
+      "power": 5.0
     },
     {
       "id": "AU-BT-003",
@@ -8550,7 +8885,8 @@
       },
       "fontes": [],
       "dupla_face": true,
-      "par": "AU-BT-006"
+      "par": "AU-BT-006",
+      "power": 5.0
     },
     {
       "id": "AU-BT-006",
@@ -8579,7 +8915,8 @@
       },
       "fontes": [],
       "dupla_face": true,
-      "par": "AU-BT-003"
+      "par": "AU-BT-003",
+      "power": 5.0
     },
     {
       "id": "AU-L-015",
@@ -8605,7 +8942,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-016",
@@ -8631,7 +8969,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-017",
@@ -8657,7 +8996,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-018",
@@ -8683,7 +9023,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-019",
@@ -8709,7 +9050,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-020",
@@ -8735,7 +9077,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-021",
@@ -8761,7 +9104,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-022",
@@ -8787,7 +9131,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-023",
@@ -8813,7 +9158,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-024",
@@ -8839,7 +9185,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-025",
@@ -8865,7 +9212,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-026",
@@ -8891,7 +9239,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-027",
@@ -8917,7 +9266,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-028",
@@ -8943,7 +9293,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-L-029",
@@ -8969,7 +9320,8 @@
           "y": 0.5
         }
       },
-      "fontes": []
+      "fontes": [],
+      "power": 5.0
     },
     {
       "id": "AU-G-033",
@@ -9000,7 +9352,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-034",
@@ -9031,7 +9384,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-035",
@@ -9062,7 +9416,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-036",
@@ -9093,7 +9448,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-037",
@@ -9124,7 +9480,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-038",
@@ -9155,7 +9512,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-039",
@@ -9186,7 +9544,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-040",
@@ -9217,7 +9576,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-041",
@@ -9248,7 +9608,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-042",
@@ -9279,7 +9640,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-043",
@@ -9310,7 +9672,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-044",
@@ -9341,7 +9704,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-045",
@@ -9372,7 +9736,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-046",
@@ -9403,7 +9768,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-047",
@@ -9434,7 +9800,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-048",
@@ -9465,7 +9832,8 @@
           "aba": "G",
           "linha": "reprint-oracle"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-L-030",
@@ -9496,7 +9864,8 @@
           "aba": "L",
           "linha": "pacote-27/12"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-I-001",
@@ -9527,7 +9896,8 @@
           "aba": "I",
           "linha": "pacote-27/12"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-I-002",
@@ -9558,7 +9928,8 @@
           "aba": "I",
           "linha": "pacote-27/12"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-I-003",
@@ -9589,7 +9960,8 @@
           "aba": "I",
           "linha": "pacote-27/12"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-I-004",
@@ -9620,7 +9992,8 @@
           "aba": "I",
           "linha": "pacote-27/12"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-I-005",
@@ -9651,7 +10024,8 @@
           "aba": "I",
           "linha": "pacote-27/12"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-I-006",
@@ -9684,7 +10058,8 @@
         }
       ],
       "dupla_face": true,
-      "par": "AU-I-007"
+      "par": "AU-I-007",
+      "power": 5.0
     },
     {
       "id": "AU-I-007",
@@ -9717,7 +10092,8 @@
         }
       ],
       "dupla_face": true,
-      "par": "AU-I-006"
+      "par": "AU-I-006",
+      "power": 5.0
     },
     {
       "id": "AU-I-008",
@@ -9748,7 +10124,8 @@
           "aba": "I",
           "linha": "pacote-27/12"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-B-053",
@@ -9779,7 +10156,8 @@
           "aba": "B",
           "linha": "pacote-27/12"
         }
-      ]
+      ],
+      "power": 5.0
     },
     {
       "id": "AU-G-049",
@@ -9810,7 +10188,8 @@
           "aba": "G",
           "linha": "pacote-27/12"
         }
-      ]
+      ],
+      "power": 5.0
     }
   ]
 }
