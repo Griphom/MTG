@@ -1,0 +1,569 @@
+[
+ {
+  "id": "AU-B-001",
+  "campo": "texto",
+  "de": "{1} {B}, {T} Devolva para sua mão uma carta de criatura de seu cemitério.\n{B}, {T}, Sacrifique uma criatura: Olhe a mão do oponente alvo. Você pode escolher um card de artefato ou encantamento da mão dele. Aquele jogador pode descartar aquele card. Se ele não o fizer, você compra um card.\n{B} {B} Devolva Amon, o serviçal Amaldiçoado para a mão de seu dono.",
+  "para": "{1}{B}, {T}: Devolva para sua mão uma carta de criatura de seu cemitério.\n{B}, {T}, Sacrifique uma criatura: Olhe a mão do oponente alvo. Você pode escolher um card de artefato ou encantamento da mão dele. Aquele jogador pode descartar aquele card. Se ele não o fizer, você compra um card.\n{B}{B}: Devolva Amon, o serviçal amaldiçoado para a mão de seu dono.",
+  "motivo": "Dois-pontos faltando nas habilidades ativadas (linhas 1 e 3); símbolos de custo sem espaço entre si ({1}{B}, {B}{B}); 'Amaldiçoado' minúsculo, igual ao nome da carta."
+ },
+ {
+  "id": "AU-B-002",
+  "campo": "texto",
+  "de": "{B}, {T}: Adicione {B} {B} {B}\n{B}, {T}, Sacrifique uma criatura: \nAdicione {B} {B} {B} {B} {B}.\n{B}, {T}, Sacrifique Príncipe Felipe, a profanação: \nAdicione {B} {B} {B} {B} {B} {B} {B} {B} {B} {B}.",
+  "para": "{B}, {T}: Adicione {B}{B}{B}.\n{B}, {T}, Sacrifique uma criatura: Adicione {B}{B}{B}{B}{B}.\n{B}, {T}, Sacrifique Príncipe Felipe, a profanação: Adicione {B}{B}{B}{B}{B}{B}{B}{B}{B}{B}.",
+  "motivo": "Ponto final faltando na 1ª habilidade; habilidades partidas no meio (custo numa linha, efeito na outra) unidas — uma habilidade por linha; símbolos de mana sem espaço entre si."
+ },
+ {
+  "id": "AU-B-006",
+  "campo": "texto",
+  "de": "{B} {T}: Adicione {B} {B} {B}\n{B} {T}, Sacrifique uma criatura: \nAdiciona {B} {B} {B} {B} {B}",
+  "para": "{B}, {T}: Adicione {B}{B}{B}.\n{B}, {T}, Sacrifique uma criatura: Adicione {B}{B}{B}{B}{B}.",
+  "motivo": "Vírgula antes do {T} no custo; habilidade partida no meio unida; 'Adiciona' → 'Adicione' (imperativo, padrão das demais); ponto final."
+ },
+ {
+  "id": "AU-B-007",
+  "campo": "texto",
+  "de": "Quando entra, triture 10 cartas, então exile uma criatura ou artefato de seu cemitério sob O Caduceu Corrompido.\nA qualquer momento em seu turno se sua vida for igual ou menor que 5, exile O Caduceu Corrompido: Coloque no campo de batalha sob seu controle a carta exilada sob O Caduceu Corrompido.",
+  "para": "Quando entra, triture 10 cartas. Então, exile uma criatura ou artefato de seu cemitério sob O Caduceu Corrompido.\nA qualquer momento em seu turno, se sua vida for igual ou menor que 5, exile O Caduceu Corrompido: Coloque no campo de batalha sob seu controle a carta exilada sob O Caduceu Corrompido.",
+  "motivo": "Pontuação: frase do ETB dividida em duas (', então' virou ponto + 'Então,'); vírgulas isolando a condição 'se sua vida for igual ou menor que 5'."
+ },
+ {
+  "id": "AU-B-008",
+  "campo": "texto",
+  "de": "Quando entra triture 10 cartas.\nVocê pode jogar cards de seu cemitério como se estivessem em sua mão.\n{B}, Sacrifique uma criatura: Desvire Ulgaz, o necromante.\n{B}, {T}: Cause 3 pontos de dano a uma criatura alvo.",
+  "para": "Quando entra, triture 10 cartas.\nVocê pode jogar cards de seu cemitério como se estivessem em sua mão.\n{B}, Sacrifique uma criatura: Desvire Ulgaz, o necromante.\n{B}, {T}: Cause 3 pontos de dano a uma criatura alvo.",
+  "motivo": "Vírgula após 'Quando entra' (padrão 'Quando..., <efeito>')."
+ },
+ {
+  "id": "AU-B-009",
+  "campo": "texto",
+  "de": "A criatura equipada tem Golpe Duplo.\n{B} {B}: A criatura equipada tem Sombra até o final do turno.\n{X} {B}: Todos os jogadores descartam X cartas.\nEquipar: Sacrifique uma criatura.\n",
+  "para": "A criatura equipada tem Golpe Duplo.\n{B}{B}: A criatura equipada tem Sombra até o final do turno.\n{X}{B}: Todos os jogadores descartam X cartas.\nEquipar: Sacrifique uma criatura.",
+  "motivo": "Quebra de linha sobrando no fim do texto; símbolos de custo sem espaço entre si ({B}{B}, {X}{B})."
+ },
+ {
+  "id": "AU-B-010",
+  "campo": "texto",
+  "de": "{B},{T}, Escolha uma criatura não ficha de cada jogador: \nEssas criaturas saem de fase enquanto o Filactério de Aziel estiver virado. \nVocê pode optar por não desvirar o Filactério de Aziel durante sua fase de desvirar.",
+  "para": "{B}, {T}, Escolha uma criatura não ficha de cada jogador:\nEssas criaturas saem de fase enquanto o Filactério de Aziel estiver virado.\nVocê pode optar por não desvirar o Filactério de Aziel durante sua fase de desvirar.",
+  "motivo": "Espaço após a vírgula em '{B}, {T}'; espaços sobrando antes das quebras de linha."
+ },
+ {
+  "id": "AU-B-010",
+  "campo": "palavras_chave",
+  "de": "Resistência a magia",
+  "para": "Resistência a Magia",
+  "motivo": "Capitalização igual à da AU-B-002 ('Magia' maiúsculo, como em 'Vínculo com a Vida')."
+ },
+ {
+  "id": "AU-B-011",
+  "campo": "texto",
+  "de": "A criatura equipada tem Vínculo com a Vida e:\n{W}, {T}: Ganhe 2 pontos de vida.\n{U}, {T}: Vidência 2, Compre uma carta.\n{B}, {T}, Cada jogador sacrifica um artefato.\n{R}, {T}, Cause 2 pontos de dano a qualquer alvo.\n{G}, {T}: Adicione {W}{W} ou {U}{U} ou {R}{R}.",
+  "para": "A criatura equipada tem Vínculo com a Vida e:\n{W}, {T}: Ganhe 2 pontos de vida.\n{U}, {T}: Vidência 2. Compre um card.\n{B}, {T}: Cada jogador sacrifica um artefato.\n{R}, {T}: Cause 2 pontos de dano a qualquer alvo.\n{G}, {T}: Adicione {W}{W} ou {U}{U} ou {R}{R}.",
+  "motivo": "Dois-pontos (não vírgula) antes do efeito nas habilidades {B} e {R}; 'Vidência 2, Compre uma carta' separado em duas frases e 'carta' → 'card' (padrão do set)."
+ },
+ {
+  "id": "AU-B-012",
+  "campo": "texto",
+  "de": "{B} {T} , Sacrifique uma criatura: Triture 3 cartas.",
+  "para": "{B}, {T}, Sacrifique uma criatura: Triture 3 cartas.",
+  "motivo": "Vírgula antes do {T} no custo e espaço antes da vírgula removido ('{T} ,')."
+ },
+ {
+  "id": "AU-B-013",
+  "campo": "texto",
+  "de": "{X} {B} {T}, Sacrifique uma criatura: Cause X ponto de dano a todas as criaturas.\n{B} {T}, Sacrifique o Sarcófago Profano: Procure em seu grimório um card, revele-o e coloque em sua mão depois embaralhe.\n",
+  "para": "{X}{B}, {T}, Sacrifique uma criatura: Cause X pontos de dano a todas as criaturas.\n{B}, {T}, Sacrifique o Sarcófago Profano: Procure em seu grimório um card, revele-o e coloque em sua mão, depois embaralhe.",
+  "motivo": "'X ponto' → 'X pontos' (concordância); vírgula antes de 'depois embaralhe'; símbolos sem espaço; quebra de linha final removida."
+ },
+ {
+  "id": "AU-B-019",
+  "campo": "texto",
+  "de": "{B}: O Ladino alvo que você controla ganha Toque Mortífero até o final do turno.\n{G}: O Ladino alvo que você controla ganha +1/+0 até o final do turno.\n{B} {G} {T}: O Ladino alvo que você controla, luta com uma criatura que você não controla.\n",
+  "para": "{B}: O Ladino alvo que você controla ganha Toque Mortífero até o final do turno.\n{G}: O Ladino alvo que você controla ganha +1/+0 até o final do turno.\n{B}{G} {T}: O Ladino alvo que você controla luta com uma criatura que você não controla.",
+  "motivo": "Vírgula indevida antes de 'luta' removida; símbolos de custo sem espaço entre si; quebra de linha final removida."
+ },
+ {
+  "id": "AU-B-021",
+  "campo": "texto",
+  "de": "Toda Vez que uma criatura morre, você pode colocar um marcador +1/-1 em Recruta da Guarda Real. \nRecruta da Guarda real não pode atacar sozinho",
+  "para": "Toda vez que uma criatura morre, você pode colocar um marcador +1/-1 em Recruta da Guarda Real.\nRecruta da Guarda Real não pode atacar sozinho.",
+  "motivo": "'Toda Vez' → 'Toda vez' (padrão do set); 'Guarda real' → 'Guarda Real' (nome da carta); ponto final faltando; espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-B-023",
+  "campo": "texto",
+  "de": "Toda vez que uma criatura morrer, procure em seu grimório um card de Recruta da Guarda Real, coloque-o em sua mão e depois embaralhe.\n\n{B} {T}: Desvire um outro Cavaleiro que você controla.",
+  "para": "Toda vez que uma criatura morrer, procure em seu grimório um card de Recruta da Guarda Real, coloque-o em sua mão e depois embaralhe.\n{B} {T}: Desvire um outro Cavaleiro que você controla.",
+  "motivo": "Linha em branco dupla no meio do texto removida (uma habilidade por linha)."
+ },
+ {
+  "id": "AU-B-024",
+  "campo": "texto",
+  "de": "Quando entra, Investigue.\n{B} {T}: A criatura alvo não pode ser bloqueada neste turno. \n{W} {T}: Você pode transformar uma ficha de tesouro em uma ficha de comida.",
+  "para": "Quando entra, Investigue.\n{B} {T}: A criatura alvo não pode ser bloqueada neste turno.\n{W} {T}: Você pode transformar uma ficha de Tesouro em uma ficha de Comida.",
+  "motivo": "'tesouro'/'comida' → 'Tesouro'/'Comida' (tipos de ficha com maiúscula, como Zumbi/Tesouro no restante do set); espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-B-025",
+  "campo": "texto",
+  "de": "{B} {T}, Descarte uma carta: Crie uma ficha de Zumbi 1/1 com decomposto.\n{T}, Sacrifique uma criatura: \nAdicione {B} {B} {B}.\n{T}, Sacrifique Cultista de Amon: \nAdicione {B} {B} {B} {B} {B}.",
+  "para": "{B}, {T}, Descarte uma carta: Crie uma ficha de Zumbi 1/1 com Decomposto.\n{T}, Sacrifique uma criatura: Adicione {B}{B}{B}.\n{T}, Sacrifique Cultista de Amon: Adicione {B}{B}{B}{B}{B}.",
+  "motivo": "'decomposto' → 'Decomposto' (keyword com maiúscula); vírgula antes do {T}; habilidades partidas no meio unidas; símbolos sem espaço."
+ },
+ {
+  "id": "AU-B-026",
+  "campo": "texto",
+  "de": "{B} {B} {T}: Todas as suas mágicas ganham \nLoucura {B}{B} até o final do turno.\n{B} {T}: Todos os jogadores sacrificam um artefato.\n{B} {T}: Todos os jogadores descartam uma carta.\n{B} {T}: Todos os jogadores sacrificam uma criatura.",
+  "para": "{B}{B}, {T}: Todas as suas mágicas ganham Loucura {B}{B} até o final do turno.\n{B}, {T}: Todos os jogadores sacrificam um artefato.\n{B}, {T}: Todos os jogadores descartam uma carta.\n{B}, {T}: Todos os jogadores sacrificam uma criatura.",
+  "motivo": "Habilidade partida no meio ('ganham \\nLoucura') unida; símbolos de custo sem espaço entre si; vírgula antes do {T}."
+ },
+ {
+  "id": "AU-B-033",
+  "campo": "texto",
+  "de": "A criatura encantada ganha Murchar (Se uma fonte com murchar causar dano em uma criatura, em vez de marcar o dano nela, coloque aquela quantidade de marcadores -1/-1 nessa criatura.) \nToda vez que uma criatura que você controla morre, ganhe X pontos de vida, onde X é o número de marcadores -1/-1 em jogo.",
+  "para": "A criatura encantada ganha Murchar (Se uma fonte com murchar causar dano em uma criatura, em vez de marcar o dano nela, coloque aquela quantidade de marcadores -1/-1 nessa criatura.)\nToda vez que uma criatura que você controla morre, ganhe X pontos de vida, onde X é o número de marcadores -1/-1 no campo de batalha.",
+  "motivo": "Espaço antes da quebra removido; 'em jogo' → 'no campo de batalha' (template moderno do set)."
+ },
+ {
+  "id": "AU-U-003",
+  "campo": "texto",
+  "de": "O poder e a resistência de Zoroar são iguais ao número de terrenos em jogo.\nVocê não tem limite máximo de tamanho de mão.\n\n{X}{W}: O jogador alvo ganha X pontos de vida.\n{X}{U}: Compre X cards.\n{X}{B}, {T}: Devolva o card de criatura alvo do exílio ou de qualquer cemitério ao campo de batalha sob seu controle.\n{X}{R}, {T}: Cause X pontos de dano a qualquer alvo.\n{X}{G}: A criatura alvo ganha +X/+X até o final do turno.\nNo início da etapa final, se Zoroar estiver virado, exile-o e devolva-o transformado.",
+  "para": "O poder e a resistência de Zoroar são iguais ao número de terrenos em jogo.\nVocê não tem limite máximo de tamanho de mão.\n{X}{W}: O jogador alvo ganha X pontos de vida.\n{X}{U}: Compre X cards.\n{X}{B}, {T}: Devolva o card de criatura alvo do exílio ou de qualquer cemitério ao campo de batalha sob seu controle.\n{X}{R}, {T}: Cause X pontos de dano a qualquer alvo.\n{X}{G}: A criatura alvo ganha +X/+X até o final do turno.\nNo início da etapa final, se Zoroar estiver virado, exile-o e devolva-o transformado.",
+  "motivo": "Linha em branco dupla no meio do texto removida."
+ },
+ {
+  "id": "AU-U-010",
+  "campo": "texto",
+  "de": "Esta criatura tripula Veículos como se seu poder fosse 1 a mais. \n{U}{T} Coloque um marcador +1/+1 em um Cidadão alvo.",
+  "para": "Esta criatura tripula Veículos como se seu poder fosse 1 a mais.\n{U}, {T}: Coloque um marcador +1/+1 em um Cidadão alvo.",
+  "motivo": "Vírgula e dois-pontos na habilidade ativada ('{U}{T} Coloque' → '{U}, {T}: Coloque'); espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-U-020",
+  "campo": "texto",
+  "de": "Quando entra Luiz, o Regenerado Luta com uma criatura alvo que você não controla. \n{U}{T} Desvire outra criatura que você controla.",
+  "para": "Quando entra Luiz, o Regenerado luta com uma criatura alvo que você não controla.\n{U}, {T}: Desvire outra criatura que você controla.",
+  "motivo": "'Luta' → 'luta' (minúscula no meio da frase); vírgula e dois-pontos na habilidade ativada; espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-U-023",
+  "campo": "texto",
+  "de": "Vidência 1. \nCompre um card.",
+  "para": "Vidência 1.\nCompre um card.",
+  "motivo": "Espaço sobrando antes da quebra de linha."
+ },
+ {
+  "id": "AU-U-025",
+  "campo": "texto",
+  "de": "Anule a mágica alvo a menos que seu controlador pague {X}. \nSe aquele jogador não o fizer, ele vira todos os terrenos com habilidades de mana que controla e perde toda a mana não gasta.",
+  "para": "Anule a mágica alvo a menos que seu controlador pague {X}.\nSe aquele jogador não o fizer, ele vira todos os terrenos com habilidades de mana que controla e perde toda a mana não gasta.",
+  "motivo": "Espaço sobrando antes da quebra de linha."
+ },
+ {
+  "id": "AU-U-034",
+  "campo": "texto",
+  "de": "Devolva a permanente alvo que você não controla e que não seja terreno para a mão de seu dono. \nSobrecarga {6}{U} (Você pode conjurar esta mágica pagando seu custo de sobrecarga. Se fizer isso, substitua “a permanente alvo” em seu texto por “cada permanente”.)",
+  "para": "Devolva a permanente alvo que você não controla e que não seja terreno para a mão de seu dono.\nSobrecarga {6}{U} (Você pode conjurar esta mágica pagando seu custo de sobrecarga. Se fizer isso, substitua “a permanente alvo” em seu texto por “cada permanente”.)",
+  "motivo": "Espaço sobrando antes da quebra de linha."
+ },
+ {
+  "id": "AU-U-037",
+  "campo": "texto",
+  "de": "A criatura equipada tem Proteção contra o Vermelho e +X/+X, onde X é o número de Elementais que você controla. \n{W}{R}, {T}: No início da etapa de combate deste turno, crie uma ficha de Elemental de Lava incolor 3/1 com Ímpeto.\nEquipar {5}\nEquipar Aliado {2}",
+  "para": "A criatura equipada tem Proteção contra o Vermelho e +X/+X, onde X é o número de Elementais que você controla.\n{W}{R}, {T}: No início da etapa de combate deste turno, crie uma ficha de Elemental de Lava incolor 3/1 com Ímpeto.\nEquipar {5}\nEquipar Aliado {2}",
+  "motivo": "Espaço sobrando antes da quebra de linha."
+ },
+ {
+  "id": "AU-U-038",
+  "campo": "texto",
+  "de": "Cada jogador escolhe uma criatura ou um artefato ou um encantamento. \nDevolva todas as demais criaturas, artefatos e encantamentos para o topo do grimório de seus donos.",
+  "para": "Cada jogador escolhe uma criatura ou um artefato ou um encantamento.\nDevolva todas as demais criaturas, artefatos e encantamentos para o topo do grimório de seus donos.",
+  "motivo": "Espaço sobrando antes da quebra de linha."
+ },
+ {
+  "id": "AU-U-039",
+  "campo": "texto",
+  "de": "Você pode olhar a carta do topo de seu grimório a qualquer momento.\n{U} Sacrifique uma Pedra de Mana: Até o final do turno, você pode jogar um card do topo de seu grimório.",
+  "para": "Você pode olhar a carta do topo de seu grimório a qualquer momento.\n{U}, Sacrifique uma Pedra de Mana: Até o final do turno, você pode jogar um card do topo de seu grimório.",
+  "motivo": "Vírgula e dois-pontos faltando na habilidade ativada ('{U} Sacrifique...: ' → '{U}, Sacrifique...: ')."
+ },
+ {
+  "id": "AU-W-017",
+  "campo": "texto",
+  "de": "A criatura equipada ganha +0/+3 e Vigilância. {W}{W}{W}: Exile Bengala de Velmar. Procure um card de artefato em seu grimório, coloque-o em sua mão e embaralhe. \nEquipar {2}",
+  "para": "A criatura equipada ganha +0/+3 e Vigilância.\n{W}{W}{W}: Exile a Bengala de Velmar. Procure um card de artefato em seu grimório, coloque-o em sua mão e embaralhe.\nEquipar {2}",
+  "motivo": "Habilidade ativada separada da frase anterior (uma habilidade por linha); artigo em 'Exile a Bengala de Velmar' (padrão 'Exile o Filactério...'); espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-W-019",
+  "campo": "texto",
+  "de": "Escolha um:\n• Você ganha 2 de vida.\n• Ilumine causa 3 de dano à criatura alvo atacante ou bloqueadora.",
+  "para": "Escolha um:\n• Você ganha 2 pontos de vida.\n• Ilumine causa 3 de dano à criatura alvo atacante ou bloqueadora.",
+  "motivo": "'2 de vida' → '2 pontos de vida' (padrão da AU-W-020 e do restante do set)."
+ },
+ {
+  "id": "AU-W-021",
+  "campo": "texto",
+  "de": "Escolha um: \n• As criaturas atacantes que você controla ganham +X/+0 até o final do turno, onde X é a maior resistência entre as criaturas que você controla.\n• As criaturas atacantes que seus oponentes controlam ganham -0/-X até o final do turno, onde X é o maior poder entre as criaturas que você controla.",
+  "para": "Escolha um:\n• As criaturas atacantes que você controla ganham +X/+0 até o final do turno, onde X é a maior resistência entre as criaturas que você controla.\n• As criaturas atacantes que seus oponentes controlam ganham -0/-X até o final do turno, onde X é o maior poder entre as criaturas que você controla.",
+  "motivo": "Espaço sobrando após 'Escolha um:' antes da quebra."
+ },
+ {
+  "id": "AU-W-023",
+  "campo": "texto",
+  "de": "Exile todas as criaturas, todos os artefatos e todos os encantamentos em jogo. \nDepois cada jogador coloca 3 fichas de cidadão 1/1 em jogo.",
+  "para": "Exile todas as criaturas, todos os artefatos e todos os encantamentos no campo de batalha.\nDepois, cada jogador coloca 3 fichas de Cidadão 1/1 no campo de batalha.",
+  "motivo": "'em jogo' → 'no campo de batalha' (2×, template moderno); vírgula após 'Depois'; 'cidadão' → 'Cidadão' (tipo de ficha com maiúscula); espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-W-024",
+  "campo": "texto",
+  "de": "Todas as criaturas que você controla ganham Salvaguarda 1 e +0/+1 enquanto Proteção da Luz estiver em jogo e você controlar dois ou mais artefatos. \nNo início de sua manutenção, ganhe um ponto de vida.",
+  "para": "Todas as criaturas que você controla ganham Salvaguarda 1 e +0/+1 enquanto Proteção da Luz estiver em jogo e você controlar dois ou mais artefatos.\nNo início de sua manutenção, ganhe um ponto de vida.",
+  "motivo": "Espaço sobrando antes da quebra de linha."
+ },
+ {
+  "id": "AU-W-025",
+  "campo": "texto",
+  "de": "Desvire uma criatura. \nEla ganha +1/+2 até o final do turno.",
+  "para": "Desvire uma criatura.\nEla ganha +1/+2 até o final do turno.",
+  "motivo": "Espaço sobrando antes da quebra de linha."
+ },
+ {
+  "id": "AU-W-028",
+  "campo": "texto",
+  "de": "Escolha um: \n• Destrói a criatura com resistência 4 ou mais\n• Destrói o encantamento alvo.",
+  "para": "Escolha um:\n• Destrua a criatura com resistência 4 ou mais.\n• Destrua o encantamento alvo.",
+  "motivo": "'Destrói' → 'Destrua' (imperativo, padrão dos modos do set); ponto final faltando no primeiro modo; espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-W-032",
+  "campo": "texto",
+  "de": "Como parte do custo para conjurar essa magica, exile um artefato alvo que você controla. \nA criatura alvo ganha indestrutível e pode bloquear qualquer número de criaturas atacantes até o final do turno. \nCompre um card. \nGanhe 3 pontos de vida.",
+  "para": "Como parte do custo para conjurar essa mágica, exile um artefato alvo que você controla.\nA criatura alvo ganha Indestrutível e pode bloquear qualquer número de criaturas atacantes até o final do turno.\nCompre um card.\nGanhe 3 pontos de vida.",
+  "motivo": "'magica' → 'mágica' (acento); 'indestrutível' → 'Indestrutível' (keyword com maiúscula); espaços antes das quebras removidos."
+ },
+ {
+  "id": "AU-W-033",
+  "campo": "texto",
+  "de": "Exile a criatura alvo que você controla, depois devolva-a ao campo de batalha sob o controle de seu dono. \nRebote (Se você conjurar esta mágica da sua mão, exile-a conforme ela for resolvida. No início de sua próxima manutenção, você poderá conjurar este card do exílio sem pagar seu custo de mana.)",
+  "para": "Exile a criatura alvo que você controla, depois devolva-a ao campo de batalha sob o controle de seu dono.\nRebote (Se você conjurar esta mágica da sua mão, exile-a conforme ela for resolvida. No início de sua próxima manutenção, você poderá conjurar este card do exílio sem pagar seu custo de mana.)",
+  "motivo": "Espaço sobrando antes da quebra de linha."
+ },
+ {
+  "id": "AU-W-034",
+  "campo": "texto",
+  "de": "Escolha um tipo de criatura. Coloque um marcador +1/+1 em cada criatura que você controla do tipo escolhido. \nVidência 1.",
+  "para": "Escolha um tipo de criatura. Coloque um marcador +1/+1 em cada criatura que você controla do tipo escolhido.\nVidência 1.",
+  "motivo": "Espaço sobrando antes da quebra de linha."
+ },
+ {
+  "id": "AU-W-036",
+  "campo": "texto",
+  "de": "Todas as criaturas que você controla ganham um marcador de escudo. \nCompre uma carta.",
+  "para": "Todas as criaturas que você controla ganham um marcador de escudo.\nCompre um card.",
+  "motivo": "'Compre uma carta' → 'Compre um card' (padrão do set); espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-W-039",
+  "campo": "texto",
+  "de": "Heróico - Toda vez que você conjura uma mágica em que o alvo é Íria Smidson, você ganha 2 pontos de vida e compra um card. \nNo início de sua manutenção, se você tiver 21 ou mais pontos de vida, transforme Íria Smidson.",
+  "para": "Heróico - Toda vez que você conjura uma mágica em que o alvo é Íria Smidson, você ganha 2 pontos de vida e compra um card.\nNo início de sua manutenção, se você tiver 21 ou mais pontos de vida, transforme Íria Smidson.",
+  "motivo": "Espaço sobrando antes da quebra de linha."
+ },
+ {
+  "id": "AU-W-040",
+  "campo": "texto",
+  "de": "Quando Íria, a inquisidora da luz for transformada, Investigue. \n{W}, Vire uma criatura que você controla com poder X: Vire X criaturas alvo que seu oponente controla. \n{W}, {T}: Olhe o card do topo de seu grimório. Se for um card de artefato ou encantamento, você pode revelá-lo e colocá-lo em sua mão. Do contrário, você pode colocar aquele card no fundo de seu grimório.",
+  "para": "Quando Íria, a inquisidora da Luz for transformada, Investigue.\n{W}, Vire uma criatura que você controla com poder X: Vire X criaturas alvo que seu oponente controla.\n{W}, {T}: Olhe o card do topo de seu grimório. Se for um card de artefato ou encantamento, você pode revelá-lo e colocá-lo em sua mão. Do contrário, você pode colocar aquele card no fundo de seu grimório.",
+  "motivo": "'da luz' → 'da Luz' (igual ao nome da carta); espaços antes das quebras removidos."
+ },
+ {
+  "id": "AU-W-041",
+  "campo": "texto",
+  "de": "Quando entra escolha um tipo de criatura. Coloque um marcador +1/+1 em todas as criaturas do tipo escolhido que você controla. \nA primeira vez a cada turno que uma criatura que você controla morrer, olhe a carta do topo do seu grimório. \nVocê pode conjurar magicas de criatura do topo do seu grimório se elas forem do tipo escolhido.",
+  "para": "Quando entra, escolha um tipo de criatura. Coloque um marcador +1/+1 em todas as criaturas do tipo escolhido que você controla.\nA primeira vez a cada turno que uma criatura que você controla morrer, olhe a carta do topo do seu grimório.\nVocê pode conjurar mágicas de criatura do topo do seu grimório se elas forem do tipo escolhido.",
+  "motivo": "Vírgula após 'Quando entra'; 'magicas' → 'mágicas' (acento); espaços antes das quebras removidos."
+ },
+ {
+  "id": "AU-W-042",
+  "campo": "texto",
+  "de": "Quando entra desvire todas as criaturas que você controla, coloque X marcadores +1/+1 em Íria, a energia radiante sendo X o numero de criaturas que você controla. \nMilagre {1}{W}{W} - Você pode conjurar Íria, a energia radiante se ela for a primeira carta que você comprar neste turno.",
+  "para": "Quando entra, desvire todas as criaturas que você controla, coloque X marcadores +1/+1 em Íria, a energia radiante sendo X o número de criaturas que você controla.\nMilagre {1}{W}{W} - Você pode conjurar Íria, a energia radiante se ela for a primeira carta que você comprar neste turno.",
+  "motivo": "Vírgula após 'Quando entra'; 'numero' → 'número' (acento); espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-W-044",
+  "campo": "texto",
+  "de": "Quando é transformada, descarte sua mão, depois, exile todos os cemitérios.\nO Poder e resistência de Elyria o Avatar do Vazio é igual ao custo convertido de Mana de todos os cards exilados dessa maneira.",
+  "para": "Quando é transformada, descarte sua mão, depois, exile todos os cemitérios.\nO poder e resistência de Elyria, o Avatar do Vazio, é igual ao custo convertido de mana de todos os cards exilados dessa maneira.",
+  "motivo": "'Poder' → 'poder' e 'Mana' → 'mana' (minúsculas no meio da frase); vírgulas isolando o epíteto 'o Avatar do Vazio'."
+ },
+ {
+  "id": "AU-W-045",
+  "campo": "texto",
+  "de": "Arregimente Aliados 2 \nGanhe 2 pontos de vida.",
+  "para": "Arregimente Aliados 2.\nGanhe 2 pontos de vida.",
+  "motivo": "Ponto final após 'Arregimente Aliados 2' e espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-W-047",
+  "campo": "texto",
+  "de": "Quando entrar Arregimente Aliados 2. \n{W}, {t} Arregimente Aliados 1.",
+  "para": "Quando entrar, Arregimente Aliados 2.\n{W}, {T}: Arregimente Aliados 1.",
+  "motivo": "Vírgula após 'Quando entrar'; '{t}' → '{T}' (símbolo com maiúscula); dois-pontos faltando na habilidade ativada; espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-W-049",
+  "campo": "texto",
+  "de": "{W} :Previna todo o dano proveniente de uma fonte branca que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
+  "para": "{W}:Previna todo o dano proveniente de uma fonte branca que seria causado a você, uma batalha ou uma criatura que você controla.\n{2} Reciclar (Descarte essa carta, compre uma carta.)",
+  "motivo": "'{W} :' → '{W}:' (espaço antes dos dois-pontos); vírgula antes de 'ou' removida; ponto final faltando dentro do lembrete de Reciclar; espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-W-050",
+  "campo": "texto",
+  "de": "{W} :Previna todo o dano proveniente de uma fonte azul que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
+  "para": "{W}:Previna todo o dano proveniente de uma fonte azul que seria causado a você, uma batalha ou uma criatura que você controla.\n{2} Reciclar (Descarte essa carta, compre uma carta.)",
+  "motivo": "'{W} :' → '{W}:' (espaço antes dos dois-pontos); vírgula antes de 'ou' removida; ponto final faltando dentro do lembrete de Reciclar; espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-W-051",
+  "campo": "texto",
+  "de": "{W} :Previna todo o dano proveniente de uma fonte preta que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
+  "para": "{W}:Previna todo o dano proveniente de uma fonte preta que seria causado a você, uma batalha ou uma criatura que você controla.\n{2} Reciclar (Descarte essa carta, compre uma carta.)",
+  "motivo": "'{W} :' → '{W}:' (espaço antes dos dois-pontos); vírgula antes de 'ou' removida; ponto final faltando dentro do lembrete de Reciclar; espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-W-052",
+  "campo": "texto",
+  "de": "{W} :Previna todo o dano proveniente de uma fonte vermelha que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
+  "para": "{W}:Previna todo o dano proveniente de uma fonte vermelha que seria causado a você, uma batalha ou uma criatura que você controla.\n{2} Reciclar (Descarte essa carta, compre uma carta.)",
+  "motivo": "'{W} :' → '{W}:' (espaço antes dos dois-pontos); vírgula antes de 'ou' removida; ponto final faltando dentro do lembrete de Reciclar; espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-W-053",
+  "campo": "texto",
+  "de": "{W} :Previna todo o dano proveniente de uma fonte verde que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
+  "para": "{W}:Previna todo o dano proveniente de uma fonte verde que seria causado a você, uma batalha ou uma criatura que você controla.\n{2} Reciclar (Descarte essa carta, compre uma carta.)",
+  "motivo": "'{W} :' → '{W}:' (espaço antes dos dois-pontos); vírgula antes de 'ou' removida; ponto final faltando dentro do lembrete de Reciclar; espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-W-054",
+  "campo": "texto",
+  "de": "{W} :Previna todo o dano proveniente de um artefato que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
+  "para": "{W}:Previna todo o dano proveniente de um artefato que seria causado a você, uma batalha ou uma criatura que você controla.\n{2} Reciclar (Descarte essa carta, compre uma carta.)",
+  "motivo": "'{W} :' → '{W}:' (espaço antes dos dois-pontos); vírgula antes de 'ou' removida; ponto final faltando dentro do lembrete de Reciclar; espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-W-055",
+  "campo": "texto",
+  "de": "{W} :Previna todo o dano proveniente de um terreno que seria causado a você, uma batalha, ou uma criatura que você controla. \n{2} Reciclar (Descarte essa carta, compre uma carta)",
+  "para": "{W}:Previna todo o dano proveniente de um terreno que seria causado a você, uma batalha ou uma criatura que você controla.\n{2} Reciclar (Descarte essa carta, compre uma carta.)",
+  "motivo": "'{W} :' → '{W}:' (espaço antes dos dois-pontos); vírgula antes de 'ou' removida; ponto final faltando dentro do lembrete de Reciclar; espaço antes da quebra removido."
+ },
+ {
+  "id": "AU-B-002",
+  "campo": "flavor",
+  "de": "Enganar todos vocês, foi fácil! - Amon, o espectro de Ulgaz.",
+  "para": "\"Enganar todos vocês foi fácil!\" — Amon, o espectro de Ulgaz.",
+  "motivo": "Citação entre aspas e travessão na atribuição (padrão do set); vírgula indevida entre sujeito e verbo removida ('vocês, foi' → 'vocês foi')."
+ },
+ {
+  "id": "AU-B-006",
+  "campo": "flavor",
+  "de": "O Vazio se alimenta da dor e do sofrimento, da falta de esperança e da morte. - Gael Nurvir, o ancião eremita.",
+  "para": "\"O Vazio se alimenta da dor e do sofrimento, da falta de esperança e da morte.\" — Gael Nurvir, o ancião eremita.",
+  "motivo": "Citação entre aspas e travessão na atribuição."
+ },
+ {
+  "id": "AU-B-008",
+  "campo": "flavor",
+  "de": "O Rei do Vazio retornou! Regozigem-se! - Amon, o enlouquecido.",
+  "para": "\"O Rei do Vazio retornou! Regozijem-se!\" — Amon, o enlouquecido.",
+  "motivo": "'Regozigem' → 'Regozijem' (ortografia de regozijar); citação entre aspas e travessão na atribuição."
+ },
+ {
+  "id": "AU-B-009",
+  "campo": "flavor",
+  "de": "Mestre? mestre, me ajude... mestre não! - Amon, o espectro consumido pelo vazio.",
+  "para": "\"Mestre? Mestre, me ajude... Mestre não!\" — Amon, o espectro consumido pelo Vazio.",
+  "motivo": "Maiúsculas no início de cada frase da fala; 'pelo vazio' → 'pelo Vazio'; aspas e travessão na atribuição."
+ },
+ {
+  "id": "AU-B-011",
+  "campo": "flavor",
+  "de": "É apenas um receptáculo - Giliath",
+  "para": "\"É apenas um receptáculo\" — Giliath.",
+  "motivo": "Citação entre aspas, travessão na atribuição e ponto final. (Grafia 'Giliath' mantida — ver alertas.)"
+ },
+ {
+  "id": "AU-B-013",
+  "campo": "flavor",
+  "de": "A aura necrótica se espalha ao redor dele. - Gustavo, o Paladino perdido.",
+  "para": "\"A aura necrótica se espalha ao redor dele.\" — Gustavo, o Paladino perdido.",
+  "motivo": "Citação entre aspas e travessão na atribuição."
+ },
+ {
+  "id": "AU-B-014",
+  "campo": "flavor",
+  "de": "A Gênese do vazio, não pode ser impedida! - Amon, o serviçal amaldiçoado.",
+  "para": "A Gênese do Vazio, não pode ser impedida! — Amon, o serviçal amaldiçoado.",
+  "motivo": "'do vazio' → 'do Vazio' (maiúscula); travessão na atribuição."
+ },
+ {
+  "id": "AU-B-016",
+  "campo": "flavor",
+  "de": "Bem vindos a Capital da Príncia.",
+  "para": "Bem-vindos à Capital da Príncia.",
+  "motivo": "'Bem vindos' → 'Bem-vindos' (hífen) e 'a Capital' → 'à Capital' (crase)."
+ },
+ {
+  "id": "AU-B-019",
+  "campo": "flavor",
+  "de": "Vamos nos divertir um pouco? - Luiz, Líder dos Ladrões.",
+  "para": "\"Vamos nos divertir um pouco?\" — Luiz, Líder dos Ladrões.",
+  "motivo": "Vírgula indevida antes de 'luta' removida; símbolos de custo sem espaço entre si; quebra de linha final removida."
+ },
+ {
+  "id": "AU-B-021",
+  "campo": "flavor",
+  "de": "Aqui na Capital, ensinamos pelo exemplo! - Sargento da Guarda Real",
+  "para": "\"Aqui na Capital, ensinamos pelo exemplo!\" — Sargento da Guarda Real.",
+  "motivo": "Citação entre aspas, travessão na atribuição e ponto final."
+ },
+ {
+  "id": "AU-B-023",
+  "campo": "flavor",
+  "de": "Apresente-se ao Serviço, Imediatamente.",
+  "para": "Apresente-se ao serviço, imediatamente.",
+  "motivo": "'Serviço' e 'Imediatamente' com maiúscula no meio da frase → minúsculas."
+ },
+ {
+  "id": "AU-B-024",
+  "campo": "flavor",
+  "de": "Aprendi muitas coisas por aqui Cedric, algumas delas não me orgulho. - Gustavo, o Paladino perdido.",
+  "para": "\"Aprendi muitas coisas por aqui, Cedric, algumas delas não me orgulho.\" — Gustavo, o Paladino perdido.",
+  "motivo": "Vírgula antes do vocativo 'Cedric'; aspas e travessão na atribuição."
+ },
+ {
+  "id": "AU-B-026",
+  "campo": "flavor",
+  "de": "O Vazio me consome! E eu acho lindo! - Amon, enlouquecido pelo vazio",
+  "para": "\"O Vazio me consome! E eu acho lindo!\" — Amon, enlouquecido pelo Vazio.",
+  "motivo": "Citação entre aspas, travessão na atribuição, ponto final e 'pelo Vazio' com maiúscula."
+ },
+ {
+  "id": "AU-B-028",
+  "campo": "flavor",
+  "de": "Quem pode por um preço em uma vida? Somente a morte tem esse direito.",
+  "para": "Quem pode pôr um preço em uma vida? Somente a morte tem esse direito.",
+  "motivo": "'por' → 'pôr' (verbo, acento diferencial)."
+ },
+ {
+  "id": "AU-U-013",
+  "campo": "flavor",
+  "de": "Alguns pescadores, são melhores que os outros. ",
+  "para": "Alguns pescadores são melhores que os outros.",
+  "motivo": "Vírgula indevida entre sujeito e verbo removida; espaço sobrando no fim."
+ },
+ {
+  "id": "AU-U-015",
+  "campo": "flavor",
+  "de": "Uma vez eu pesquei um do tamanho de um barco! - Zoroar, o pescador exagerado.",
+  "para": "\"Uma vez eu pesquei um do tamanho de um barco!\" — Zoroar, o pescador exagerado.",
+  "motivo": "Citação entre aspas e travessão na atribuição."
+ },
+ {
+  "id": "AU-U-016",
+  "campo": "flavor",
+  "de": "Melhor passar longe deste recife aqui! - Capitão Rosário, cartografo do Porto das Runas.",
+  "para": "\"Melhor passar longe deste recife aqui!\" — Capitão Rosário, cartógrafo do Porto das Runas.",
+  "motivo": "'cartografo' → 'cartógrafo' (acento); aspas e travessão na atribuição."
+ },
+ {
+  "id": "AU-U-021",
+  "campo": "flavor",
+  "de": "O defensor da Príncia, o vigia do Pico Agudo. - Meleys, a matriarca.",
+  "para": "\"O defensor da Príncia, o vigia do Pico Agudo.\" — Meleys, a matriarca.",
+  "motivo": "Citação entre aspas e travessão na atribuição."
+ },
+ {
+  "id": "AU-U-031",
+  "campo": "flavor",
+  "de": "Nunca saia de casa sem saber essa mágica, especialmente em Parlac Taz! - Ima, mãe de Zoroar.",
+  "para": "\"Nunca saia de casa sem saber essa mágica, especialmente em Parlac Taz!\" — Ima, mãe de Zoroar.",
+  "motivo": "Citação entre aspas e travessão na atribuição."
+ },
+ {
+  "id": "AU-U-040",
+  "campo": "flavor",
+  "de": "Novecentos, mil, dois mil anos, quem esta contando? - Zoroar, o aniversariante.",
+  "para": "\"Novecentos, mil, dois mil anos, quem está contando?\" — Zoroar, o aniversariante.",
+  "motivo": "'esta' → 'está' (acento); aspas e travessão na atribuição."
+ },
+ {
+  "id": "AU-U-041",
+  "campo": "flavor",
+  "de": "Ele foi treinar com o maior mestre de todos os tempos, eu! - Zoroar, o modesto.",
+  "para": "\"Ele foi treinar com o maior mestre de todos os tempos, eu!\" — Zoroar, o modesto.",
+  "motivo": "Citação entre aspas e travessão na atribuição."
+ },
+ {
+  "id": "AU-U-042",
+  "campo": "flavor",
+  "de": "Esta aqui em algum lugar! Achei, se tivesse perdido esse cachimbo, não sei o que seria. - Zoroar, o acumulador.",
+  "para": "\"Está aqui em algum lugar! Achei, se tivesse perdido esse cachimbo, não sei o que seria.\" — Zoroar, o acumulador.",
+  "motivo": "'Esta' → 'Está' (acento); aspas e travessão na atribuição."
+ },
+ {
+  "id": "AU-U-043",
+  "campo": "flavor",
+  "de": "A Luz e o Vazio, \no bem e o mal, \na batalha de morte, \no confronto final. - Cancioneiro da Príncia",
+  "para": "A Luz e o Vazio,\no bem e o mal,\na batalha de morte,\no confronto final. — Cancioneiro da Príncia.",
+  "motivo": "Travessão na atribuição e ponto final (versos mantidos como ele escreveu)."
+ },
+ {
+  "id": "AU-W-004",
+  "campo": "flavor",
+  "de": "Espero não decepcionar. - Alaric",
+  "para": "\"Espero não decepcionar.\" — Alaric.",
+  "motivo": "Citação entre aspas, travessão na atribuição e ponto final."
+ },
+ {
+  "id": "AU-W-014",
+  "campo": "flavor",
+  "de": "Elyria e Theon, vocês são o futuro da ordem. - Velmar Lotherin",
+  "para": "\"Elyria e Theon, vocês são o futuro da ordem.\" — Velmar Lotherin.",
+  "motivo": "Citação entre aspas, travessão na atribuição e ponto final."
+ },
+ {
+  "id": "AU-W-025",
+  "campo": "flavor",
+  "de": "\"Pela Luz!\" - Grito de guerra dos \nGuardiões da Luz.",
+  "para": "\"Pela Luz!\" — Grito de guerra dos Guardiões da Luz.",
+  "motivo": "Quebra de linha no meio da atribuição removida; travessão no lugar do hífen."
+ },
+ {
+  "id": "AU-W-048",
+  "campo": "flavor",
+  "de": "\"Que a Luz nos acompanhe\" - Altimar Falcamar, fundador dos Guerreiros da Luz",
+  "para": "\"Que a Luz nos acompanhe\" — Altimar Falcamar, fundador dos Guerreiros da Luz.",
+  "motivo": "Travessão na atribuição e ponto final."
+ },
+ {
+  "id": "AU-W-056",
+  "campo": "flavor",
+  "de": "Cobras não são as únicas ameaças no rio escuro. - Ditado da Vila Rocha Verde",
+  "para": "\"Cobras não são as únicas ameaças no rio escuro.\" — Ditado da Vila Rocha Verde.",
+  "motivo": "Citação entre aspas, travessão na atribuição e ponto final."
+ },
+ {
+  "id": "AU-W-058",
+  "campo": "flavor",
+  "de": "Roubar, as vezes é a única opção de alguns!",
+  "para": "Roubar, às vezes é a única opção de alguns!",
+  "motivo": "'as vezes' → 'às vezes' (crase)."
+ }
+]
