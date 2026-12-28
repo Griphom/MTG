@@ -1064,5 +1064,19 @@
     "de": null,
     "para": "A floresta não tem dona. Tem herdeira.",
     "origem": "Flavour do Falco aprovado pelo Michel 27/12"
+  },
+  {
+    "id": "AU-G-002",
+    "campo": "texto",
+    "de": "Toda vez que uma criatura que você controla entra, se ela tiver poder menor que Luiz, o protetor, coloque um marcador +1/+1 nela. {G}, {T} : Devolva uma criatura para sua mão. Coloque um marcador +1/+1 em Luiz, o protetor.",
+    "para": "Toda vez que uma criatura entrar no campo de batalha sob seu controle, se o poder dela for menor que o de Luiz, o protetor, coloque um marcador +1/+1 nela.\n{G}, {T}: Devolva uma criatura que você controla para a sua mão. Coloque um marcador +1/+1 em Luiz, o protetor.",
+    "origem": "Verde aprovado pelo Michel 27/12 (leitura: criatura sua)"
+  },
+  {
+    "id": "AU-G-002",
+    "campo": "flavor",
+    "de": null,
+    "para": "Ele não guarda a floresta. Guarda quem vive nela.",
+    "origem": "Flavour do Falco aprovado pelo Michel 27/12"
   }
 ]
