@@ -1,0 +1,37 @@
+[
+  {
+    "id": "AU-W-023",
+    "campo": "texto",
+    "de": "Exile todas as criaturas, todos os artefatos e todos os encantamentos em jogo. \nDepois cada jogador coloca 3 fichas de cidadão 1/1 em jogo.",
+    "para": "Exile todas as criaturas, todos os artefatos e todos os encantamentos em jogo. \nDepois cada jogador coloca 3 fichas de criatura Cidadão branca 1/1 em jogo.",
+    "motivo": "Token padrao: Cidadao branco 1/1 (decisao do Michel 28/12)"
+  },
+  {
+    "id": "AU-R-020",
+    "campo": "texto",
+    "de": "Quando entra, coloque X marcadores +1/+1 em Zekko, o preferido de Xander, onde X é o número de Elementais que você controla.\n{R}, {T}, Remova um marcador +1/+1 de Zekko, o preferido de Xander, Sacrifique um Goblin: Crie uma ficha de criatura Elemental Vermelho 3/1 com Ímpeto.",
+    "para": "Quando entra, coloque X marcadores +1/+1 em Zekko, o preferido de Xander, onde X é o número de Elementais que você controla.\n{R}, {T}, Remova um marcador +1/+1 de Zekko, o preferido de Xander, Sacrifique um Goblin: Crie uma ficha de Elemental de Lava incolor 3/1 com Ímpeto.",
+    "motivo": "Elementais sempre incolores: unificado pro Elemental de Lava (decisao 28/12)"
+  },
+  {
+    "id": "AU-R-023",
+    "campo": "texto",
+    "de": "Quando Elemental de Lava morrer, crie 2 fichas de criatura Elemental de Pedra vermelha 1/1 com Golpe Duplo.",
+    "para": "Quando Elemental de Lava morrer, crie 2 fichas de criatura Elemental de Pedra incolor 1/1 com Golpe Duplo.",
+    "motivo": "Elementais sempre incolores (decisao 28/12)"
+  },
+  {
+    "id": "AU-R-058",
+    "campo": "texto",
+    "de": "A Montanha Desperta causa 4 pontos de dano a cada criatura sem voar.\nCrie duas fichas de criatura vermelha do tipo Elemental 3/1 com atropelar e ímpeto. Exile-as no início da próxima etapa final.",
+    "para": "A Montanha Desperta causa 4 pontos de dano a cada criatura sem voar.\nCrie duas fichas de criatura Elemental incolor 3/1 com Atropelar e Ímpeto. Exile-as no início da próxima etapa final.",
+    "motivo": "Elementais sempre incolores (decisao 28/12)"
+  },
+  {
+    "id": "AU-R-011",
+    "campo": "texto",
+    "de": "O poder e a resistência de Xander, o Criador são iguais ao número de terrenos que você controla.\n{W}, {T}: Crie uma ficha de criatura Elemental Branco 1/1 com Vínculo com a vida.\n{U}, {T}: Crie uma ficha de criatura Elemental Azul 1/1 com Voar.\n{R}, {T}: Crie uma ficha de criatura Elemental Vermelho 1/1 com Ímpeto.\n{G}, {T}: Crie uma ficha de criatura Elemental Verde 1/1 com Murchar.\nTodos os Elementais têm {T}, Sacrifique esta criatura: Adicione um mana da cor desta criatura.",
+    "para": "O poder e a resistência de Xander, o Criador são iguais ao número de terrenos que você controla.\n{W}, {T}: Crie uma ficha de criatura Elemental incolor 1/1 com Vínculo com a Vida.\n{U}, {T}: Crie uma ficha de criatura Elemental incolor 1/1 com Voar.\n{R}, {T}: Crie uma ficha de criatura Elemental incolor 1/1 com Ímpeto.\n{G}, {T}: Crie uma ficha de criatura Elemental incolor 1/1 com Murchar.\nOs Elementais que você controla têm \"{T}, Sacrifique esta criatura: Adicione um mana de qualquer cor.\"",
+    "motivo": "Elementais sempre incolores; linha do mana ajustada (qualquer cor) — UNICO ponto de julgamento do Falco, vetavel"
+  }
+]
