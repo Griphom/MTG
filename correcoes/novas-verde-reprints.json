@@ -1,0 +1,498 @@
+[
+  {
+    "id": "AU-G-033",
+    "nome": "Veneno",
+    "aba_origem": "G",
+    "raridade": "C",
+    "cor": "G",
+    "cmc": 3,
+    "custo": "{1}{G}{G}",
+    "tipo": "Encantamento - Aura",
+    "palavras_chave": null,
+    "texto": "Encantar criatura\nToda vez que a criatura encantada bloquear ou for bloqueada por uma criatura que não seja uma Barreira, destrua a outra criatura no final do combate.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-034",
+    "nome": "Isca",
+    "aba_origem": "G",
+    "raridade": "I",
+    "cor": "G",
+    "cmc": 3,
+    "custo": "{1}{G}{G}",
+    "tipo": "Encantamento - Aura",
+    "palavras_chave": null,
+    "texto": "Encantar criatura\nTodas as criaturas aptas a bloquear a criatura encantada o fazem.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-035",
+    "nome": "Crescimento Virente",
+    "aba_origem": "G",
+    "raridade": "C",
+    "cor": "G",
+    "cmc": 1,
+    "custo": "{G}",
+    "tipo": "Encantamento - Aura",
+    "palavras_chave": null,
+    "texto": "Encantar terreno\nToda vez que o terreno encantado for virado para gerar mana, seu controlador adiciona um {G} adicional.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-036",
+    "nome": "Crescimento Exuberante",
+    "aba_origem": "G",
+    "raridade": "C",
+    "cor": "G",
+    "cmc": 2,
+    "custo": "{1}{G}",
+    "tipo": "Feitiço",
+    "palavras_chave": null,
+    "texto": "Procure em seu grimório por um card de terreno básico, coloque-o no campo de batalha virado e depois embaralhe.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-037",
+    "nome": "Neblina",
+    "aba_origem": "G",
+    "raridade": "C",
+    "cor": "G",
+    "cmc": 1,
+    "custo": "{G}",
+    "tipo": "Mágica Instantânea",
+    "palavras_chave": null,
+    "texto": "Previna todo o dano de combate que seria causado neste turno.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-038",
+    "nome": "Regenerar",
+    "aba_origem": "G",
+    "raridade": "C",
+    "cor": "G",
+    "cmc": 2,
+    "custo": "{1}{G}",
+    "tipo": "Mágica Instantânea",
+    "palavras_chave": null,
+    "texto": "Regenere a criatura alvo.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-039",
+    "nome": "Tranquilidade",
+    "aba_origem": "G",
+    "raridade": "C",
+    "cor": "G",
+    "cmc": 3,
+    "custo": "{2}{G}",
+    "tipo": "Feitiço",
+    "palavras_chave": null,
+    "texto": "Destrua todos os encantamentos.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-040",
+    "nome": "Tsunami",
+    "aba_origem": "G",
+    "raridade": "I",
+    "cor": "G",
+    "cmc": 4,
+    "custo": "{3}{G}",
+    "tipo": "Feitiço",
+    "palavras_chave": null,
+    "texto": "Destrua todas as Ilhas.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-041",
+    "nome": "Grimório Silvestre",
+    "aba_origem": "G",
+    "raridade": "R",
+    "cor": "G",
+    "cmc": 2,
+    "custo": "{1}{G}",
+    "tipo": "Encantamento",
+    "palavras_chave": null,
+    "texto": "No início de sua etapa de compra, você pode comprar dois cards adicionais. Se fizer isso, escolha dois cards em sua mão comprados neste turno. Para cada um daqueles cards, pague 4 pontos de vida ou coloque aquele card no topo de seu grimório.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-042",
+    "nome": "Berço de Géia",
+    "aba_origem": "G",
+    "raridade": "R",
+    "cor": "G",
+    "cmc": 0,
+    "custo": "",
+    "tipo": "Terreno Lendário",
+    "palavras_chave": null,
+    "texto": "{T}: Adicione {G} para cada criatura que você controla.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-043",
+    "nome": "Fortitude",
+    "aba_origem": "G",
+    "raridade": "C",
+    "cor": "G",
+    "cmc": 2,
+    "custo": "{1}{G}",
+    "tipo": "Encantamento - Aura",
+    "palavras_chave": null,
+    "texto": "Encantar criatura\nSacrifique uma Floresta: Regenere a criatura encantada.\nQuando esta Aura for colocada em um cemitério vinda do campo de batalha, devolva-a para a mão de seu dono.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-044",
+    "nome": "Armadura de Blanchwood",
+    "aba_origem": "G",
+    "raridade": "I",
+    "cor": "G",
+    "cmc": 3,
+    "custo": "{2}{G}",
+    "tipo": "Encantamento - Aura",
+    "palavras_chave": null,
+    "texto": "Encantar criatura\nA criatura encantada ganha +1/+1 para cada Floresta que você controla.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-045",
+    "nome": "Abundância",
+    "aba_origem": "G",
+    "raridade": "R",
+    "cor": "G",
+    "cmc": 4,
+    "custo": "{2}{G}{G}",
+    "tipo": "Encantamento",
+    "palavras_chave": null,
+    "texto": "Se você compraria um card, em vez disso, você pode escolher terreno ou não terreno e revelar cards do topo de seu grimório até revelar um card do tipo escolhido. Coloque aquele card em sua mão e coloque todos os outros cards revelados desta forma no fundo de seu grimório em qualquer ordem.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-046",
+    "nome": "Prêmio de Géia",
+    "aba_origem": "G",
+    "raridade": "C",
+    "cor": "G",
+    "cmc": 3,
+    "custo": "{2}{G}",
+    "tipo": "Feitiço",
+    "palavras_chave": null,
+    "texto": "Procure em seu grimório por até dois cards de Floresta, revele-os, coloque-os em sua mão e depois embaralhe.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-047",
+    "nome": "Calmaria",
+    "aba_origem": "G",
+    "raridade": "C",
+    "cor": "G",
+    "cmc": 2,
+    "custo": "{1}{G}",
+    "tipo": "Mágica Instantânea",
+    "palavras_chave": "Reciclar {2}",
+    "texto": "Previna todo o dano de combate que seria causado neste turno.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-048",
+    "nome": "Retaliação",
+    "aba_origem": "G",
+    "raridade": "I",
+    "cor": "G",
+    "cmc": 3,
+    "custo": "{2}{G}",
+    "tipo": "Encantamento",
+    "palavras_chave": null,
+    "texto": "As criaturas que você controla têm \"Toda vez que esta criatura for bloqueada por uma criatura, ela ganha +1/+1 até o fim do turno.\"",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "reprint-oracle"
+      }
+    ]
+  }
+]

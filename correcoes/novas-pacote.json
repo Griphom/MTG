@@ -1,0 +1,347 @@
+[
+  {
+    "id": "AU-L-030",
+    "nome": "Command Tower",
+    "aba_origem": "L",
+    "raridade": "C",
+    "cor": "Terreno",
+    "cmc": 0,
+    "custo": "",
+    "tipo": "Terreno",
+    "palavras_chave": null,
+    "texto": "{T}: Adicione um mana de qualquer cor da identidade de cor de seu comandante.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "L",
+        "linha": "pacote-27/12"
+      }
+    ]
+  },
+  {
+    "id": "AU-I-001",
+    "nome": "Sol Ring",
+    "aba_origem": "I",
+    "raridade": "I",
+    "cor": "I",
+    "cmc": 1,
+    "custo": "{1}",
+    "tipo": "Artefato",
+    "palavras_chave": null,
+    "texto": "{T}: Adicione {C}{C}.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "I",
+        "linha": "pacote-27/12"
+      }
+    ]
+  },
+  {
+    "id": "AU-I-002",
+    "nome": "Arcane Signet",
+    "aba_origem": "I",
+    "raridade": "C",
+    "cor": "I",
+    "cmc": 2,
+    "custo": "{2}",
+    "tipo": "Artefato",
+    "palavras_chave": null,
+    "texto": "{T}: Adicione um mana de qualquer cor da identidade de cor de seu comandante.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "I",
+        "linha": "pacote-27/12"
+      }
+    ]
+  },
+  {
+    "id": "AU-I-003",
+    "nome": "Pedra Mental",
+    "aba_origem": "I",
+    "raridade": "I",
+    "cor": "I",
+    "cmc": 2,
+    "custo": "{2}",
+    "tipo": "Artefato",
+    "palavras_chave": null,
+    "texto": "{T}: Adicione {C}.\n{1}, {T}, Sacrifique Pedra Mental: Compre um card.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "I",
+        "linha": "pacote-27/12"
+      }
+    ]
+  },
+  {
+    "id": "AU-I-004",
+    "nome": "Pedra Fellwar",
+    "aba_origem": "I",
+    "raridade": "I",
+    "cor": "I",
+    "cmc": 2,
+    "custo": "{2}",
+    "tipo": "Artefato",
+    "palavras_chave": null,
+    "texto": "{T}: Adicione um mana de qualquer cor que um terreno que um oponente controla possa produzir.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "I",
+        "linha": "pacote-27/12"
+      }
+    ]
+  },
+  {
+    "id": "AU-I-005",
+    "nome": "Mapa da Expedição",
+    "aba_origem": "I",
+    "raridade": "C",
+    "cor": "I",
+    "cmc": 1,
+    "custo": "{1}",
+    "tipo": "Artefato",
+    "palavras_chave": null,
+    "texto": "{2}, {T}, Sacrifique Mapa da Expedição: Procure em seu grimório por um card de terreno, revele-o, coloque-o em sua mão e depois embaralhe.",
+    "poder": null,
+    "resistencia": null,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "I",
+        "linha": "pacote-27/12"
+      }
+    ]
+  },
+  {
+    "id": "AU-I-006",
+    "nome": "Uma Coisa na Lua",
+    "aba_origem": "I",
+    "raridade": "E",
+    "cor": "I",
+    "cmc": 2,
+    "custo": "{2}",
+    "tipo": "Criatura - Horror",
+    "palavras_chave": "Defensor",
+    "texto": "Uma Coisa na Lua entra com quatro marcadores de selo.\nToda vez que você conjurar uma mágica instantânea ou um feitiço, remova um marcador de selo de Uma Coisa na Lua. Então, se ela não tiver marcadores de selo, transforme-a.",
+    "poder": 0,
+    "resistencia": 4,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "I",
+        "linha": "pacote-27/12"
+      }
+    ],
+    "dupla_face": true,
+    "par": "AU-I-007"
+  },
+  {
+    "id": "AU-I-007",
+    "nome": "Celene, a Niling Desperta",
+    "aba_origem": "I",
+    "raridade": "E",
+    "cor": "I",
+    "cmc": 0,
+    "custo": "",
+    "tipo": "Criatura Lendária - Niling",
+    "palavras_chave": "Voar, Indestrutível",
+    "texto": "Quando esta criatura se transformar em Celene, a Niling Desperta, devolva todas as criaturas que não sejam Niling para as mãos de seus donos.",
+    "poder": 20,
+    "resistencia": 20,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "I",
+        "linha": "pacote-27/12"
+      }
+    ],
+    "dupla_face": true,
+    "par": "AU-I-006"
+  },
+  {
+    "id": "AU-I-008",
+    "nome": "Gaia, o Niling do Mundo",
+    "aba_origem": "I",
+    "raridade": "E",
+    "cor": "I",
+    "cmc": 8,
+    "custo": "{8}",
+    "tipo": "Criatura Lendária - Niling",
+    "palavras_chave": "Atropelar",
+    "texto": "Gaia, o Niling do Mundo, não pode ser anulado.\nOs terrenos que você controla têm \"{T}: Adicione um mana de qualquer cor.\"\nToda vez que um Nephiling entrar no campo de batalha sob seu controle, compre um card.",
+    "poder": 8,
+    "resistencia": 8,
+    "lealdade": null,
+    "flavor": null,
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "I",
+        "linha": "pacote-27/12"
+      }
+    ]
+  },
+  {
+    "id": "AU-B-053",
+    "nome": "Noztermu, a Morte Primordial",
+    "aba_origem": "B",
+    "raridade": "M",
+    "cor": "B",
+    "cmc": 6,
+    "custo": "{4}{B}{B}",
+    "tipo": "Criatura Lendária - Nephiling",
+    "palavras_chave": "Voar, Toque Mortífero",
+    "texto": "Toda vez que uma criatura morrer, coloque um marcador de alma em Noztermu.\nVocê pode conjurar cartas de criatura a partir de qualquer cemitério. Elas custam {1} a menos para cada marcador de alma em Noztermu.",
+    "poder": 6,
+    "resistencia": 6,
+    "lealdade": null,
+    "flavor": "O primeiro nome da morte não se pronuncia. Sussurra-se.",
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "B",
+        "linha": "pacote-27/12"
+      }
+    ]
+  },
+  {
+    "id": "AU-G-049",
+    "nome": "Cedric, o Guardião da Luz",
+    "aba_origem": "G",
+    "raridade": "M",
+    "cor": "WUG",
+    "cmc": 5,
+    "custo": "{2}{W}{U}{G}",
+    "tipo": "Criatura Lendária - Humano Cavaleiro",
+    "palavras_chave": "Iniciativa, Vigilância",
+    "texto": "Toda vez que Cedric, o Guardião da Luz, atacar, desvire cada outra criatura que você controla que esteja atacando. As criaturas atacantes que você controla ganham +1/+1 até o fim do turno para cada criatura que você controla.\nToda vez que Cedric, o Guardião da Luz, causar dano de combate a um jogador, compre um card.",
+    "poder": 4,
+    "resistencia": 5,
+    "lealdade": null,
+    "flavor": "Quando ele levanta a espada, a Príncia inteira se levanta com ele.",
+    "artista": null,
+    "arte": {
+      "arquivo": null,
+      "status": "pendente",
+      "foco": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "fontes": [
+      {
+        "aba": "G",
+        "linha": "pacote-27/12"
+      }
+    ]
+  }
+]

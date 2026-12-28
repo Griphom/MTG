@@ -1,0 +1,527 @@
+[
+  {
+    "id": "AU-G-001",
+    "campo": "texto",
+    "de": "{T} : Coloque um marcador +1/+1 nas outras criaturas que você controla. Criaturas com marcadores +1/+1 tem vigilância. Se Valkyria, a herdeira da floresta for alvo de mágicas ou habilidades, você pode virar uma criatura que você controla, se fizer isso, devolva Valkyria, a herdeira da floresta para sua mão. Investida {1}{G} -( Você pode conjurar uma criatura com investida - [custo] pagando o custo indicado na habilidade em vez de pagar o custo de mana. Se fizer isso, essa criatura ganha ímpeto ao entrar no campo de batalha. Além disso, no início da etapa final desse turno, devolva essa criatura para a sua mão. Isto é uma habilidade desencadeada criada pela investida.)",
+    "para": "Investida {1}{G} (Você pode conjurar esta criatura pagando seu custo de investida em vez de seu custo de mana. Se fizer isso, ela ganha Ímpeto e é devolvida do campo de batalha para a mão de seu dono no início da próxima etapa final.)\n{T}: Coloque um marcador +1/+1 em cada outra criatura que você controla.\nAs criaturas que você controla com marcadores +1/+1 têm Vigilância.\nQuando Valkyria, a herdeira da Floresta, for alvo de uma mágica ou habilidade, você pode virar uma criatura que você controla. Se fizer isso, devolva Valkyria para a mão de seu dono.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-001",
+    "campo": "flavor",
+    "de": null,
+    "para": "A floresta não tem dona. Tem herdeira.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-002",
+    "campo": "texto",
+    "de": "Toda vez que uma criatura que você controla entra, se ela tiver poder menor que Luiz, o protetor, coloque um marcador +1/+1 nela. {G}, {T} : Devolva uma criatura para sua mão. Coloque um marcador +1/+1 em Luiz, o protetor.",
+    "para": "Toda vez que uma criatura entrar no campo de batalha sob seu controle, se o poder dela for menor que o de Luiz, o protetor, coloque um marcador +1/+1 nela.\n{G}, {T}: Devolva uma criatura que você controla para a sua mão. Coloque um marcador +1/+1 em Luiz, o protetor.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-002",
+    "campo": "flavor",
+    "de": null,
+    "para": "Ele não guarda a floresta. Guarda quem vive nela.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-003",
+    "campo": "palavras_chave",
+    "de": "Salvaguarda Descarte uma carta",
+    "para": "Salvaguarda — Descarte um card",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-003",
+    "campo": "texto",
+    "de": "Aterragem: Descarte uma carta, compre uma carta. Toda vez que um jogador descarta uma carta, crie uma ficha de tesouro. {1} Obter Indícios 1 : Desvire uma criatura. {1} Obter Indícios 2: Vidência 2, compre uma carta. {1} Obter indícios 3: Todas as criaturas que você controla ganham +1/+1 e Vigilância até o final do turno.",
+    "para": "Aterragem — Toda vez que um terreno entrar no campo de batalha sob seu controle, descarte um card e compre um card.\nToda vez que um jogador descartar um card, crie uma ficha de Tesouro.\n{1}, Obter Indícios 1: Desvire a criatura alvo.\n{1}, Obter Indícios 2: Vidência 2. Compre um card.\n{1}, Obter Indícios 3: As criaturas que você controla ganham +1/+1 e Vigilância até o fim do turno.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-003",
+    "campo": "flavor",
+    "de": null,
+    "para": "Nada se perde na floresta. Tudo muda de dono.",
+    "origem": "Flavour do Falco, regra nova 27/12"
+  },
+  {
+    "id": "AU-G-004",
+    "campo": "texto",
+    "de": "Quando entra, crie uma ficha de tesouro.",
+    "para": "Quando esta criatura entrar, crie uma ficha de Tesouro.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-004",
+    "campo": "flavor",
+    "de": null,
+    "para": "Ele não rouba. Só adianta a herança.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-005",
+    "campo": "nome",
+    "de": "Ladrão da matas",
+    "para": "Ladrão das Matas",
+    "origem": "Typo da planilha, aprovado 27/12"
+  },
+  {
+    "id": "AU-G-005",
+    "campo": "texto",
+    "de": "{T} : Adicione {G} a sua reserva de mana.",
+    "para": "{T}: Adicione {G}.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-005",
+    "campo": "flavor",
+    "de": null,
+    "para": "Conhece cada trilha — e cada bolso no caminho.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-006",
+    "campo": "nome",
+    "de": "Lider do bando",
+    "para": "Líder do Bando",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-006",
+    "campo": "texto",
+    "de": "{T} : Adicione {G} a sua reserva de mana para cada ladino que você controla.",
+    "para": "{T}: Adicione {G} para cada Ladino que você controla.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-006",
+    "campo": "flavor",
+    "de": null,
+    "para": "O bando é o cofre. Ele só abre a porta.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-007",
+    "campo": "nome",
+    "de": "Sequestrador da Foresta",
+    "para": "Sequestrador da Floresta",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-007",
+    "campo": "texto",
+    "de": "Quando entra, exile uma criatura alvo de poder 3 ou menos até que Sequestrador da floresta deixe o campo de batalha.",
+    "para": "Quando esta criatura entrar, exile a criatura alvo que um oponente controla com poder igual ou inferior a 3 até que esta criatura deixe o campo de batalha.",
+    "origem": "Aprovado 27/12 (leitura: criatura do oponente)"
+  },
+  {
+    "id": "AU-G-007",
+    "campo": "flavor",
+    "de": null,
+    "para": "O resgate custa o dobro. Ele fica com a metade.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-008",
+    "campo": "nome",
+    "de": "Assaltante das estradas",
+    "para": "Assaltante das Estradas",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-008",
+    "campo": "texto",
+    "de": "Criaturas do tipo Cidadão que seus oponentes controlam entram no campo de batalha viradas. Toda vez que uma criatura que um oponente controla entra, se ela entrar virada, crie uma ficha de tesouro, se não Assaltante das estradas luta com ela.",
+    "para": "As criaturas Cidadão que seus oponentes controlam entram no campo de batalha viradas.\nToda vez que uma criatura entrar no campo de batalha sob o controle de um oponente, se ela entrou virada, crie uma ficha de Tesouro. Caso contrário, Assaltante das Estradas luta com ela.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-008",
+    "campo": "flavor",
+    "de": null,
+    "para": "Pedágio simples: entre devagar e pague, ou entre correndo e brigue.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-009",
+    "campo": "custo",
+    "de": "{3} {1}",
+    "para": "{3} {G}",
+    "origem": "Michel confirmou 27/12: era typo, custo 3G"
+  },
+  {
+    "id": "AU-G-009",
+    "campo": "texto",
+    "de": "Quando entra crie uma ficha de tesouro. Toda vez que um oponente baixar uma criatura ou artefato você pode virar uma criatura que você controla, se o fizer crie uma ficha de tesouro. Os Ladinos que você controla tem Salvaguarda 2",
+    "para": "Quando esta criatura entrar, crie uma ficha de Tesouro.\nToda vez que um oponente conjurar uma mágica de criatura ou de artefato, você pode virar uma criatura que você controla. Se fizer isso, crie uma ficha de Tesouro.\nOs Ladinos que você controla têm Salvaguarda 2.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-009",
+    "campo": "flavor",
+    "de": null,
+    "para": "Rodin nunca fugiu de uma briga. Só cobrou pra entrar nela.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-010",
+    "campo": "nome",
+    "de": "Tuque, o esquilo",
+    "para": "Tuque, o Esquilo",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-010",
+    "campo": "texto",
+    "de": "{T}: Coloque no campo de batalha X fichas de esquilo 1/1 com ímpeto, onde X é o número de artefatos em jogo. No final da fase de combate de qualquer turno devolva para a mão de seu dono todos os esquilos que não atacaram nesse turno.",
+    "para": "{T}: Crie X fichas de criatura Esquilo verde 1/1 com Ímpeto, onde X é o número de artefatos no campo de batalha.\nNo início da etapa final de combate de cada turno, devolva para a mão de seus donos todos os Esquilos que não atacaram neste turno.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-010",
+    "campo": "flavor",
+    "de": null,
+    "para": "Tuque não guarda nozes. Guarda exércitos.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-011",
+    "campo": "flavor",
+    "de": null,
+    "para": "Ele não mora na colina. Só passa por ela há vinte anos.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-012",
+    "campo": "flavor",
+    "de": null,
+    "para": "A flecha dele chega antes do nome.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-013",
+    "campo": "texto",
+    "de": "Quando um cidadão entra em jogo, você pode revelar uma carta de artefato de sua mão, se o fizer, crie uma ficha de tesouro.",
+    "para": "Toda vez que um Cidadão entrar no campo de batalha sob seu controle, você pode revelar um card de artefato de sua mão. Se fizer isso, crie uma ficha de Tesouro.",
+    "origem": "Aprovado 27/12 (leitura: sob seu controle)"
+  },
+  {
+    "id": "AU-G-013",
+    "campo": "flavor",
+    "de": null,
+    "para": "Ele vende de tudo. Principalmente o que não é dele.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-014",
+    "campo": "texto",
+    "de": "Quando Cavaleiro nômade ataca, você pode virar uma criatura que você controla, se o fizer Cavaleiro nômade causa 1 ponto de dano a criatura alvo que um oponente controla.",
+    "para": "Toda vez que Cavaleiro Nômade atacar, você pode virar uma criatura que você controla. Se fizer isso, Cavaleiro Nômade causa 1 ponto de dano à criatura alvo que um oponente controla.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-014",
+    "campo": "flavor",
+    "de": null,
+    "para": "Um nômade sozinho é um alvo. Dois são uma emboscada.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-015",
+    "campo": "texto",
+    "de": "Quando capitão dos nômades atacar todos os nômades e cavaleiros que você controla só podem ser bloqueados por apenas uma criatura. {1} {T} Sacrifique um tesouro - Todos os seus nômades ganham +1/+0 até o final do turno",
+    "para": "Toda vez que Capitão dos Nômades atacar, os Nômades e Cavaleiros que você controla não podem ser bloqueados por mais de uma criatura neste turno.\n{1}, {T}, Sacrifique um Tesouro: Os Nômades que você controla ganham +1/+0 até o fim do turno.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-015",
+    "campo": "flavor",
+    "de": null,
+    "para": "Ele não manda ninguém ficar. Por isso todos ficam.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-016",
+    "campo": "texto",
+    "de": "{T} Sacrifique um artefato: Coloque um marcador +1/+1 em uma criatura que você controla que não seja Preta.",
+    "para": "{T}, Sacrifique um artefato: Coloque um marcador +1/+1 na criatura alvo que você controla que não seja preta.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-016",
+    "campo": "flavor",
+    "de": null,
+    "para": "Ele cura qualquer um. Menos o que já escolheu a morte.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-017",
+    "campo": "nome",
+    "de": "Antônio, Fiel escudeiro",
+    "para": "Antônio, Fiel Escudeiro",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-017",
+    "campo": "texto",
+    "de": "Quando atacar se o jogador defensor controlar um pântano, os Cavaleiros e Nômades que você controla ganham +1/+1 e atropelar.",
+    "para": "Toda vez que Antônio atacar, se o jogador defensor controlar um Pântano, os Cavaleiros e Nômades que você controla ganham +1/+1 e Atropelar até o fim do turno.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-017",
+    "campo": "flavor",
+    "de": null,
+    "para": "Onde o pântano apodrece a estrada, Antônio abre caminho.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-018",
+    "campo": "nome",
+    "de": "Xamã dos nômades",
+    "para": "Xamã dos Nômades",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-018",
+    "campo": "texto",
+    "de": "{1} {T} Sacrifique um artefato: O terreno alvo se torna do tipo de terreno a sua escolha até o final do turno. {1} {T} Sacrifique um artefato: A criatura alvo que você controla ganha +1/+1 e proteção contra o preto até o final do turno.",
+    "para": "{1}, {T}, Sacrifique um artefato: O terreno alvo se torna um tipo de terreno básico à sua escolha até o fim do turno.\n{1}, {T}, Sacrifique um artefato: A criatura alvo que você controla ganha +1/+1 e proteção contra o preto até o fim do turno.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-018",
+    "campo": "flavor",
+    "de": null,
+    "para": "O metal morre. O espírito fica.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-019",
+    "campo": "texto",
+    "de": "Quando atacar você pode pagar {G} se fizer: suas criaturas com poder 2 ou menos não podem ser bloqueadas até o final do turno. {1} {T} André, o Leal ganha proteção contra o preto e luta com uma criatura que um oponente controla. Se a criatura alvo morrer desta forma, coloque um marcador +1/+1 em André, o Leal",
+    "para": "Toda vez que André, o Leal, atacar, você pode pagar {G}. Se fizer isso, as criaturas que você controla com poder igual ou inferior a 2 não podem ser bloqueadas neste turno.\n{1}, {T}: André, o Leal ganha proteção contra o preto até o fim do turno. Ele luta com a criatura alvo que um oponente controla. Se aquela criatura morrer desta forma, coloque um marcador +1/+1 em André, o Leal.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-019",
+    "campo": "flavor",
+    "de": null,
+    "para": "Antônio abre caminho. André garante que ninguém fica pra trás.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-020",
+    "campo": "nome",
+    "de": "Gael, o sábio heremita",
+    "para": "Gael, o Sábio Heremita",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-020",
+    "campo": "texto",
+    "de": "{T} : Escolha um Grifo atacante que você controla : Todas as criaturas criaturas aptas a bloquear devem bloquear o Grifo escolhido desta forma. {W}: A criatura alvo que você controla ganha indestrutível até o final do turno. {G} : A criatura alvo que você controla ganha +1/+1 até o final do turno. Os Grifos que você controla custam {1} a menos para serem jogados.",
+    "para": "{T}: Escolha um Grifo atacante que você controla. Todas as criaturas aptas a bloquear aquele Grifo devem fazê-lo neste turno.\n{W}: A criatura alvo que você controla ganha Indestrutível até o fim do turno.\n{G}: A criatura alvo que você controla ganha +1/+1 até o fim do turno.\nAs mágicas de Grifo que você conjura custam {1} a menos para serem conjuradas.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-020",
+    "campo": "flavor",
+    "de": null,
+    "para": "Ele se retirou do mundo. O mundo é que não se retirou dele.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-021",
+    "campo": "texto",
+    "de": "Quando entra desvire até 5 criaturas que você controla. Os paladinos que você controla tem +1/+1 e Vigilância. Toda vez que outro grifo entra no campo de batalha, coloque um marcador +1/+1 em Falco, o defensor da príncia. {T} A criatura alvo que você controla ganha +X/+0 e voar até o final do turno, onde X é o poder de Falco, o defensor da Príncia.",
+    "para": "Quando esta criatura entrar, desvire até cinco criaturas que você controla.\nOs Paladinos que você controla ganham +1/+1 e Vigilância.\nToda vez que outro Grifo entrar no campo de batalha sob seu controle, coloque um marcador +1/+1 em Falco, o defensor da Príncia.\n{T}: A criatura alvo que você controla ganha +X/+0 e Voar até o fim do turno, onde X é o poder de Falco, o defensor da Príncia.",
+    "origem": "Aprovado 27/12 — comandante do deck de grifos"
+  },
+  {
+    "id": "AU-G-021",
+    "campo": "flavor",
+    "de": null,
+    "para": "Quando ele pousa, o exército se levanta.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-022",
+    "campo": "texto",
+    "de": "{W} {T} : Procure por uma carta de floresta ou planicie em seu grimório, coloque no campo de batalha, depois embaralhe seu grimório.",
+    "para": "{W}, {T}: Procure em seu grimório por um card de Floresta ou Planície, coloque-o no campo de batalha e depois embaralhe.",
+    "origem": "Aprovado 27/12 (terra entra em pe, como transcrito)"
+  },
+  {
+    "id": "AU-G-022",
+    "campo": "flavor",
+    "de": null,
+    "para": "Do alto, ele escolhe onde a próxima terra nasce.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-023",
+    "campo": "nome",
+    "de": "Grifo da Planicie",
+    "para": "Grifo da Planície",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-023",
+    "campo": "texto",
+    "de": "{W} {T}: A criatura alvo que você controla ganha voar e +1/+1 até o final do turno",
+    "para": "{W}, {T}: A criatura alvo que você controla ganha Voar e +1/+1 até o fim do turno.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-023",
+    "campo": "flavor",
+    "de": null,
+    "para": "Ele empresta o céu a quem só sabe andar.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-024",
+    "campo": "texto",
+    "de": "Quando entra use Vidência 1, depois compre uma carta. {W} {T} : Vidência 1",
+    "para": "Quando esta criatura entrar, use Vidência 1 e depois compre um card.\n{W}, {T}: Vidência 1.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-024",
+    "campo": "flavor",
+    "de": null,
+    "para": "Do alto do porto, ele lê o que vem antes de ancorar.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-025",
+    "campo": "texto",
+    "de": "Quando um grifo que você controla entrar no campo de batalha, todas as suas criaturas com voar ganham +1/+1 até o final do turno. Todos os grifos que você controla tem Formar Bando",
+    "para": "Toda vez que um Grifo entrar no campo de batalha sob seu controle, as criaturas que você controla com Voar ganham +1/+1 até o fim do turno.\nOs Grifos que você controla têm Formar Bando.",
+    "origem": "Aprovado 27/12 — lord de Formar Bando dos grifos"
+  },
+  {
+    "id": "AU-G-025",
+    "campo": "flavor",
+    "de": null,
+    "para": "Sozinho, um grifo é uma águia grande. Em bando, é uma sentença.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-026",
+    "campo": "texto",
+    "de": "Quando Grifo da neve entra, ele Acoberta.",
+    "para": "Quando esta criatura entrar, ela acoberta. (Compre um card e depois descarte um card. Se você descartar um card que não seja um terreno, coloque um marcador +1/+1 nesta criatura.)",
+    "origem": "Aprovado 27/12 — Acobertar = connive (definicao do Michel)"
+  },
+  {
+    "id": "AU-G-026",
+    "campo": "flavor",
+    "de": null,
+    "para": "Na neve de Borélia, o branco de cima e o branco de baixo são o mesmo grifo.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-027",
+    "campo": "texto",
+    "de": "Quando Grifo da Selva entra, você pode colocar um terreno de sua mão no campo de batalha.",
+    "para": "Quando esta criatura entrar, você pode colocar um card de terreno de sua mão no campo de batalha.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-027",
+    "campo": "flavor",
+    "de": null,
+    "para": "Ele não pousa na selva. A selva se abre pra ele pousar.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-028",
+    "campo": "texto",
+    "de": "Quando Grifo da selva entra, você pode comprar um card para cada grifo que você controla.",
+    "para": "Quando esta criatura entrar, você pode comprar um card para cada Grifo que você controla.",
+    "origem": "Aprovado 27/12 (nome copiado errado na planilha; suspeito de playtest, sem nerf)"
+  },
+  {
+    "id": "AU-G-028",
+    "campo": "flavor",
+    "de": null,
+    "para": "Da serra, ele conta o bando inteiro — e chama cada um pelo nome.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-029",
+    "campo": "palavras_chave",
+    "de": "Voar, Vigilância, Ìmpeto",
+    "para": "Voar, Vigilância, Ímpeto",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-029",
+    "campo": "texto",
+    "de": "Quando grifo da montanha entra, compre dois cards depois descarte um card.",
+    "para": "Quando esta criatura entrar, compre dois cards e depois descarte um card.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-029",
+    "campo": "flavor",
+    "de": null,
+    "para": "Ele desce da montanha voando baixo e sem bagagem: o que pesa, fica pelo caminho.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-030",
+    "campo": "texto",
+    "de": "Quando grifo do Penhasco entra, use vidência 1, depois compre um card e descarte um card.",
+    "para": "Quando esta criatura entrar, use Vidência 1. Depois, compre um card e descarte um card.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-030",
+    "campo": "flavor",
+    "de": null,
+    "para": "Ele mora onde o vento decide quem voa.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-031",
+    "campo": "texto",
+    "de": "Guando grifo da ravina entra, ele luta com uma criatura que o oponente alvo controla.",
+    "para": "Quando esta criatura entrar, ela luta com a criatura alvo que um oponente controla.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-031",
+    "campo": "flavor",
+    "de": null,
+    "para": "Na ravina, ele não pede passagem. Ele abre.",
+    "origem": "Aprovado 27/12"
+  },
+  {
+    "id": "AU-G-032",
+    "campo": "nome",
+    "de": "Canion dos Grifos",
+    "para": "Cânion dos Grifos",
+    "origem": "Reprint (Griffin Canyon, Visions) — texto corrigido pro original, aprovado 27/12"
+  },
+  {
+    "id": "AU-G-032",
+    "campo": "texto",
+    "de": "{T} Adiciona {1} a sua reserva de mana. {T} Desvire um grifo que você controla, ele ganha +1/+1 até o final do turno.",
+    "para": "{T}: Adicione {C}.\n{T}: Desvire um Grifo alvo. Ele ganha +1/+1 até o fim do turno.",
+    "origem": "Reprint: texto original de Griffin Canyon (sem restricao de controle)"
+  },
+  {
+    "id": "AU-G-032",
+    "campo": "flavor",
+    "de": null,
+    "para": "Cada parede do cânion é um ninho. Cada ninho, um sentinela.",
+    "origem": "Aprovado 27/12"
+  }
+]
