@@ -1313,7 +1313,8 @@
       "dupla_face": true,
       "par": "AU-W-039",
       "power": 5.0,
-      "caixa_estendida": true
+      "caixa_estendida": true,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-W-041",
@@ -1346,7 +1347,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-W-042",
@@ -1379,7 +1381,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-W-043",
@@ -1413,7 +1416,9 @@
       ],
       "dupla_face": true,
       "par": "AU-W-044",
-      "power": 5.0
+      "power": 5.0,
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-W-044",
@@ -1481,7 +1486,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-W-046",
@@ -1547,7 +1553,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-W-048",
@@ -1580,7 +1587,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-W-049",
@@ -1953,7 +1961,9 @@
           "linha": 6
         }
       ],
-      "power": 5.0
+      "power": 5.0,
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-002",
@@ -2022,7 +2032,8 @@
       ],
       "dupla_face": true,
       "par": "AU-U-002",
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-004",
@@ -2150,7 +2161,9 @@
           "linha": 12
         }
       ],
-      "power": 5.0
+      "power": 5.0,
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-008",
@@ -2345,7 +2358,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-014",
@@ -2378,7 +2392,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-015",
@@ -2444,7 +2459,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-017",
@@ -2514,7 +2530,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-019",
@@ -2613,7 +2630,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-022",
@@ -2678,7 +2696,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-024",
@@ -3002,7 +3021,9 @@
           "linha": 38
         }
       ],
-      "power": 5.0
+      "power": 5.0,
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-034",
@@ -3067,7 +3088,9 @@
           "linha": 40
         }
       ],
-      "power": 5.0
+      "power": 5.0,
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-036",
@@ -3100,7 +3123,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-037",
@@ -3133,7 +3157,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-038",
@@ -3166,7 +3191,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-039",
@@ -3232,7 +3258,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-041",
@@ -3265,7 +3292,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-042",
@@ -3298,7 +3326,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-U-043",
@@ -3501,7 +3530,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-B-001",
@@ -3534,7 +3564,8 @@
         }
       ],
       "caixa_estendida": true,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-B-002",
@@ -3567,7 +3598,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-B-003",
@@ -3600,7 +3632,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-B-004",
@@ -4140,7 +4173,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-B-020",
@@ -4305,7 +4339,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-B-025",
@@ -4371,7 +4406,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-B-027",
@@ -4534,7 +4570,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-B-032",
@@ -4612,11 +4649,11 @@
       "custo": "{2}{B}{B}",
       "tipo": "Encantamento Lendário",
       "palavras_chave": null,
-      "texto": "Toda vez que uma criatura que um oponente controla morrer, coloque um marcador de vazio em Emanações do Vazio.\n{B} {B} {B}, Remova três marcadores de vazio: Você ganha 3 pontos de vida e o oponente alvo escolhe um: descarta um card ou perde 2 pontos de vida.",
+      "texto": "Toda vez que uma criatura morrer, coloque um marcador de vazio em Emanações do Vazio.\n{B} {B}, Remova dois marcadores de vazio: Você ganha 2 pontos de vida e o oponente descarta um card ou perde 2 pontos de vida.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "O silêncio tomou conta da Vila Rocha Verde, todos estavam mortos, enquanto o espectro observava, e se contentava com a cena.",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-034.jpg",
@@ -4632,7 +4669,8 @@
           "linha": 39
         }
       ],
-      "power": 5.0
+      "power": 5.0,
+      "caixa_estendida": false
     },
     {
       "id": "AU-B-035",
@@ -4665,7 +4703,8 @@
         }
       ],
       "power": 5.0,
-      "caixa_estendida": false
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-B-036",
@@ -4698,19 +4737,20 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-B-037",
       "nome": "A gênese do Vazio",
       "aba_origem": "B",
-      "raridade": "R",
+      "raridade": "M",
       "cor": "UB",
-      "cmc": 4,
-      "custo": "{2}{U}{B}",
+      "cmc": 2,
+      "custo": "{U}{B}",
       "tipo": "Encantamento Lendário - Saga",
       "palavras_chave": null,
-      "texto": "I - Sacrifique uma criatura, ganhe X pontos de vida, onde X é o custo de mana convertido daquela criatura. II - Descarte um card. O jogador alvo perde 2 pontos de vida. III - Sacrifique um artefato. O jogador alvo coloca duas cartas do topo do seu grimório em seu cemitério. IV - Exile 6 cartas de seu cemitério, busque em seu grimório, cemitério ou sua mão por uma criatura com custo convertido de mana igual a 6 e a coloque em campo de batalha, sem pagar seu custo. Se você procurou em seu grimório, embaralhe.",
+      "texto": "I - Cada Jogador sacrifica 2 criaturas. II - Cada Jogador descarta 3 cartas. III - Cada Jogador tritura 4 cartas. IV- Cada jogador perde 5 pontos de vida. V - Busque em qualquer cemitério por uma criatura com custo convertido de mana igual a 6 e a coloque em campo de batalha sob seu controle.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
@@ -4730,7 +4770,9 @@
           "linha": 42
         }
       ],
-      "power": 5.0
+      "power": 5.0,
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-B-038",
@@ -4742,11 +4784,11 @@
       "custo": "{2}{B}",
       "tipo": "Encantamento",
       "palavras_chave": null,
-      "texto": "Durante sua manutenção, sacrifique uma criatura, ou sacrifique Contaminação. Toda vez que um terreno for virado para produzir mana, ele produz {B} ao invés de produzir seu tipo normal e quantidade.",
+      "texto": "Durante sua manutenção, sacrifique uma criatura, ou sacrifique Contaminação. \nToda vez que um terreno for virado para produzir mana, ele produz {B} ao invés de produzir seu tipo normal e quantidade.",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "A praga que se seguiu após a batalha no monastério, deixou marcas profundas em todos. - Velmar Lotherin",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-B-038.jpg",
@@ -4762,7 +4804,9 @@
           "linha": 43
         }
       ],
-      "power": 5.0
+      "power": 5.0,
+      "caixa_estendida": false,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-B-039",
@@ -4859,7 +4903,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-R-002",
@@ -4892,7 +4937,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-R-003",
@@ -4901,10 +4947,10 @@
       "raridade": "M",
       "cor": "WUR",
       "cmc": 5,
-      "custo": "{2}{W}{U}{R}",
+      "custo": "{3}{W}{R}",
       "tipo": "Criatura Lendária - Guerreiro Rúnico",
-      "palavras_chave": "Convocar, Ímpeto, Iniciativa, Salvaguarda 2",
-      "texto": "Quando entra, crie 2 fichas de Elemental incolor 1/1 com Ímpeto.\nQuando ataca, desvire 3 criaturas que você controla.\n{W}, {T}, Sacrifique um artefato: Procure em seu grimório por uma carta de equipamento, coloque em sua mão, depois embaralhe seu grimório.",
+      "palavras_chave": "Convocar, Ímpeto, Iniciativa",
+      "texto": "Quando ataca, crie 2 fichas de Elemental incolor 1/1 com Ímpeto.\n{W}, {T}: Procure em seu grimório por uma carta de equipamento, coloque em sua mão, depois embaralhe.\n{R} : Todos os elementais recebem +1/+0 até o final do turno.",
       "poder": 5,
       "resistencia": 5,
       "lealdade": null,
@@ -4925,7 +4971,8 @@
         }
       ],
       "caixa_estendida": false,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-R-004",
@@ -4933,15 +4980,15 @@
       "aba_origem": "R",
       "raridade": "M",
       "cor": "WUR",
-      "cmc": 5,
-      "custo": "{2}{W}{U}{R}",
+      "cmc": 2,
+      "custo": "{W}{R}",
       "tipo": "Artefato Lendário - Equipamento",
-      "palavras_chave": "Salvaguarda 2",
-      "texto": "A criatura equipada tem +X/+X, onde X é o número de Elementais que você controla.\n\nQuando a criatura equipada ataca, crie 3 fichas de Elemental incolor 1/1 com Ímpeto.\n\nEquipar {5}\n\nEquipar Guerreiro Rúnico {0}",
+      "palavras_chave": null,
+      "texto": "Quando entra, ganhe o controle de todas as fichas de Elemental Incolor em jogo.\nA criatura equipada tem +1/+1, para cada elemental em jogo.\nEquipar {3}\nEquipar Guerreiro Rúnico {0}",
       "poder": null,
       "resistencia": null,
       "lealdade": null,
-      "flavor": null,
+      "flavor": "O Rubi de Ravengard, agora carrega a energia suficiente para umas três vidas suas! - Xander",
       "artista": null,
       "arte": {
         "arquivo": "assets/artes/AU-R-004.jpg",
@@ -4958,7 +5005,8 @@
         }
       ],
       "caixa_estendida": true,
-      "power": 5.0
+      "power": 5.0,
+      "caixa_alpha": 65
     },
     {
       "id": "AU-R-005",

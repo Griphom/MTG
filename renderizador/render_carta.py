@@ -868,8 +868,17 @@ def render(carta, arte_path, saida, foco_y=None):
         tw = bbox[2] - bbox[0]; th = bbox[3] - bbox[1]
         x1p, y0p, y1p = CARD_W - 20, 940, 996
         x0p = x1p - tw - 40
+        if len(ids) >= 3:
+            # placa padronizada no dourado (regra 3+ cores), nao na media das
+            # cores — Bant caia num verdinho (Michel, 28/12)
+            _ouro = tinta(ids)[2]
+            _fill = tuple(int(v * 0.55) for v in _ouro) + (255,)
+            _out = tuple(int(v * 0.95) for v in _ouro) + (255,)
+        else:
+            _fill = mistura(ids, 0.35) + (255,)
+            _out = mistura(ids, 0.95) + (255,)
         d.rounded_rectangle([x0p, y0p, x1p, y1p], radius=12,
-                            fill=mistura(ids, 0.35) + (255,), outline=mistura(ids, 0.95) + (255,), width=3)
+                            fill=_fill, outline=_out, width=3)
         d.text(((x0p + x1p)/2 - tw/2 - bbox[0], (y0p + y1p)/2 - th/2 - bbox[1]), pt,
                font=f_pt, fill=(255, 252, 240, 255))
     # rodapé preto curvo + créditos
