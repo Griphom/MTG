@@ -6158,8 +6158,8 @@
       "flavor": "Ele não mora na colina. Só passa por ela há vinte anos.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-011.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6190,8 +6190,8 @@
       "flavor": "A flecha dele chega antes do nome.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-012.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6222,8 +6222,8 @@
       "flavor": "Ele vende de tudo. Principalmente o que não é dele.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-013.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6254,8 +6254,8 @@
       "flavor": "Um nômade sozinho é um alvo. Dois são uma emboscada.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-014.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6286,8 +6286,8 @@
       "flavor": "Ele não manda ninguém ficar. Por isso todos ficam.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-015.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6318,8 +6318,8 @@
       "flavor": "Ele cura qualquer um. Menos o que já escolheu a morte.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-016.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6350,8 +6350,8 @@
       "flavor": "Onde o pântano apodrece a estrada, Antônio abre caminho.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-017.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6382,8 +6382,8 @@
       "flavor": "O metal morre. O espírito fica.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-018.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6414,8 +6414,8 @@
       "flavor": "Antônio abre caminho. André garante que ninguém fica pra trás.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-019.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6446,8 +6446,8 @@
       "flavor": "Ele se retirou do mundo. O mundo é que não se retirou dele.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-020.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
