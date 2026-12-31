@@ -6872,8 +6872,8 @@
       "flavor": "Cada parede do cânion é um ninho. Cada ninho, um sentinela.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-032.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -10104,8 +10104,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-I-006.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -10138,8 +10138,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-I-007.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -10172,8 +10172,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-I-008.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -10204,8 +10204,8 @@
       "flavor": "O primeiro nome da morte não se pronuncia. Sussurra-se.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-B-053.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -10236,8 +10236,8 @@
       "flavor": "Quando ele levanta a espada, a Príncia inteira se levanta com ele.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-049.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
