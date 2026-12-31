@@ -5838,8 +5838,8 @@
       "flavor": "A floresta não tem dona. Tem herdeira.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-001.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5870,8 +5870,8 @@
       "flavor": "Ele não guarda a floresta. Guarda quem vive nela.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-002.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5902,8 +5902,8 @@
       "flavor": "Nada se perde na floresta. Tudo muda de dono.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-003.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5934,8 +5934,8 @@
       "flavor": "Ele não rouba. Só adianta a herança.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-004.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5966,8 +5966,8 @@
       "flavor": "Conhece cada trilha — e cada bolso no caminho.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-005.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -5998,8 +5998,8 @@
       "flavor": "O bando é o cofre. Ele só abre a porta.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-006.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6030,8 +6030,8 @@
       "flavor": "O resgate custa o dobro. Ele fica com a metade.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-007.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6062,8 +6062,8 @@
       "flavor": "Pedágio simples: entre devagar e pague, ou entre correndo e brigue.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-008.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6094,8 +6094,8 @@
       "flavor": "Rodin nunca fugiu de uma briga. Só cobrou pra entrar nela.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-009.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6126,8 +6126,8 @@
       "flavor": "Tuque não guarda nozes. Guarda exércitos.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-010.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
