@@ -6512,8 +6512,8 @@
       "flavor": "Do alto, ele escolhe onde a próxima terra nasce.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-022.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6548,8 +6548,8 @@
       "flavor": "Ele empresta o céu a quem só sabe andar.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-023.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6584,8 +6584,8 @@
       "flavor": "Do alto do porto, ele lê o que vem antes de ancorar.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-024.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6620,8 +6620,8 @@
       "flavor": "Sozinho, um grifo é uma águia grande. Em bando, é uma sentença.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-025.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6656,8 +6656,8 @@
       "flavor": "Na neve de Borélia, o branco de cima e o branco de baixo são o mesmo grifo.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-026.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6692,8 +6692,8 @@
       "flavor": "Ele não pousa na selva. A selva se abre pra ele pousar.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-027.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6728,8 +6728,8 @@
       "flavor": "Da serra, ele conta o bando inteiro — e chama cada um pelo nome.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-028.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6764,8 +6764,8 @@
       "flavor": "Ele desce da montanha voando baixo e sem bagagem: o que pesa, fica pelo caminho.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-029.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6800,8 +6800,8 @@
       "flavor": "Ele mora onde o vento decide quem voa.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-030.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -6836,8 +6836,8 @@
       "flavor": "Na ravina, ele não pede passagem. Ele abre.",
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-031.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
