@@ -8591,8 +8591,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-R-056.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8619,8 +8619,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-R-057.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8647,8 +8647,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-R-058.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8675,8 +8675,8 @@
       "flavor": "A Luz não se vende. — Íria (vencida na votação do conselho)",
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-W-059.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8703,8 +8703,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-W-060.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8731,8 +8731,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-W-061.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8759,8 +8759,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-W-062.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8787,8 +8787,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-W-063.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
