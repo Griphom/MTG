@@ -9656,8 +9656,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-041.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -9688,8 +9688,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-042.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -9720,8 +9720,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-043.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -9752,8 +9752,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-044.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -9784,8 +9784,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-045.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -9816,8 +9816,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-046.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -9848,8 +9848,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-047.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -9880,8 +9880,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-G-048.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
