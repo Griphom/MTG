@@ -7136,8 +7136,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-L-008.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -7168,8 +7168,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-L-009.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -7200,8 +7200,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-L-010.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -7232,8 +7232,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-L-011.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -7264,8 +7264,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-L-012.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -7296,8 +7296,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-L-013.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -7328,8 +7328,8 @@
       "flavor": null,
       "artista": null,
       "arte": {
-        "arquivo": null,
-        "status": "pendente",
+        "arquivo": "assets/artes/AU-L-014.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8816,8 +8816,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-BT-001.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8876,8 +8876,8 @@
       "flavor": null,
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-BT-002.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
@@ -8936,8 +8936,8 @@
       "flavor": "Que a luz nos ilumine.",
       "artista": "Falco",
       "arte": {
-        "arquivo": null,
-        "status": "sem-arte",
+        "arquivo": "assets/artes/AU-BT-003.jpg",
+        "status": "baixada",
         "foco": {
           "x": 0.5,
           "y": 0.5
